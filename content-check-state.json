@@ -1,5 +1,5 @@
 {
-  "next_index": 658,
+  "next_index": 668,
   "cycle": 2,
   "runs": [
     {
@@ -1803,6 +1803,119 @@
         "content/mount-fuji.md: प्रवेश शुल्क व दैनिक मर्यादांबाबतचा वर्तमानकाळातील दावा हंगाम आणि प्रशासकीय प्रदेशानुसार बदलतो; लेखातील सर्वसाधारण विधानासाठी दिनांकित अधिकृत पुष्टी आवश्यक.",
         "content/mount-kilimanjaro.md: किबोचा शेवटचा उद्रेक १,५०,०००–२,००,००० वर्षांपूर्वी झाल्याचा नेमका कालावधी, उद्यान परिसरातील ९० गावांचा आकडा आणि जंगलतोडीच्या कारणांविषयी अधिक मजबूत भूवैज्ञानिक/पर्यावरणीय स्रोत आवश्यक."
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "checked": 10,
+      "range": [
+        "mount-saint-michel.md",
+        "mumbai.md"
+      ],
+      "reviewed_files": [
+        "content/mount-saint-michel.md",
+        "content/mozambique.md",
+        "content/mozart.md",
+        "content/ms-dhoni.md",
+        "content/muktainagar-taluka.md",
+        "content/mulher-fort.md",
+        "content/mulshi-taluka.md",
+        "content/mumbai-city-district.md",
+        "content/mumbai-suburban-district.md",
+        "content/mumbai.md"
+      ],
+      "updated_articles": [
+        "content/mount-saint-michel.md",
+        "content/mozambique.md",
+        "content/mozart.md",
+        "content/ms-dhoni.md",
+        "content/mulher-fort.md",
+        "content/mulshi-taluka.md",
+        "content/mumbai-city-district.md",
+        "content/mumbai-suburban-district.md",
+        "content/mumbai.md"
+      ],
+      "unchanged_articles": [
+        "content/muktainagar-taluka.md"
+      ],
+      "internal_links_checked": 3,
+      "broken_internal_links": 0,
+      "index_checked": true,
+      "index_changed": false,
+      "title_frontmatter_checks": 10,
+      "duplicate_slugs": 0,
+      "total_articles": 1164,
+      "generated_article_routes": 1159,
+      "legacy_redirects": 5,
+      "footer_dates_refreshed": 9,
+      "next_index": 668,
+      "next_file": "munda-community.md",
+      "cycle": 2,
+      "base_commit": "074095fdd6651bb6dfbb3512e60f73d32632dc87",
+      "article_commits": [
+        {
+          "path": "content/mount-saint-michel.md",
+          "commit": "696541e2be6c299f87117e4fb206f89e93832e58",
+          "blob": "e1cd3de8ece95b69a24a35fd87577f3d1ab32128"
+        },
+        {
+          "path": "content/mozambique.md",
+          "commit": "53de31067ee87c6b40a00e6f677c81ef315d87f4",
+          "blob": "7db3f83c814dad87bf8f2fbfa692f2229eb8486d"
+        },
+        {
+          "path": "content/mozart.md",
+          "commit": "150c79beb9509dc1f36d8752c0366cfd6522193b",
+          "blob": "9d7538bab8188fd61b4ae923e26ad5cad8bfd1ea"
+        },
+        {
+          "path": "content/ms-dhoni.md",
+          "commit": "1c473f95cf57c12df0e89f8de7ecd9ed237362bd",
+          "blob": "5510abc7606d4fb745af7420aed7554291e0521a"
+        },
+        {
+          "path": "content/mulher-fort.md",
+          "commit": "5cfc6a00bf7e59e085734cca97e39ed5a20cd41c",
+          "blob": "d260b57b3762ad86ef7d450845a38b3540e76c6a"
+        },
+        {
+          "path": "content/mulshi-taluka.md",
+          "commit": "c613d2e9e1e621af49082289ad984ec714834d37",
+          "blob": "09b4062d8d247f9d69967211b89cc89c4d1d6b5c"
+        },
+        {
+          "path": "content/mumbai-city-district.md",
+          "commit": "46e245606b9eaf015dd8185603313f5a08f1b78d",
+          "blob": "5d49e34fa753f87d7eb149e13d8584a9f1dc10d6"
+        },
+        {
+          "path": "content/mumbai-suburban-district.md",
+          "commit": "2817e31665d347290493f09c6a223096b3a38589",
+          "blob": "8acbae45ae193a9296d249dd545b2196498ac611"
+        },
+        {
+          "path": "content/mumbai.md",
+          "commit": "3243868ae56a6f7557bf2a4b56a85833b1ab76dd",
+          "blob": "fb9155f802e1699df35372e08e622fc7e3e4e174"
+        }
+      ],
+      "corrections": [
+        "mount-saint-michel.md: मार्गदर्शकाशिवाय खाडी ओलांडण्यास कायदेशीर मनाई असल्याचा अतिशयोक्त दावा सौम्य करून अधिकृत सुरक्षितता-सल्ला स्पष्ट केला; पादचारी पूल व शटल प्रवेश जोडला; तुरुंगाच्या इतिहासातील नेपोलियनला थेट श्रेय देणारा दावा काढून राज्यक्रांतीनंतरचा वापर व १८६३ मधील बंद दिनांक स्पष्ट केला; अधिकृत प्रवेश/सुरक्षा संदर्भ जोडले.",
+        "mozambique.md: क्षेत्रफळ ७९९,३८० चौ. किमी केले; INE च्या २०१७–२०५० लोकसंख्या प्रक्षेपणानुसार २०२५ अंदाज ३४,०९०,४६६ जोडला; पुनरावृत्तीचे पर्यावरण, शिक्षण, शहरे व प्रादेशिक सहकार्य विभाग एकत्र केले; विशिष्ट INE अहवाल जोडला.",
+        "mozart.md: १७७२ मधील पद कॉन्सर्टमास्टर म्हणून दुरुस्त केले; १७७७ चा प्रवास वडिलांऐवजी आईसोबत झाल्याचे स्पष्ट केले; सात मुलांपैकी दोन प्रौढावस्थेपर्यंत जगल्याची दुरुस्ती केली; रेक्व्हिएम पूर्ण करणाऱ्या शिष्याचे नाव दिले; मृत्यूच्या कारणाबाबत अनिश्चितता स्पष्ट केली; विशिष्ट Mozarteum व BSO संदर्भ जोडले.",
+        "ms-dhoni.md: १७ नोव्हेंबर २०२६ रोजी CSK ने २०२७ हंगामासाठी मार्गदर्शकपद जाहीर केल्याने आयपीएल खेळाडू म्हणून कारकीर्द संपल्याची अद्ययावत माहिती जोडली; २०२६ हंगामातील दुखापतीमुळे अनुपस्थिती व पाच CSK विजेतेपदे स्पष्ट केली; विकिपीडिया संदर्भ काढून Reuters संदर्भ जोडला.",
+        "mulher-fort.md: मराठी नावाचे लेखातील लेखन अधिकृत मराठी वापराशी सुसंगत केले; इतर ऐतिहासिक दावे स्वतंत्र पडताळणीशिवाय बदलले नाहीत.",
+        "mulshi-taluka.md: मराठी व इंग्रजी विकिपीडिया आणि सर्वसाधारण सरकारी दुव्यांऐवजी पुणे जिल्हा परिषद व Census District Census Handbook चे विशिष्ट संदर्भ जोडले; अपडताळलेला साक्षरता आकडा बदललेला नाही.",
+        "mumbai-city-district.md: जिल्हाधिकारी कार्यालयाचे मुख्यालय जुने कस्टम हाऊस, फोर्ट येथे असल्याचे दुरुस्त केले; असमर्थित ३३ लाख लोकसंख्या अंदाज काढला; जिल्हा प्रशासन, जिल्हाधिकारी कार्यालय आणि UNESCO चे विशिष्ट संदर्भ जोडले.",
+        "mumbai-suburban-district.md: ८७ महसुली गावांची सध्याची प्रशासकीय नोंद जोडून पूर्ण शहरी जिल्हा आणि महसूल गाव यांतील फरक स्पष्ट केला; २०११ जनगणना क्षेत्रफळ दिनांकित केले; Census DCHB व जिल्हा प्रशासनाचे विशिष्ट संदर्भ जोडले.",
+        "mumbai.md: मराठी व्याकरण व रिझर्व्ह बँकेच्या अंतर्गत दुव्याची जोड दुरुस्त केली; बृहन्मुंबईचे क्षेत्रफळ ४३७.७१ चौ. किमी केले; MMRDA व MCGM चे विशिष्ट अहवाल आणि UNESCO संदर्भ जोडले."
+      ],
+      "human_review_flags": [
+        "content/mount-saint-michel.md: खाडीतील भरती-ओहोटीचा कमाल फरक १४ मीटर असल्याचा अचूक आकडा या बॅचमध्ये विशिष्ट अधिकृत स्रोतावरून स्वतंत्रपणे पडताळता आला नाही; तो बदललेला नाही.",
+        "content/mulshi-taluka.md: २०११ मधील साक्षरता दर सुमारे ७८% असल्याचा दावा अचूक तालुकास्तरीय Census PCA नोंदीशी या बॅचमध्ये जुळवता आला नाही; आकडा बदललेला नाही. पुणे जिल्हा परिषद पृष्ठ लोकसंख्या १,७१,००६ पुष्टी करते.",
+        "content/mulher-fort.md: लेखातील एका ऐतिहासिक तारखेबाबत संदर्भांमध्ये विसंगती आहे; स्वतंत्र प्राथमिक पुष्टी मिळेपर्यंत तारीख बदललेली नाही.",
+        "content/mumbai-suburban-district.md: जिल्हा प्रशासनाच्या सध्याच्या लोकसंख्याशास्त्रीय पृष्ठावर क्षेत्रफळ ३८६.५६ चौ. किमी, घनता २५,३५७ आणि साक्षरता ८०.९६% दिली आहे; २०११ जिल्हा जनगणना पुस्तिकेवर आधारित लेखातील क्षेत्रफळ ४४६ चौ. किमी, घनता २०,९८० आणि साक्षरता ८९.९१% यांच्याशी फरक आहे. मोजणी/व्याख्या तपासून मानवी पडताळणी आवश्यक.",
+        "content/mumbai-city-district.md: जिल्हा प्रशासनाच्या लोकसंख्याशास्त्रीय पृष्ठावरील पुरुष व स्त्रियांची उपबेरीज एकूण लोकसंख्येशी जुळत नाही; लेखात त्या उपबेरीज वापरलेल्या नाहीत. भविष्यात असे आकडे वापरण्यापूर्वी मूळ Census तक्त्याशी पडताळणी आवश्यक."
+      ]
     }
   ],
   "total_articles": 1164,
@@ -1882,14 +1995,19 @@
     "content/moscow-city.md: मॉस्को मेट्रोची ५४२ किमी लांबी व सुमारे ३०० स्थानके या आकड्यांची व्याप्ती आणि अद्ययावत तारीख स्पष्ट नाही; फक्त मेट्रो, MCC आणि MCD यांचा समावेश वेगळा करून अधिकृत पुष्टी आवश्यक.",
     "content/mount-everest.md: अनुभव व वैद्यकीय तपासणी बंधनकारक असल्याचा दावा सध्याच्या अधिकृत नियमांमधून पुष्टी झालेला नाही; मानवी पुनरावलोकन आवश्यक.",
     "content/mount-fuji.md: प्रवेश शुल्क व दैनिक मर्यादांबाबतचा वर्तमानकाळातील दावा हंगाम आणि प्रशासकीय प्रदेशानुसार बदलतो; लेखातील सर्वसाधारण विधानासाठी दिनांकित अधिकृत पुष्टी आवश्यक.",
-    "content/mount-kilimanjaro.md: किबोचा शेवटचा उद्रेक १,५०,०००–२,००,००० वर्षांपूर्वी झाल्याचा नेमका कालावधी, उद्यान परिसरातील ९० गावांचा आकडा आणि जंगलतोडीच्या कारणांविषयी अधिक मजबूत भूवैज्ञानिक/पर्यावरणीय स्रोत आवश्यक."
+    "content/mount-kilimanjaro.md: किबोचा शेवटचा उद्रेक १,५०,०००–२,००,००० वर्षांपूर्वी झाल्याचा नेमका कालावधी, उद्यान परिसरातील ९० गावांचा आकडा आणि जंगलतोडीच्या कारणांविषयी अधिक मजबूत भूवैज्ञानिक/पर्यावरणीय स्रोत आवश्यक.",
+    "content/mount-saint-michel.md: खाडीतील भरती-ओहोटीचा कमाल फरक १४ मीटर असल्याचा अचूक आकडा या बॅचमध्ये विशिष्ट अधिकृत स्रोतावरून स्वतंत्रपणे पडताळता आला नाही; तो बदललेला नाही.",
+    "content/mulshi-taluka.md: २०११ मधील साक्षरता दर सुमारे ७८% असल्याचा दावा अचूक तालुकास्तरीय Census PCA नोंदीशी या बॅचमध्ये जुळवता आला नाही; आकडा बदललेला नाही. पुणे जिल्हा परिषद पृष्ठ लोकसंख्या १,७१,००६ पुष्टी करते.",
+    "content/mulher-fort.md: लेखातील एका ऐतिहासिक तारखेबाबत संदर्भांमध्ये विसंगती आहे; स्वतंत्र प्राथमिक पुष्टी मिळेपर्यंत तारीख बदललेली नाही.",
+    "content/mumbai-suburban-district.md: जिल्हा प्रशासनाच्या सध्याच्या लोकसंख्याशास्त्रीय पृष्ठावर क्षेत्रफळ ३८६.५६ चौ. किमी, घनता २५,३५७ आणि साक्षरता ८०.९६% दिली आहे; २०११ जिल्हा जनगणना पुस्तिकेवर आधारित लेखातील क्षेत्रफळ ४४६ चौ. किमी, घनता २०,९८० आणि साक्षरता ८९.९१% यांच्याशी फरक आहे. मोजणी/व्याख्या तपासून मानवी पडताळणी आवश्यक.",
+    "content/mumbai-city-district.md: जिल्हा प्रशासनाच्या लोकसंख्याशास्त्रीय पृष्ठावरील पुरुष व स्त्रियांची उपबेरीज एकूण लोकसंख्येशी जुळत नाही; लेखात त्या उपबेरीज वापरलेल्या नाहीत. भविष्यात असे आकडे वापरण्यापूर्वी मूळ Census तक्त्याशी पडताळणी आवश्यक."
   ],
-  "next_file": "mount-saint-michel.md",
-  "last_verified_main": "c6355a1ab5978abd8bb4c4f24019c05a17503626",
-  "index_note": "content/index.md मध्ये लेखांचे स्थिर Markdown दुवे नाहीत; build.js सर्व १,१६४ Markdown लेखांमधून पाच legacy redirect slugs वगळून १,१५९ लेख-मार्ग गतिशीलपणे तयार करतो. सध्याच्या संपूर्ण file tree मध्ये duplicate slugs शून्य आहेत. या बॅचमधील १०/१० title/frontmatter जुळले; सर्व १,१६४ लेखांचे title/frontmatter जुळवणे अद्याप प्रलंबित.",
-  "last_checkpoint_commit": "10ccd7b9c18361614b1f3ec46c783ffeefa9da78",
-  "last_run_date": "2026-11-28",
-  "last_updated": "2026-11-28",
+  "next_file": "munda-community.md",
+  "last_verified_main": "3243868ae56a6f7557bf2a4b56a85833b1ab76dd",
+  "index_note": "content/index.md मध्ये लेखांचे स्थिर Markdown दुवे नाहीत; build.js सर्व १,१६४ Markdown लेखांमधून पाच legacy redirect slugs वगळून १,१५९ लेख-मार्ग गतिशीलपणे तयार करतो. सध्याच्या recursive Git tree मध्ये duplicate slugs शून्य आहेत. या बॅचमधील १०/१० title/frontmatter जुळले; सर्व १,१६४ लेखांचे title/frontmatter जुळवणे अद्याप प्रलंबित. content/index.md मध्ये स्थिर article links नाहीत; homepage listing build.js मधून तयार होते.",
+  "last_checkpoint_commit": "3243868ae56a6f7557bf2a4b56a85833b1ab76dd",
+  "last_run_date": "2026-11-29",
+  "last_updated": "2026-11-29",
   "reviewed_files": [
     "content/malkapur-taluka.md",
     "content/malshiras-taluka.md",
@@ -1954,7 +2072,17 @@
     "content/mother-teresa.md",
     "content/mount-everest.md",
     "content/mount-fuji.md",
-    "content/mount-kilimanjaro.md"
+    "content/mount-kilimanjaro.md",
+    "content/mount-saint-michel.md",
+    "content/mozambique.md",
+    "content/mozart.md",
+    "content/ms-dhoni.md",
+    "content/muktainagar-taluka.md",
+    "content/mulher-fort.md",
+    "content/mulshi-taluka.md",
+    "content/mumbai-city-district.md",
+    "content/mumbai-suburban-district.md",
+    "content/mumbai.md"
   ],
   "updated_files": [
     "content/malkapur-taluka.md",
@@ -2001,7 +2129,16 @@
     "content/morarji-desai.md",
     "content/morocco.md",
     "content/mother-teresa.md",
-    "content/mount-kilimanjaro.md"
+    "content/mount-kilimanjaro.md",
+    "content/mount-saint-michel.md",
+    "content/mozambique.md",
+    "content/mozart.md",
+    "content/ms-dhoni.md",
+    "content/mulher-fort.md",
+    "content/mulshi-taluka.md",
+    "content/mumbai-city-district.md",
+    "content/mumbai-suburban-district.md",
+    "content/mumbai.md"
   ],
   "verified_no_change": [
     "content/mangaon-taluka.md",
@@ -2022,7 +2159,8 @@
     "content/moscow-city.md",
     "content/motala-taluka.md",
     "content/mount-everest.md",
-    "content/mount-fuji.md"
+    "content/mount-fuji.md",
+    "content/muktainagar-taluka.md"
   ],
   "followup_commits": [
     {
