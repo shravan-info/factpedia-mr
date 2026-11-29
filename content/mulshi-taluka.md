@@ -59,11 +59,9 @@ description: मुळशी तालुका हा पुणे जिल्
 
 ## संदर्भ
 
-1. [मुळशी तालुका — मराठी विकिपीडिया](https://mr.wikipedia.org/wiki/मुळशी_तालुका)
-2. [इंग्रजी विकिपीडिया — मुळशी तालुका](https://en.wikipedia.org/wiki/Mulshi_taluka)
-3. [भारताची जनगणना २०११](https://censusindia.gov.in/)
-4. [महाराष्ट्र शासन](https://www.maharashtra.gov.in/)
+1. [जिल्हा परिषद पुणे — मुळशी तालुका](https://www.punezp.gov.in/mulshi/)
+2. [भारताची जनगणना २०११ — पुणे जिल्हा जनगणना पुस्तिका, भाग ब](https://censusindia.gov.in/nada/index.php/catalog/821/study-description)
 
 ---
 
-*शेवटचे संपादन: १८ नोव्हेंबर २०२६*
+*शेवटचे संपादन: २९ नोव्हेंबर २०२६*
