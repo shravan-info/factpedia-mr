@@ -2134,7 +2134,7 @@
   "next_file": "nagar-taluka.md",
   "last_verified_main": "d630b9de4b54c6da4fc732c66064330c2752d92e",
   "index_note": "content/index.md is a homepage source with no static article links. build.js derives article titles from all Markdown files, generates all article routes, search-index.json and sitemap.xml, but homepage cards are limited to selected featured slugs. Full static article listing is not present in content/index.md.",
-  "last_checkpoint_commit": "8b9abea37ed53eb79e9aecb55cbee09ee66cc1d7",
+  "last_checkpoint_commit": "572cc87d4731fb67e6ca38102c33b4d995df2115",
   "last_run_date": "2026-11-30",
   "last_updated": "2026-11-30",
   "reviewed_files": [
