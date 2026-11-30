@@ -67,6 +67,8 @@ description: कर्नाटकमधील जिल्हा; वोडे�
 3. [म्हैसूर जिल्हा प्रशासन — उपविभाग व तालुके](https://mysore.nic.in/en/subdivision-blocks/)
 4. [म्हैसूर जिल्हा प्रशासन — जिल्हा नकाशा व माहिती](https://mysore.nic.in/en/district-mapinformation/)
 5. [म्हैसूर जिल्हा प्रशासन — म्हैसूरचा इतिहास](https://mysore.nic.in/en/history/)
+6. [मांड्या जिल्हा प्रशासन — बृंदावन उद्यान](https://mandya.nic.in/en/tourist-place/brindavan-garden/)
+7. [मांड्या जिल्हा प्रशासन — जिल्ह्याची माहिती](https://mandya.nic.in/en/about-district/)
 ---
 
 *शेवटचे संपादन: ३० नोव्हेंबर २०२६*
