@@ -40,11 +40,10 @@ description: मुरुड तालुक्याचे स्थान, भ
 
 ## संदर्भ
 
-1. [रायगड जिल्हा प्रशासन — अधिकृत संकेतस्थळ](https://raigad.gov.in/)
-2. [महाराष्ट्र शासन — महाभूमी तालुका व गाव निर्देशिका](https://mahavillages.mahabhumi.gov.in/all_list.php)
-3. [महाराष्ट्र शासन — जिल्हा सामाजिक व आर्थिक समालोचन](https://mahades.maharashtra.gov.in/)
-4. [भारताची जनगणना — २०११](https://censusindia.gov.in/)
-
+1. [रायगड जिल्हा प्रशासन — तहसीलदार कार्यालयांची यादी](https://raigad.gov.in/en/divisions/tahsildar/)
+2. [भारताची जनगणना २०११ — रायगड जिल्हा जनगणना पुस्तिका, भाग ब](https://censusindia.gov.in/nada/index.php/catalog/823)
+3. [भारताची जनगणना — Population Finder](https://censusindia.gov.in/census.website/data/population-finder)
+4. [रायगड जिल्हा प्रशासन — अधिकृत संकेतस्थळ](https://raigad.gov.in/en/)
 ---
 
-*शेवटचे संपादन: १८ नोव्हेंबर २०२६*
+*शेवटचे संपादन: ३० नोव्हेंबर २०२६*
