@@ -2019,7 +2019,8 @@
         "content/mysuru-district.md: जिल्हा प्रशासनाच्या सांख्यिकी पृष्ठावर क्षेत्रफळ ६,३०७ चौ. किमी व ८ तालुके, तर जिल्हा नकाशा/तालुका पृष्ठांवर क्षेत्रफळ ६,८५४ चौ. किमी व ९ तालुका नावे दिसतात. क्षेत्रफळ व तालुका संख्या महसूल अधिसूचनेतून पडताळणे आवश्यक.",
         "content/mysuru-district.md: 'खसखस' हे जिल्ह्यातील प्रमुख पीक असल्याचा दावा अधिकृत कृषी आकडेवारीतून या बॅचमध्ये पुष्टी झाला नाही; दाव्यात बदल केलेला नाही."
       ],
-      "notes": "मुरुड-जंजिरा, मुरबाड, मूर्तिजापूर, मुरुड तालुका, म्यानमार, म्हैसूर पॅलेस, म्हैसूर शहर, म्हैसूर जिल्हा, मुंडा समुदाय आणि नागालँड हे १० लेख पूर्ण वाचून तपासले. सहा लेख अद्ययावत केले; चार लेख पुरावा किंवा बदलाची गरज नसल्याने तसेच ठेवले. सर्व १० लेखांचे title/H1 जुळले; References व तक्त्यांची रचना तपासली. तीन अंतर्गत लेखदुवे तपासले आणि तुटलेला दुवा आढळला नाही. content/index.md हा homepage source आहे; त्यात स्थिर लेखदुवे नाहीत. build.js सर्व १,१६४ लेखांमधून १,१५९ मार्ग, search-index.json आणि sitemap.xml तयार करतो, पण मुख्यपृष्ठावर फक्त निवडक स्थिर cards दाखवतो; त्यामुळे content/index.md मध्ये सर्व लेखांची पूर्ण यादी नाही. हा फरक बदल न करता मानवी निर्णयासाठी नोंदवला आहे. पुढील लेख nagar-taluka.md आहे."
+      "notes": "मुरुड-जंजिरा, मुरबाड, मूर्तिजापूर, मुरुड तालुका, म्यानमार, म्हैसूर पॅलेस, म्हैसूर शहर, म्हैसूर जिल्हा, मुंडा समुदाय आणि नागालँड हे १० लेख पूर्ण वाचून तपासले. सहा लेख अद्ययावत केले; चार लेख पुरावा किंवा बदलाची गरज नसल्याने तसेच ठेवले. सर्व १० लेखांचे title/H1 जुळले; References व तक्त्यांची रचना तपासली. तीन अंतर्गत लेखदुवे तपासले आणि तुटलेला दुवा आढळला नाही. content/index.md हा homepage source आहे; त्यात स्थिर लेखदुवे नाहीत. build.js सर्व १,१६४ लेखांमधून १,१५९ मार्ग, search-index.json आणि sitemap.xml तयार करतो, पण मुख्यपृष्ठावर फक्त निवडक स्थिर cards दाखवतो; त्यामुळे content/index.md मध्ये सर्व लेखांची पूर्ण यादी नाही. हा फरक बदल न करता मानवी निर्णयासाठी नोंदवला आहे. पुढील लेख nagar-taluka.md आहे.",
+      "checkpoint_commit": "361052fcd7894466023427b47f59a9e99ed84c9d"
     }
   ],
   "total_articles": 1164,
@@ -2115,7 +2116,7 @@
   "next_file": "nagar-taluka.md",
   "last_verified_main": "c31abec2101b88a08f3d4c15da3dee68ed0d60ec",
   "index_note": "content/index.md is a homepage source with no static article links. build.js derives article titles from all Markdown files, generates all article routes, search-index.json and sitemap.xml, but homepage cards are limited to selected featured slugs. Full static article listing is not present in content/index.md.",
-  "last_checkpoint_commit": "3243868ae56a6f7557bf2a4b56a85833b1ab76dd",
+  "last_checkpoint_commit": "361052fcd7894466023427b47f59a9e99ed84c9d",
   "last_run_date": "2026-11-30",
   "last_updated": "2026-11-30",
   "reviewed_files": [
