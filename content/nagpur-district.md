@@ -116,13 +116,12 @@ description: नागपूर जिल्हा हा महाराष्�
 
 ## संदर्भ
 
-1. [नागपूर जिल्हा, महाराष्ट्र शासन](https://nagpur.gov.in/)
-2. [महाराष्ट्र शासन](https://www.maharashtra.gov.in/)
-3. [भारताची जनगणना २०११](https://censusindia.gov.in/)
-4. [महाराष्ट्र आर्थिक व सांख्यिकी संचालनालय](https://mahades.maharashtra.gov.in/)
-5. [महाराष्ट्र सामाजिक-आर्थिक पुस्तिका](https://mahasdb.maharashtra.gov.in/files/DSP/home/Maharashtra_Handbook_2020_eng_mar_update.pdf)
-6. [Britannica — Maharashtra](https://www.britannica.com/place/Maharashtra)
+1. [नागपूर जिल्हा प्रशासन — भौगोलिक माहिती व हवामान](https://nagpur.gov.in/geography-climate/)
+2. [नागपूर जिल्हा प्रशासन — इतिहास](https://nagpur.gov.in/history/)
+3. [भारताची जनगणना २०११ — नागपूर जिल्हा जनगणना पुस्तिका, भाग XII-B (PCA)](https://censusindia.gov.in/nada/index.php/catalog/809/download/2886/DH_2011_2709_PART_B_DCHB_NAGPUR.pdf)
+4. [नागपूर जिल्हा प्रशासन — तहसील](https://nagpur.gov.in/tahsil/)
+5. [महाराष्ट्र शासन — अर्थ व सांख्यिकी आयुक्तालय](https://mahades.maharashtra.gov.in/)
 
 ---
 
-*शेवटचे संपादन: १८ नोव्हेंबर २०२६*
+*शेवटचे संपादन: १ डिसेंबर २०२६*
