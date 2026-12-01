@@ -36,7 +36,7 @@ description: दलित पँथर्सचे सहसंस्थाप�
 
 ## प्रमुख कामगिरी
 
-१९७२ मध्ये त्यांनी ज. वि. पवार व अरुण कांबळे यांच्यासमवेत दलित पँथर्सची स्थापना केली. अमेरिकेतील ब्लॅक पँथर्सच्या धर्तीवर उभी राहिलेली ही संस्था जातीय उतरंडीविरुद्ध लढण्यासाठी कार्यरत झाली.
+१९७२ मध्ये त्यांनी ज. वि. पवार यांच्यासह दलित पँथर्सची स्थापना केली. पुढे राजा ढाले यांच्यासह अनेक कार्यकर्ते या चळवळीत सहभागी झाले. अमेरिकेतील ब्लॅक पँथर्सच्या धर्तीवर उभी राहिलेली ही संस्था जातीय उतरंडीविरुद्ध लढण्यासाठी कार्यरत झाली.
 
 त्याच वर्षी 'गोलपिठा' हा त्यांचा पहिला कवितासंग्रह प्रसिद्ध झाला. मुंबईतील वेश्याव्यवसायाच्या भागाच्या नावाने प्रसिद्ध झालेल्या या संग्रहाने मराठी कवितेत नवा वास्तववाद आणला.
 
@@ -68,10 +68,10 @@ description: दलित पँथर्सचे सहसंस्थाप�
 
 ## संदर्भ
 
-1. [नामदेव ढसाळ — मराठी विकिपीडिया](https://mr.wikipedia.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%A6%E0%A5%87%E0%A4%B5_%E0%A4%A2%E0%A4%B8%E0%A4%BE%E0%A4%B3)
-2. [Namdeo Dhasal — English Wikipedia](https://en.wikipedia.org/wiki/Namdeo_Dhasal)
-3. [भारत सरकार](https://www.india.gov.in/)
+1. [The Indian Express — नामदेव ढसाळ यांचे निधन](https://indianexpress.com/article/india/maharashtra/poet-of-the-underworld-namdeo-dhasal-passes-away-at-64/)
+2. [The Indian Express — दलित पँथर्सचा इतिहास](https://indianexpress.com/article/opinion/columns/dalit-panthers-raja-dhale-maharashtra-history-headline-5839690/)
+3. [Poetry International — Namdeo Dhasal](https://www.poetryinternational.com/en/poets-poems/poets/poet/102-10525_Dhasal)
 
 ---
 
-*शेवटचे संपादन: १८ नोव्हेंबर २०२६*
+*शेवटचे संपादन: १ डिसेंबर २०२६*
