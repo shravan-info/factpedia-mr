@@ -1,5 +1,5 @@
 {
-  "next_index": 678,
+  "next_index": 688,
   "cycle": 2,
   "runs": [
     {
@@ -2038,6 +2038,147 @@
           "reason": "Added specific Mandya District Administration sources for Brindavan Garden and Srirangapatna after correcting their district attribution."
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "checked": 10,
+      "range": [
+        "nagar-taluka.md",
+        "namibia.md"
+      ],
+      "reviewed_files": [
+        "content/nagar-taluka.md",
+        "content/nagpur-city.md",
+        "content/nagpur-district.md",
+        "content/nagpur-rural-taluka.md",
+        "content/nagpur-taluka.md",
+        "content/nainital-city.md",
+        "content/nairobi-city.md",
+        "content/nalanda.md",
+        "content/namdev-dhasal.md",
+        "content/namibia.md"
+      ],
+      "updated_articles": [
+        "content/nagar-taluka.md",
+        "content/nagpur-city.md",
+        "content/nagpur-district.md",
+        "content/nagpur-rural-taluka.md",
+        "content/nagpur-taluka.md",
+        "content/nainital-city.md",
+        "content/nairobi-city.md",
+        "content/nalanda.md",
+        "content/namdev-dhasal.md",
+        "content/namibia.md"
+      ],
+      "unchanged_articles": [],
+      "internal_links_checked": 3,
+      "broken_internal_links": 0,
+      "title_frontmatter_checks": 10,
+      "title_frontmatter_matches": 10,
+      "references_sections_checked": 10,
+      "table_structure_checks": 10,
+      "footer_dates_refreshed": 10,
+      "article_files": 1164,
+      "generated_article_routes": 1159,
+      "legacy_redirects": 5,
+      "index_checked": true,
+      "index_changed": false,
+      "index_markdown_links": 0,
+      "index_static_article_links": 0,
+      "duplicate_slugs": 0,
+      "new_articles_added": 0,
+      "next_index": 688,
+      "next_file": "nana-patekar.md",
+      "cycle": 2,
+      "base_commit": "1e736313d9a80e12a26c546097887cccc210d1c6",
+      "content_commit": "5f54ea779422272a20e96bad12cede7781ab9178",
+      "article_commits": [
+        {
+          "path": "content/nagar-taluka.md",
+          "commit": "1c739cc45744c46ea48127ce8c4f47124b9c78fd",
+          "blob": "82d063ef4d6801793912bc46d5c462ce0f939072"
+        },
+        {
+          "path": "content/nagpur-city.md",
+          "commit": "c286319e193cce02a02862764f358d370c12f13e",
+          "blob": "c1188e52a1ea065581e46ac30572eb2baddf5036"
+        },
+        {
+          "path": "content/nagpur-district.md",
+          "commit": "5f54ea779422272a20e96bad12cede7781ab9178",
+          "blob": "1b097e419135d72bc98892573d1c6dc15dca3892"
+        },
+        {
+          "path": "content/nagpur-rural-taluka.md",
+          "commit": "8f28beaa70a3720a57676b639cc46b85d0b9a926",
+          "blob": "8dcda06ee679b7758efaef4bcb557a4ea15cf371"
+        },
+        {
+          "path": "content/nagpur-taluka.md",
+          "commit": "9400d4c3bea4cc55a11edcaddb722419e7f5916d",
+          "blob": "dfcb06a9f0927079e3299c4bd8ace91f59b9abf5"
+        },
+        {
+          "path": "content/nainital-city.md",
+          "commit": "e5f85aff08f5ffd3eaa500e1c8956b726c4c5737",
+          "blob": "991fc4d935769123e734b2da740b2feb93eaa291"
+        },
+        {
+          "path": "content/nairobi-city.md",
+          "commit": "1c99d9d7093128f610c46530a3e8075a53dabebf",
+          "blob": "9ee37ca85ebb93a36b998a13a9d925e9504d9b63"
+        },
+        {
+          "path": "content/nalanda.md",
+          "commit": "6829b2d3092954602cc1b709d6617e491858436a",
+          "blob": "8d2f47b52e757e4fe951658c86fc4d1a95d971d3"
+        },
+        {
+          "path": "content/namdev-dhasal.md",
+          "commit": "e7ea1f798a22df85fe6b361d1670240e39c9a010",
+          "blob": "024b8bf3d2fc867e3155b11bd1993e49293503b7"
+        },
+        {
+          "path": "content/namibia.md",
+          "commit": "5fc4efc6d35d4457a141ca7621db3e4036a3c801",
+          "blob": "d80170bbae38d47ea4f54ed1792adde5b8217f0e"
+        }
+      ],
+      "followup_commits": [
+        {
+          "path": "content/nagpur-city.md",
+          "commit": "c286319e193cce02a02862764f358d370c12f13e",
+          "blob": "c1188e52a1ea065581e46ac30572eb2baddf5036",
+          "reason": "Replaced a guessed direct PDF URL with the verified Census of India Nagpur DCHB catalog page."
+        },
+        {
+          "path": "content/nagpur-district.md",
+          "commit": "5f54ea779422272a20e96bad12cede7781ab9178",
+          "blob": "1b097e419135d72bc98892573d1c6dc15dca3892",
+          "reason": "Replaced a guessed direct PDF URL with the verified Census of India Nagpur DCHB catalog page."
+        }
+      ],
+      "corrections": [
+        "nagar-taluka.md, nagpur-rural-taluka.md, nagpur-taluka.md: generic district-homepage references replaced with official taluka/tahsil directory pages.",
+        "nagpur-city.md: generic administration and Census links replaced with Nagpur district administrative-setup and the specific Census of India Nagpur District Census Handbook catalog.",
+        "nagpur-district.md: official geography, history, tahsil and the specific Census DCHB references added; Census 2011 values were retained because they match the DCHB, despite conflicting values on the district demography webpage.",
+        "nainital-city.md: corrected P. Barron's discovery chronology — 1839 encounter/discovery, with the newspaper report appearing in 1841; replaced broad tourism and Census links with official destination and PCA catalog pages.",
+        "nairobi-city.md: corrected Uganda Railway construction start from 1894 to 30 May 1896; added Kenya Railways, Kenya Presidential Library, UNEP FAQ and KNBS Census references. The 1907 capital date was retained and checked against Kenya's Presidential Library.",
+        "nalanda.md: corrected the knowledge-transmission period from about 700 to 800 years; changed the end-of-institution chronology to the 13th century; clarified that the Nalanda University Act was passed in 2010 and its first students enrolled in September 2014.",
+        "namdev-dhasal.md: corrected Dalit Panthers founding account by replacing the unsupported co-founder attribution to Arun Kamble with J. V. Pawar; clarified Raja Dhale's later participation; removed Wikipedia and generic India.gov references in favour of Indian Express and Poetry International.",
+        "namibia.md: merged duplicated regional-cooperation and education/development sections; replaced generic government/UNESCO/NSA links with the Constitution and the specific 2023 Census page."
+      ],
+      "human_review_flags_added": [
+        "content/nagpur-district.md: नागपूर जिल्हा प्रशासनाच्या Demography पृष्ठावर २०११ ची लोकसंख्या ४६,५३,१७१, लिंग गुणोत्तर ९४८ आणि साक्षरता ८९.५२% दिली आहे; Census of India च्या नागपूर DCHB मध्ये लोकसंख्या ४६,५३,५७०, लिंग गुणोत्तर ९५१ आणि साक्षरता ८८.३९% आहे. लेखात DCHB चे आकडे ठेवले आहेत; जिल्हा पोर्टलवरील विसंगतीची अधिकृत स्पष्टीकरणासह पडताळणी आवश्यक.",
+        "content/nagpur-district.md: १४ पंचायत समित्या आणि ८४ महसूल मंडळे या दाव्यांना या बॅचमध्ये विशिष्ट अधिकृत यादी मिळाली नाही. १४ तहसीलांची नोंद उपलब्ध आहे; पंचायत समित्या व महसूल मंडळांची संख्या स्वतंत्रपणे पडताळावी.",
+        "content/nagar-taluka.md: अहिल्यानगरच्या अधिकृत तालुका यादीने नगर तालुक्याचे प्रशासकीय अस्तित्व पुष्टी होते; परंतु लेखातील शेती, नदी, वाहतूक आणि स्थानिक अर्थव्यवस्थेचे तपशील अधिक विशिष्ट प्राथमिक स्रोतांनी पडताळणे आवश्यक.",
+        "content/nagpur-rural-taluka.md आणि content/nagpur-taluka.md: नागपूर जिल्हा तहसीलदार निर्देशिकेचा संदर्भ जोडला; परंतु शेती, स्थानिक भूगोल व वाहतुकीच्या दाव्यांसाठी तालुका-विशिष्ट सरकारी/जनगणना स्रोत अद्याप अपुरे.",
+        "content/nainital-city.md: १,९३८ मीटर ही अचूक उंची स्वतंत्र प्राथमिक स्रोताने पडताळता आली नाही; उत्तराखंड पर्यटन विभाग शहराची उंची सुमारे २,००० मीटर सांगतो. २०११ ची सुमारे ४१ हजार लोकसंख्या थेट PCA पंक्तीतून पुन्हा जुळवणे आवश्यक.",
+        "content/nairobi-city.md: लेखातील नैरोबी शहर-काउंटी क्षेत्रफळ सुमारे ६९६ चौ. किमी आहे; Kenya National Bureau of Statistics च्या २०१९ Census मध्ये जमिनीचे क्षेत्रफळ ७०३.९ चौ. किमी दिले आहे. प्रशासकीय सीमा/मोजणी पद्धतीतील फरक पडताळणे आवश्यक.",
+        "content/nalanda.md: नालंदा ग्रंथालयांच्या तीन इमारतींची नावे आणि आगीच्या घटनेचे तपशील यांसाठी अधिक मजबूत पुरातत्त्वीय/ऐतिहासिक प्राथमिक स्रोत आवश्यक; UNESCO च्या पुष्टी झालेल्या ८०० वर्षे व १३व्या शतकातील अवसान या माहितीनुसार मुख्य कालक्रम दुरुस्त केला.",
+        "content/namdev-dhasal.md: 'गोलपिठा'च्या प्रकाशनवर्षाबाबत स्रोतांमध्ये १९७१ व १९७२ अशी विसंगती आहे (Indian Express विरुद्ध Poetry International); लेखात १९७२ ठेवले. जन्मतारीख/जन्मगाव, महाराष्ट्र राज्य पुरस्कारांची अचूक संख्या आणि २००४ च्या साहित्य अकादमी सन्मानाचे अधिकृत नाव स्वतंत्ररीत्या पडताळावे."
+      ],
+      "notes": "नागर तालुका, नागपूर शहर, नागपूर जिल्हा, नागपूर ग्रामीण तालुका, नागपूर तालुका, नैनीताल शहर, नैरोबी, नालंदा महाविहार, नामदेव ढसाळ आणि नामिबिया हे १० लेख पूर्ण वाचून तपासले. सर्व १० लेख अद्ययावत केले; यांपैकी काही बदल तथ्यदुरुस्तीचे, तर काही विशिष्ट सरकारी/संस्थात्मक संदर्भ व लेखरचना सुधारण्याचे होते. १०/१० frontmatter title आणि H1 जुळले; References व तक्त्यांची रचना तपासली. तीन अंतर्गत लेखदुवे तपासले; तुटलेला दुवा आढळला नाही. content/index.md हा homepage source आहे; त्यात स्थिर लेखदुवे नाहीत. build.js सर्व १,१६४ लेखांमधून १,१५९ लेखमार्ग, search-index.json आणि sitemap.xml तयार करतो; पाच legacy URL redirects आहेत. त्यामुळे मुख्यपृष्ठावर सर्व लेखांची स्थिर यादी नाही, परंतु generated routes/search/sitemap मध्ये सर्व लेख समाविष्ट होतात. संपूर्ण repository मधील title-to-frontmatter तुलना अजून बाकी आहे. पुढील लेख content/nana-patekar.md आहे."
     }
   ],
   "total_articles": 1164,
@@ -2129,14 +2270,22 @@
     "content/mysore-palace.md: राजवाड्याची सध्याची कायदेशीर मालकी आणि वोडेयार घराण्याच्या सदस्यांचे सध्याचे वास्तव्य स्वतंत्र प्राथमिक स्रोताने निश्चित झाले नाही. म्हणून संयुक्त मालकी व आजचे वास्तव्य दर्शवणारी वाक्ये काढून अधिकृत जिल्हा नोंदीतील Residential Museum माहिती ठेवली.",
     "content/mysuru-district.md: जिल्हा प्रशासनाच्या सांख्यिकी पृष्ठावर क्षेत्रफळ ६,३०७ चौ. किमी व ८ तालुके, तर जिल्हा नकाशा/तालुका पृष्ठांवर क्षेत्रफळ ६,८५४ चौ. किमी व ९ तालुका नावे दिसतात. क्षेत्रफळ व तालुका संख्या महसूल अधिसूचनेतून पडताळणे आवश्यक.",
     "content/mysuru-district.md: 'खसखस' हे जिल्ह्यातील प्रमुख पीक असल्याचा दावा अधिकृत कृषी आकडेवारीतून या बॅचमध्ये पुष्टी झाला नाही; दाव्यात बदल केलेला नाही.",
-    "content/mysore-palace.md: महाराणी केम्पनंजम्मन्नी यांच्या बांधकामातील नेमक्या भूमिकेबाबत प्राथमिक स्रोत आणि वास्तुविशारदांच्या सहकार्याविषयी अधिक मजबूत दस्तऐवजी पुष्टी आवश्यक; अप्रमाणित वास्तुविशारद-सहकार्याचा उल्लेख तक्त्यातून काढला."
+    "content/mysore-palace.md: महाराणी केम्पनंजम्मन्नी यांच्या बांधकामातील नेमक्या भूमिकेबाबत प्राथमिक स्रोत आणि वास्तुविशारदांच्या सहकार्याविषयी अधिक मजबूत दस्तऐवजी पुष्टी आवश्यक; अप्रमाणित वास्तुविशारद-सहकार्याचा उल्लेख तक्त्यातून काढला.",
+    "content/nagpur-district.md: नागपूर जिल्हा प्रशासनाच्या Demography पृष्ठावर २०११ ची लोकसंख्या ४६,५३,१७१, लिंग गुणोत्तर ९४८ आणि साक्षरता ८९.५२% दिली आहे; Census of India च्या नागपूर DCHB मध्ये लोकसंख्या ४६,५३,५७०, लिंग गुणोत्तर ९५१ आणि साक्षरता ८८.३९% आहे. लेखात DCHB चे आकडे ठेवले आहेत; जिल्हा पोर्टलवरील विसंगतीची अधिकृत स्पष्टीकरणासह पडताळणी आवश्यक.",
+    "content/nagpur-district.md: १४ पंचायत समित्या आणि ८४ महसूल मंडळे या दाव्यांना या बॅचमध्ये विशिष्ट अधिकृत यादी मिळाली नाही. १४ तहसीलांची नोंद उपलब्ध आहे; पंचायत समित्या व महसूल मंडळांची संख्या स्वतंत्रपणे पडताळावी.",
+    "content/nagar-taluka.md: अहिल्यानगरच्या अधिकृत तालुका यादीने नगर तालुक्याचे प्रशासकीय अस्तित्व पुष्टी होते; परंतु लेखातील शेती, नदी, वाहतूक आणि स्थानिक अर्थव्यवस्थेचे तपशील अधिक विशिष्ट प्राथमिक स्रोतांनी पडताळणे आवश्यक.",
+    "content/nagpur-rural-taluka.md आणि content/nagpur-taluka.md: नागपूर जिल्हा तहसीलदार निर्देशिकेचा संदर्भ जोडला; परंतु शेती, स्थानिक भूगोल व वाहतुकीच्या दाव्यांसाठी तालुका-विशिष्ट सरकारी/जनगणना स्रोत अद्याप अपुरे.",
+    "content/nainital-city.md: १,९३८ मीटर ही अचूक उंची स्वतंत्र प्राथमिक स्रोताने पडताळता आली नाही; उत्तराखंड पर्यटन विभाग शहराची उंची सुमारे २,००० मीटर सांगतो. २०११ ची सुमारे ४१ हजार लोकसंख्या थेट PCA पंक्तीतून पुन्हा जुळवणे आवश्यक.",
+    "content/nairobi-city.md: लेखातील नैरोबी शहर-काउंटी क्षेत्रफळ सुमारे ६९६ चौ. किमी आहे; Kenya National Bureau of Statistics च्या २०१९ Census मध्ये जमिनीचे क्षेत्रफळ ७०३.९ चौ. किमी दिले आहे. प्रशासकीय सीमा/मोजणी पद्धतीतील फरक पडताळणे आवश्यक.",
+    "content/nalanda.md: नालंदा ग्रंथालयांच्या तीन इमारतींची नावे आणि आगीच्या घटनेचे तपशील यांसाठी अधिक मजबूत पुरातत्त्वीय/ऐतिहासिक प्राथमिक स्रोत आवश्यक; UNESCO च्या पुष्टी झालेल्या ८०० वर्षे व १३व्या शतकातील अवसान या माहितीनुसार मुख्य कालक्रम दुरुस्त केला.",
+    "content/namdev-dhasal.md: 'गोलपिठा'च्या प्रकाशनवर्षाबाबत स्रोतांमध्ये १९७१ व १९७२ अशी विसंगती आहे (Indian Express विरुद्ध Poetry International); लेखात १९७२ ठेवले. जन्मतारीख/जन्मगाव, महाराष्ट्र राज्य पुरस्कारांची अचूक संख्या आणि २००४ च्या साहित्य अकादमी सन्मानाचे अधिकृत नाव स्वतंत्ररीत्या पडताळावे."
   ],
-  "next_file": "nagar-taluka.md",
-  "last_verified_main": "d630b9de4b54c6da4fc732c66064330c2752d92e",
+  "next_file": "nana-patekar.md",
+  "last_verified_main": "5f54ea779422272a20e96bad12cede7781ab9178",
   "index_note": "content/index.md is a homepage source with no static article links. build.js derives article titles from all Markdown files, generates all article routes, search-index.json and sitemap.xml, but homepage cards are limited to selected featured slugs. Full static article listing is not present in content/index.md.",
-  "last_checkpoint_commit": "572cc87d4731fb67e6ca38102c33b4d995df2115",
-  "last_run_date": "2026-11-30",
-  "last_updated": "2026-11-30",
+  "last_checkpoint_commit": "5f54ea779422272a20e96bad12cede7781ab9178",
+  "last_run_date": "2026-12-01",
+  "last_updated": "2026-12-01",
   "reviewed_files": [
     "content/moon.md",
     "content/morarji-desai.md",
@@ -2167,7 +2316,17 @@
     "content/mysore-palace.md",
     "content/mysuru-city.md",
     "content/mysuru-district.md",
-    "content/nagaland.md"
+    "content/nagaland.md",
+    "content/nagar-taluka.md",
+    "content/nagpur-city.md",
+    "content/nagpur-district.md",
+    "content/nagpur-rural-taluka.md",
+    "content/nagpur-taluka.md",
+    "content/nainital-city.md",
+    "content/nairobi-city.md",
+    "content/nalanda.md",
+    "content/namdev-dhasal.md",
+    "content/namibia.md"
   ],
   "updated_files": [
     "content/mgnrega.md",
@@ -2199,7 +2358,17 @@
     "content/murud-taluka.md",
     "content/myanmar.md",
     "content/mysore-palace.md",
-    "content/mysuru-district.md"
+    "content/mysuru-district.md",
+    "content/nagar-taluka.md",
+    "content/nagpur-city.md",
+    "content/nagpur-district.md",
+    "content/nagpur-rural-taluka.md",
+    "content/nagpur-taluka.md",
+    "content/nainital-city.md",
+    "content/nairobi-city.md",
+    "content/nalanda.md",
+    "content/namdev-dhasal.md",
+    "content/namibia.md"
   ],
   "verified_no_change": [
     "content/mangaon-taluka.md",
