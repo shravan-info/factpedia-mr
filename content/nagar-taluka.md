@@ -39,11 +39,11 @@ description: नगर तालुक्याचे स्थान, भूग
 
 ## संदर्भ
 
-1. [अहिल्यानगर जिल्हा प्रशासन — अधिकृत संकेतस्थळ](https://ahilyanagar.gov.in/)
+1. [अहिल्यानगर जिल्हा प्रशासन — तालुका यादी](https://ahilyanagar.maharashtra.gov.in/en/taluka/)
 2. [महाराष्ट्र शासन — महाभूमी तालुका व गाव निर्देशिका](https://mahavillages.mahabhumi.gov.in/all_list.php)
 3. [महाराष्ट्र शासन — जिल्हा सामाजिक व आर्थिक समालोचन](https://mahades.maharashtra.gov.in/)
 4. [भारताची जनगणना — २०११](https://censusindia.gov.in/)
 
 ---
 
-*शेवटचे संपादन: १८ नोव्हेंबर २०२६*
+*शेवटचे संपादन: १ डिसेंबर २०२६*
