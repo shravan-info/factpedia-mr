@@ -96,7 +96,7 @@ description: नागपूर शहराचा इतिहास, भूग
 4. [महाराष्ट्र पर्यटन — नागपूर जिल्हा](https://maharashtratourism.gov.in/districts/nagpur/)
 5. [नागपूर जिल्हा प्रशासन — अर्थव्यवस्था](https://nagpur.gov.in/economy/)
 6. [नागपूर महानगरपालिका — अधिकृत संकेतस्थळ](https://www.nmcnagpur.gov.in/)
-7. [भारताची जनगणना २०११ — नागपूर जिल्हा जनगणना पुस्तिका, भाग XII-B (PCA)](https://censusindia.gov.in/nada/index.php/catalog/809/download/2886/DH_2011_2709_PART_B_DCHB_NAGPUR.pdf)
+7. [भारताची जनगणना २०११ — नागपूर जिल्हा जनगणना पुस्तिका, भाग XII-B (PCA)](https://www.censusindia.gov.in/nada/index.php/catalog/809)
 
 ---
 
