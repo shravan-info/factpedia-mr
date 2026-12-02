@@ -65,7 +65,7 @@ description: महाराष्ट्राचे माजी मुख्�
 3. [लोकसभेचे विद्यमान सदस्य — डिजिटल संसद](https://sansad.in/ls/members)
 4. [पंतप्रधानांचा यशोभूमी कार्यक्रम — केंद्रीय MSME मंत्री म्हणून नारायण राणे यांचा उल्लेख](https://www.pmindia.gov.in/en/news_updates/pm-dedicates-phase-1-of-india-international-convention-and-expo-centre-yashobhoomi-to-the-nation-in-new-delhi/)
 5. [केंद्रीय मंत्रिमंडळाची ९ जून २०२४ ची यादी — MSME खात्याची जबाबदारी जि. राम मांझी यांच्याकडे](https://www.pmindia.gov.in/en/assets-and-liabilities-of-the-union-council-of-ministers-2023-2024-as-on-09-06-2024/)
-6. [२०२४ लोकसभा निवडणूक — रत्नागिरी-सिंधुदुर्ग मतदारसंघातील निकाल](https://www.hindustantimes.com/india-news/maharashtra-lok-sabha-election-results-2024-live-updates-mumbai-bjp-ncp-congress-shiv-sena-uddhav-thackeray-latest-news-101717469373743-amp.html)
+6. [भारत निवडणूक आयोग — २०२४ लोकसभा निवडणुकीतील यशस्वी उमेदवारांची अधिकृत यादी](https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/4-List-Of-Successful-Candidate.pdf#page=14)
 ---
 
 *शेवटचे संपादन: २ डिसेंबर २०२६*
