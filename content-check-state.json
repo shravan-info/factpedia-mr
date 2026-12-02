@@ -2234,7 +2234,7 @@
       "next_file": "narayana-guru.md",
       "cycle": 2,
       "base_commit": "2af2255d3bebd05ca329fbbd7a4a4a9271204d23",
-      "content_commit": "6564ea48245d727963ef87abce4d2c5de25e0917",
+      "content_commit": "122d5dd05e1830ce7ea1b64a894e74e00fe53cc1",
       "article_commits": [
         {
           "path": "content/nana-patekar.md",
@@ -2266,7 +2266,7 @@
         },
         {
           "path": "content/narayan-rane.md",
-          "commit": "a530c1cb91daed2d78b030ad13861190b1cacb93"
+          "commit": "122d5dd05e1830ce7ea1b64a894e74e00fe53cc1"
         }
       ],
       "corrections": [
@@ -2277,7 +2277,7 @@
         "nandurbar-district.md: corrected average rainfall from 877 mm to 767 mm and corrected Sardar Sarovar's location to the Narmada in Gujarat; Prakasha is described as a Tapi-side pilgrimage site.",
         "nandurbar-taluka.md: corrected the broad north-hilly/south-plain claim to reflect GSDA's southern hilly areas within Nandurbar taluka; replaced generic references.",
         "napoleon-bonaparte.md: corrected the Louisiana Purchase year to 1803 and clarified the scope of the 20 May 1802 slavery law and Napoleon's later colonial instructions.",
-        "narayan-rane.md: corrected birth date and birthplace from the Government of India member profile, corrected the MSME portfolio designation and 2021–2024 minister period, and recorded the 2024 Ratnagiri-Sindhudurg Lok Sabha victory."
+        "narayan-rane.md: corrected birth date and birthplace from the Government of India member profile, corrected the MSME portfolio designation and 2021–2024 minister period, and recorded the 2024 Ratnagiri-Sindhudurg Lok Sabha victory. The 2024 constituency result reference was replaced with the Election Commission of India's official successful-candidates list."
       ],
       "human_review_flags_added": [
         "content/nanded-district.md: उमरी तालुका भोकर तालुक्याचे विभाजन करून निर्माण झाला हा दावा उपलब्ध जिल्हा-प्रशासनाच्या सध्याच्या तालुका यादीतून पुष्टी होत नाही; निर्मितीची तारीख व अधिसूचना महसूल विभागाच्या ऐतिहासिक नोंदीतून तपासावी.",
@@ -2289,7 +2289,14 @@
       ],
       "notes": "१० लेख पूर्ण वाचून तपासले; ८ लेख अद्ययावत केले आणि २ लेख बदल न करता ठेवले. १०/१० frontmatter title-H1 जुळले; References आणि तक्ते तपासले. या बॅचमधील २ अंतर्गत दुवे वैध आहेत. content/index.md हा homepage source आहे आणि त्यात स्थिर article links नाहीत. build.js सर्व १,१६४ Markdown लेख गोळा करतो, पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण यादी /sitemap.xml मध्ये आहे. सर्व १,१६४ लेखांचे title-to-frontmatter matching अजून पूर्ण झालेले नाही. Historical coverage caveat: 13 earlier bulk-run records have counts and range endpoints but no complete filename lists, and some range spans do not equal their checked counts. The exact cumulative remaining count cannot be asserted; the alphabetical cursor is not proof that all earlier files were reviewed.",
       "coverage_reconciliation_required": true,
-      "coverage_note": "महत्त्वाची मर्यादा: जुन्या १३ bulk-run नोंदींमध्ये checked संख्या व सुरुवातीचा/शेवटचा slug आहे, परंतु प्रत्येक तपासलेल्या फाइलचे नाव नाही. काही नोंदींतील range मध्ये असलेल्या लेखांची संख्या checked संख्येशी जुळत नाही. त्यामुळे त्या runs मधील नेमक्या फाइल्स व संपूर्ण repository मधील उर्वरित लेखांची अचूक संख्या सुरक्षितपणे मोजता येत नाही. ३६ run नोंदींमध्ये २११ अद्वितीय फाइलनावे स्पष्टपणे नोंदली आहेत; पुढील audit मध्ये जुने bulk ranges reconcile करणे आवश्यक आहे. next_file हा पुढील alphabetical cursor आहे, त्याआधीचे सर्व लेख तपासले गेले याचा पुरावा नाही."
+      "coverage_note": "महत्त्वाची मर्यादा: जुन्या १३ bulk-run नोंदींमध्ये checked संख्या व सुरुवातीचा/शेवटचा slug आहे, परंतु प्रत्येक तपासलेल्या फाइलचे नाव नाही. काही नोंदींतील range मध्ये असलेल्या लेखांची संख्या checked संख्येशी जुळत नाही. त्यामुळे त्या runs मधील नेमक्या फाइल्स व संपूर्ण repository मधील उर्वरित लेखांची अचूक संख्या सुरक्षितपणे मोजता येत नाही. ३६ run नोंदींमध्ये २११ अद्वितीय फाइलनावे स्पष्टपणे नोंदली आहेत; पुढील audit मध्ये जुने bulk ranges reconcile करणे आवश्यक आहे. next_file हा पुढील alphabetical cursor आहे, त्याआधीचे सर्व लेख तपासले गेले याचा पुरावा नाही.",
+      "followup_commits": [
+        {
+          "path": "content/narayan-rane.md",
+          "commit": "122d5dd05e1830ce7ea1b64a894e74e00fe53cc1",
+          "reason": "Replaced the live-blog election reference with the Election Commission of India's official 2024 successful-candidates list."
+        }
+      ]
     }
   ],
   "total_articles": 1164,
@@ -2398,9 +2405,9 @@
     "content/nana-patekar.md: लेखात पूर्ण नाव 'विश्वनाथ पाटेकर' दिले आहे, तर २०१३ च्या Padma Gazette मध्ये 'Nana Gajanan Patekar' असे नाव आहे; जन्मनाव/कायदेशीर नाव आणि पुरस्कार नोंदीतील नाव यांचा विश्वसनीय प्राथमिक नोंदींवरून मेळ घालावा."
   ],
   "next_file": "narayana-guru.md",
-  "last_verified_main": "6564ea48245d727963ef87abce4d2c5de25e0917",
+  "last_verified_main": "122d5dd05e1830ce7ea1b64a894e74e00fe53cc1",
   "index_note": "content/index.md हा homepage source आहे; त्यात स्थिर article links नाहीत. build.js content/ मधील १,१६४ Markdown लेख गोळा करून पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण canonical लेखसूची /sitemap.xml मध्ये आहे. सर्व लेखांचे title-to-frontmatter matching अजून बाकी आहे.",
-  "last_checkpoint_commit": "3aa3e35f3857fcd9d22da665ef00a8bb0687d79d",
+  "last_checkpoint_commit": "17d0b2a4c8a65fb7576a3ed8304805c23b7ef1fc",
   "last_run_date": "2026-12-02",
   "last_updated": "2026-12-02",
   "reviewed_files": [
@@ -2582,6 +2589,11 @@
       "path": "content/napoleon-bonaparte.md",
       "commit": "6564ea48245d727963ef87abce4d2c5de25e0917",
       "reason": "Refined the 1802 slavery-law wording to match Fondation Napoléon's published analysis."
+    },
+    {
+      "path": "content/narayan-rane.md",
+      "commit": "122d5dd05e1830ce7ea1b64a894e74e00fe53cc1",
+      "reason": "Replaced the live-blog election reference with the Election Commission of India's official 2024 successful-candidates list."
     }
   ],
   "coverage_reconciliation_required": true,
