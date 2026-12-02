@@ -93,12 +93,12 @@ description: नांदेड शहराचा इतिहास, गोद
 ## संदर्भ
 
 1. [नांदेड जिल्हा प्रशासन — जिल्ह्याची माहिती](https://nanded.gov.in/en/about-district/)
-2. [नांदेड जिल्हा प्रशासन — पर्यटनस्थळे](https://nanded.gov.in/en/tourist-places/)
-3. [नांदेड जिल्हा न्यायालय — इतिहास](https://nanded.dcourts.gov.in/about-department/history/)
-4. [महाराष्ट्र भूजल सर्वेक्षण व विकास यंत्रणा — नांदेड जिल्हा](https://gsda.maharashtra.gov.in/en-district-nanded/)
-5. [स्वामी रामानंद तीर्थ मराठवाडा विद्यापीठ — अधिकृत संकेतस्थळ](https://srtmun.ac.in/)
-6. [भारताची जनगणना २०११ — नांदेड जिल्हा, नगर व प्रभागनिहाय प्राथमिक जनगणना सारांश](https://censusindia.gov.in/nada/index.php/catalog/6702)
-7. [राज्य पुनर्रचना अधिनियम, १९५६ — भारत सरकार](https://www.indiacode.nic.in/bitstream/123456789/1680/1/a1956-37.pdf#page=6)
+2. [नांदेड-वाघाळा शहराचा विकास आराखडा — महाराष्ट्र रिमोट सेन्सिंग अॅप्लिकेशन सेंटर](https://mrsac.gov.in/writereaddata/MRSAC/zip-files/15623158785d1f0c663c577New_folder/files/basic-html/page2.html)
+4. [नांदेड जिल्हा न्यायालय — इतिहास](https://nanded.dcourts.gov.in/about-department/history/)
+5. [महाराष्ट्र भूजल सर्वेक्षण व विकास यंत्रणा — नांदेड जिल्हा](https://gsda.maharashtra.gov.in/en-district-nanded/)
+6. [स्वामी रामानंद तीर्थ मराठवाडा विद्यापीठ — अधिकृत संकेतस्थळ](https://srtmun.ac.in/)
+7. [भारताची जनगणना २०११ — नांदेड जिल्हा, नगर व प्रभागनिहाय प्राथमिक जनगणना सारांश](https://censusindia.gov.in/nada/index.php/catalog/6702)
+8. [राज्य पुनर्रचना अधिनियम, १९५६ — भारत सरकार](https://www.indiacode.nic.in/bitstream/123456789/1680/1/a1956-37.pdf#page=6)
 
 ---
 
