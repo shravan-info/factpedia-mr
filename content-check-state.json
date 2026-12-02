@@ -1,5 +1,5 @@
 {
-  "next_index": 688,
+  "next_index": 698,
   "cycle": 2,
   "runs": [
     {
@@ -2179,6 +2179,115 @@
         "content/namdev-dhasal.md: 'गोलपिठा'च्या प्रकाशनवर्षाबाबत स्रोतांमध्ये १९७१ व १९७२ अशी विसंगती आहे (Indian Express विरुद्ध Poetry International); लेखात १९७२ ठेवले. जन्मतारीख/जन्मगाव, महाराष्ट्र राज्य पुरस्कारांची अचूक संख्या आणि २००४ च्या साहित्य अकादमी सन्मानाचे अधिकृत नाव स्वतंत्ररीत्या पडताळावे."
       ],
       "notes": "नागर तालुका, नागपूर शहर, नागपूर जिल्हा, नागपूर ग्रामीण तालुका, नागपूर तालुका, नैनीताल शहर, नैरोबी, नालंदा महाविहार, नामदेव ढसाळ आणि नामिबिया हे १० लेख पूर्ण वाचून तपासले. सर्व १० लेख अद्ययावत केले; यांपैकी काही बदल तथ्यदुरुस्तीचे, तर काही विशिष्ट सरकारी/संस्थात्मक संदर्भ व लेखरचना सुधारण्याचे होते. १०/१० frontmatter title आणि H1 जुळले; References व तक्त्यांची रचना तपासली. तीन अंतर्गत लेखदुवे तपासले; तुटलेला दुवा आढळला नाही. content/index.md हा homepage source आहे; त्यात स्थिर लेखदुवे नाहीत. build.js सर्व १,१६४ लेखांमधून १,१५९ लेखमार्ग, search-index.json आणि sitemap.xml तयार करतो; पाच legacy URL redirects आहेत. त्यामुळे मुख्यपृष्ठावर सर्व लेखांची स्थिर यादी नाही, परंतु generated routes/search/sitemap मध्ये सर्व लेख समाविष्ट होतात. संपूर्ण repository मधील title-to-frontmatter तुलना अजून बाकी आहे. पुढील लेख content/nana-patekar.md आहे."
+    },
+    {
+      "date": "2026-12-02",
+      "checked": 10,
+      "range": [
+        "nana-patekar.md",
+        "narayan-rane.md"
+      ],
+      "reviewed_files": [
+        "content/nana-patekar.md",
+        "content/nanded-city.md",
+        "content/nanded-district.md",
+        "content/nandgaon-khandeshwar-taluka.md",
+        "content/nandgaon-taluka.md",
+        "content/nandura-taluka.md",
+        "content/nandurbar-district.md",
+        "content/nandurbar-taluka.md",
+        "content/napoleon-bonaparte.md",
+        "content/narayan-rane.md"
+      ],
+      "updated_articles": [
+        "content/nana-patekar.md",
+        "content/nanded-city.md",
+        "content/nanded-district.md",
+        "content/nandgaon-khandeshwar-taluka.md",
+        "content/nandurbar-district.md",
+        "content/nandurbar-taluka.md",
+        "content/napoleon-bonaparte.md",
+        "content/narayan-rane.md"
+      ],
+      "unchanged_articles": [
+        "content/nandgaon-taluka.md",
+        "content/nandura-taluka.md"
+      ],
+      "internal_links_checked": 2,
+      "broken_internal_links": 0,
+      "title_frontmatter_checks": 10,
+      "title_frontmatter_matches": 10,
+      "references_sections_checked": 10,
+      "table_structure_checks": 10,
+      "footer_dates_refreshed": 8,
+      "article_files": 1164,
+      "generated_article_routes": 1159,
+      "legacy_redirects": 5,
+      "search_documents": 1159,
+      "index_checked": true,
+      "index_changed": false,
+      "index_markdown_links": 0,
+      "index_static_article_links": 0,
+      "duplicate_slugs": 0,
+      "new_articles_added": 0,
+      "next_index": 698,
+      "next_file": "narayana-guru.md",
+      "cycle": 2,
+      "base_commit": "2af2255d3bebd05ca329fbbd7a4a4a9271204d23",
+      "content_commit": "6564ea48245d727963ef87abce4d2c5de25e0917",
+      "article_commits": [
+        {
+          "path": "content/nana-patekar.md",
+          "commit": "3efcae27d7fd79f9c9e87866cdb97e9c91bde2b5"
+        },
+        {
+          "path": "content/nanded-city.md",
+          "commit": "9277e68d566d73b46fb199db237867b0c5e642c3"
+        },
+        {
+          "path": "content/nanded-district.md",
+          "commit": "7cdc1b1c67edad1a1cbbd91c3eb145617ba96fcd"
+        },
+        {
+          "path": "content/nandgaon-khandeshwar-taluka.md",
+          "commit": "94b4450d6f39190a1897bc40eb74ab1ea53c4b2e"
+        },
+        {
+          "path": "content/nandurbar-district.md",
+          "commit": "73911895191a0fb94a100f85c7723c9d7c07f347"
+        },
+        {
+          "path": "content/nandurbar-taluka.md",
+          "commit": "9c24fb4d9e1719720718d6e443ed5cd30dc29f85"
+        },
+        {
+          "path": "content/napoleon-bonaparte.md",
+          "commit": "6564ea48245d727963ef87abce4d2c5de25e0917"
+        },
+        {
+          "path": "content/narayan-rane.md",
+          "commit": "a530c1cb91daed2d78b030ad13861190b1cacb93"
+        }
+      ],
+      "corrections": [
+        "nana-patekar.md: updated the biography after the actor's death on 8 October 2026 at age 75; replaced Wikipedia references with obituary and official award references.",
+        "nanded-city.md: corrected the location to both banks of the Godavari, with Old Nanded north and New Nanded south; added the 1 November 1956 transfer to Bombay State and specific Census/MRSAC sources.",
+        "nanded-district.md: added the 1956 state-reorganisation date and replaced generic references with Nanded district administration and Census DCHB sources.",
+        "nandgaon-khandeshwar-taluka.md: removed a duplicated opening sentence and corrected the Purna-alluvium description to Deccan Trap basalt, as identified for Nandgaon Khan by GSDA.",
+        "nandurbar-district.md: corrected average rainfall from 877 mm to 767 mm and corrected Sardar Sarovar's location to the Narmada in Gujarat; Prakasha is described as a Tapi-side pilgrimage site.",
+        "nandurbar-taluka.md: corrected the broad north-hilly/south-plain claim to reflect GSDA's southern hilly areas within Nandurbar taluka; replaced generic references.",
+        "napoleon-bonaparte.md: corrected the Louisiana Purchase year to 1803 and clarified the scope of the 20 May 1802 slavery law and Napoleon's later colonial instructions.",
+        "narayan-rane.md: corrected birth date and birthplace from the Government of India member profile, corrected the MSME portfolio designation and 2021–2024 minister period, and recorded the 2024 Ratnagiri-Sindhudurg Lok Sabha victory."
+      ],
+      "human_review_flags_added": [
+        "content/nanded-district.md: उमरी तालुका भोकर तालुक्याचे विभाजन करून निर्माण झाला हा दावा उपलब्ध जिल्हा-प्रशासनाच्या सध्याच्या तालुका यादीतून पुष्टी होत नाही; निर्मितीची तारीख व अधिसूचना महसूल विभागाच्या ऐतिहासिक नोंदीतून तपासावी.",
+        "content/nandurbar-district.md: लेखातील ५,९५५ चौ.कि.मी. क्षेत्रफळ अधिकृत जिल्हा परिचय व GSDA मधील ५,०३४ चौ.कि.मी. आकड्याशी विसंगत आहे; २०११ जिल्हा जनगणना पुस्तिकेतील क्षेत्रफळ/मोजणीची व्याख्या थेट तपासल्याशिवाय बदलू नये.",
+        "content/nandurbar-district.md: लेखातील ९४३ गावांचा आकडा जिल्हा प्रशासनाच्या ८८७ महसूल गावांच्या आकड्याशी विसंगत आहे; जनगणनेतील एकूण, वस्ती असलेली व महसूल गावे यांतील फरक PCA/DCHB मधून स्पष्ट करावा.",
+        "content/nandurbar-taluka.md: GSDA ने दक्षिणेकडील डोंगराळ भागाची माहिती दिली आहे; मात्र लेखातील पिके, वाहतूक व स्थानिक अर्थव्यवस्थेचे दावे तालुका-स्तरीय कृषी/महसूल स्रोतांनी स्वतंत्रपणे पडताळणे आवश्यक आहे.",
+        "content/nandgaon-khandeshwar-taluka.md: तालुक्याचे प्रशासकीय अस्तित्व व भूगर्भरचना अधिकृत स्रोतांनी पुष्टी केली; मात्र शेती व ग्रामीण बाजारपेठांवरील सर्वसाधारण दाव्यांसाठी तालुका-विशिष्ट कृषी आकडे/अहवाल अद्याप जोडलेले नाहीत.",
+        "content/nana-patekar.md: लेखात पूर्ण नाव 'विश्वनाथ पाटेकर' दिले आहे, तर २०१३ च्या Padma Gazette मध्ये 'Nana Gajanan Patekar' असे नाव आहे; जन्मनाव/कायदेशीर नाव आणि पुरस्कार नोंदीतील नाव यांचा विश्वसनीय प्राथमिक नोंदींवरून मेळ घालावा."
+      ],
+      "notes": "१० लेख पूर्ण वाचून तपासले; ८ लेख अद्ययावत केले आणि २ लेख बदल न करता ठेवले. १०/१० frontmatter title-H1 जुळले; References आणि तक्ते तपासले. या बॅचमधील २ अंतर्गत दुवे वैध आहेत. content/index.md हा homepage source आहे आणि त्यात स्थिर article links नाहीत. build.js सर्व १,१६४ Markdown लेख गोळा करतो, पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण यादी /sitemap.xml मध्ये आहे. सर्व १,१६४ लेखांचे title-to-frontmatter matching अजून पूर्ण झालेले नाही."
     }
   ],
   "total_articles": 1164,
@@ -2278,14 +2387,20 @@
     "content/nainital-city.md: १,९३८ मीटर ही अचूक उंची स्वतंत्र प्राथमिक स्रोताने पडताळता आली नाही; उत्तराखंड पर्यटन विभाग शहराची उंची सुमारे २,००० मीटर सांगतो. २०११ ची सुमारे ४१ हजार लोकसंख्या थेट PCA पंक्तीतून पुन्हा जुळवणे आवश्यक.",
     "content/nairobi-city.md: लेखातील नैरोबी शहर-काउंटी क्षेत्रफळ सुमारे ६९६ चौ. किमी आहे; Kenya National Bureau of Statistics च्या २०१९ Census मध्ये जमिनीचे क्षेत्रफळ ७०३.९ चौ. किमी दिले आहे. प्रशासकीय सीमा/मोजणी पद्धतीतील फरक पडताळणे आवश्यक.",
     "content/nalanda.md: नालंदा ग्रंथालयांच्या तीन इमारतींची नावे आणि आगीच्या घटनेचे तपशील यांसाठी अधिक मजबूत पुरातत्त्वीय/ऐतिहासिक प्राथमिक स्रोत आवश्यक; UNESCO च्या पुष्टी झालेल्या ८०० वर्षे व १३व्या शतकातील अवसान या माहितीनुसार मुख्य कालक्रम दुरुस्त केला.",
-    "content/namdev-dhasal.md: 'गोलपिठा'च्या प्रकाशनवर्षाबाबत स्रोतांमध्ये १९७१ व १९७२ अशी विसंगती आहे (Indian Express विरुद्ध Poetry International); लेखात १९७२ ठेवले. जन्मतारीख/जन्मगाव, महाराष्ट्र राज्य पुरस्कारांची अचूक संख्या आणि २००४ च्या साहित्य अकादमी सन्मानाचे अधिकृत नाव स्वतंत्ररीत्या पडताळावे."
+    "content/namdev-dhasal.md: 'गोलपिठा'च्या प्रकाशनवर्षाबाबत स्रोतांमध्ये १९७१ व १९७२ अशी विसंगती आहे (Indian Express विरुद्ध Poetry International); लेखात १९७२ ठेवले. जन्मतारीख/जन्मगाव, महाराष्ट्र राज्य पुरस्कारांची अचूक संख्या आणि २००४ च्या साहित्य अकादमी सन्मानाचे अधिकृत नाव स्वतंत्ररीत्या पडताळावे.",
+    "content/nanded-district.md: उमरी तालुका भोकर तालुक्याचे विभाजन करून निर्माण झाला हा दावा उपलब्ध जिल्हा-प्रशासनाच्या सध्याच्या तालुका यादीतून पुष्टी होत नाही; निर्मितीची तारीख व अधिसूचना महसूल विभागाच्या ऐतिहासिक नोंदीतून तपासावी.",
+    "content/nandurbar-district.md: लेखातील ५,९५५ चौ.कि.मी. क्षेत्रफळ अधिकृत जिल्हा परिचय व GSDA मधील ५,०३४ चौ.कि.मी. आकड्याशी विसंगत आहे; २०११ जिल्हा जनगणना पुस्तिकेतील क्षेत्रफळ/मोजणीची व्याख्या थेट तपासल्याशिवाय बदलू नये.",
+    "content/nandurbar-district.md: लेखातील ९४३ गावांचा आकडा जिल्हा प्रशासनाच्या ८८७ महसूल गावांच्या आकड्याशी विसंगत आहे; जनगणनेतील एकूण, वस्ती असलेली व महसूल गावे यांतील फरक PCA/DCHB मधून स्पष्ट करावा.",
+    "content/nandurbar-taluka.md: GSDA ने दक्षिणेकडील डोंगराळ भागाची माहिती दिली आहे; मात्र लेखातील पिके, वाहतूक व स्थानिक अर्थव्यवस्थेचे दावे तालुका-स्तरीय कृषी/महसूल स्रोतांनी स्वतंत्रपणे पडताळणे आवश्यक आहे.",
+    "content/nandgaon-khandeshwar-taluka.md: तालुक्याचे प्रशासकीय अस्तित्व व भूगर्भरचना अधिकृत स्रोतांनी पुष्टी केली; मात्र शेती व ग्रामीण बाजारपेठांवरील सर्वसाधारण दाव्यांसाठी तालुका-विशिष्ट कृषी आकडे/अहवाल अद्याप जोडलेले नाहीत.",
+    "content/nana-patekar.md: लेखात पूर्ण नाव 'विश्वनाथ पाटेकर' दिले आहे, तर २०१३ च्या Padma Gazette मध्ये 'Nana Gajanan Patekar' असे नाव आहे; जन्मनाव/कायदेशीर नाव आणि पुरस्कार नोंदीतील नाव यांचा विश्वसनीय प्राथमिक नोंदींवरून मेळ घालावा."
   ],
-  "next_file": "nana-patekar.md",
-  "last_verified_main": "5f54ea779422272a20e96bad12cede7781ab9178",
-  "index_note": "content/index.md is a homepage source with no static article links. build.js derives article titles from all Markdown files, generates all article routes, search-index.json and sitemap.xml, but homepage cards are limited to selected featured slugs. Full static article listing is not present in content/index.md.",
+  "next_file": "narayana-guru.md",
+  "last_verified_main": "6564ea48245d727963ef87abce4d2c5de25e0917",
+  "index_note": "content/index.md हा homepage source आहे; त्यात स्थिर article links नाहीत. build.js content/ मधील १,१६४ Markdown लेख गोळा करून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो; पाच legacy alias slugs त्यांच्या canonical pages कडे redirect होतात. Homepage वर निवडक cards व काही category links आहेत; संपूर्ण article list /sitemap.xml मध्ये उपलब्ध आहे. सर्व लेखांचे title-to-frontmatter matching अजून बाकी आहे.",
   "last_checkpoint_commit": "5f54ea779422272a20e96bad12cede7781ab9178",
-  "last_run_date": "2026-12-01",
-  "last_updated": "2026-12-01",
+  "last_run_date": "2026-12-02",
+  "last_updated": "2026-12-02",
   "reviewed_files": [
     "content/moon.md",
     "content/morarji-desai.md",
@@ -2326,7 +2441,15 @@
     "content/nairobi-city.md",
     "content/nalanda.md",
     "content/namdev-dhasal.md",
-    "content/namibia.md"
+    "content/namibia.md",
+    "content/nana-patekar.md",
+    "content/nanded-city.md",
+    "content/nanded-district.md",
+    "content/nandgaon-khandeshwar-taluka.md",
+    "content/nandurbar-district.md",
+    "content/nandurbar-taluka.md",
+    "content/napoleon-bonaparte.md",
+    "content/narayan-rane.md"
   ],
   "updated_files": [
     "content/mgnrega.md",
@@ -2368,7 +2491,15 @@
     "content/nairobi-city.md",
     "content/nalanda.md",
     "content/namdev-dhasal.md",
-    "content/namibia.md"
+    "content/namibia.md",
+    "content/nana-patekar.md",
+    "content/nanded-city.md",
+    "content/nanded-district.md",
+    "content/nandgaon-khandeshwar-taluka.md",
+    "content/nandurbar-district.md",
+    "content/nandurbar-taluka.md",
+    "content/napoleon-bonaparte.md",
+    "content/narayan-rane.md"
   ],
   "verified_no_change": [
     "content/mangaon-taluka.md",
@@ -2394,7 +2525,9 @@
     "content/murbad-taluka.md",
     "content/murud-janjira.md",
     "content/mysuru-city.md",
-    "content/nagaland.md"
+    "content/nagaland.md",
+    "content/nandgaon-taluka.md",
+    "content/nandura-taluka.md"
   ],
   "followup_commits": [
     {
@@ -2432,6 +2565,21 @@
       "commit": "d630b9de4b54c6da4fc732c66064330c2752d92e",
       "blob": "74c53c3f045b926a50ea4c41c27c43161553416b",
       "reason": "Added specific Mandya District Administration sources for Brindavan Garden and Srirangapatna after correcting their district attribution."
+    },
+    {
+      "path": "content/nanded-city.md",
+      "commit": "9277e68d566d73b46fb199db237867b0c5e642c3",
+      "reason": "Added the verified MRSAC source for Old Nanded north of the Godavari and New Nanded south of the river."
+    },
+    {
+      "path": "content/nandgaon-khandeshwar-taluka.md",
+      "commit": "94b4450d6f39190a1897bc40eb74ab1ea53c4b2e",
+      "reason": "Corrected the GSDA Amravati reference to the verified English page."
+    },
+    {
+      "path": "content/napoleon-bonaparte.md",
+      "commit": "6564ea48245d727963ef87abce4d2c5de25e0917",
+      "reason": "Refined the 1802 slavery-law wording to match Fondation Napoléon's published analysis."
     }
   ]
 }
