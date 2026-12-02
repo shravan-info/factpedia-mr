@@ -2287,7 +2287,9 @@
         "content/nandgaon-khandeshwar-taluka.md: तालुक्याचे प्रशासकीय अस्तित्व व भूगर्भरचना अधिकृत स्रोतांनी पुष्टी केली; मात्र शेती व ग्रामीण बाजारपेठांवरील सर्वसाधारण दाव्यांसाठी तालुका-विशिष्ट कृषी आकडे/अहवाल अद्याप जोडलेले नाहीत.",
         "content/nana-patekar.md: लेखात पूर्ण नाव 'विश्वनाथ पाटेकर' दिले आहे, तर २०१३ च्या Padma Gazette मध्ये 'Nana Gajanan Patekar' असे नाव आहे; जन्मनाव/कायदेशीर नाव आणि पुरस्कार नोंदीतील नाव यांचा विश्वसनीय प्राथमिक नोंदींवरून मेळ घालावा."
       ],
-      "notes": "१० लेख पूर्ण वाचून तपासले; ८ लेख अद्ययावत केले आणि २ लेख बदल न करता ठेवले. १०/१० frontmatter title-H1 जुळले; References आणि तक्ते तपासले. या बॅचमधील २ अंतर्गत दुवे वैध आहेत. content/index.md हा homepage source आहे आणि त्यात स्थिर article links नाहीत. build.js सर्व १,१६४ Markdown लेख गोळा करतो, पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण यादी /sitemap.xml मध्ये आहे. सर्व १,१६४ लेखांचे title-to-frontmatter matching अजून पूर्ण झालेले नाही."
+      "notes": "१० लेख पूर्ण वाचून तपासले; ८ लेख अद्ययावत केले आणि २ लेख बदल न करता ठेवले. १०/१० frontmatter title-H1 जुळले; References आणि तक्ते तपासले. या बॅचमधील २ अंतर्गत दुवे वैध आहेत. content/index.md हा homepage source आहे आणि त्यात स्थिर article links नाहीत. build.js सर्व १,१६४ Markdown लेख गोळा करतो, पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण यादी /sitemap.xml मध्ये आहे. सर्व १,१६४ लेखांचे title-to-frontmatter matching अजून पूर्ण झालेले नाही. Historical coverage caveat: 13 earlier bulk-run records have counts and range endpoints but no complete filename lists, and some range spans do not equal their checked counts. The exact cumulative remaining count cannot be asserted; the alphabetical cursor is not proof that all earlier files were reviewed.",
+      "coverage_reconciliation_required": true,
+      "coverage_note": "महत्त्वाची मर्यादा: जुन्या १३ bulk-run नोंदींमध्ये checked संख्या व सुरुवातीचा/शेवटचा slug आहे, परंतु प्रत्येक तपासलेल्या फाइलचे नाव नाही. काही नोंदींतील range मध्ये असलेल्या लेखांची संख्या checked संख्येशी जुळत नाही. त्यामुळे त्या runs मधील नेमक्या फाइल्स व संपूर्ण repository मधील उर्वरित लेखांची अचूक संख्या सुरक्षितपणे मोजता येत नाही. ३६ run नोंदींमध्ये २११ अद्वितीय फाइलनावे स्पष्टपणे नोंदली आहेत; पुढील audit मध्ये जुने bulk ranges reconcile करणे आवश्यक आहे. next_file हा पुढील alphabetical cursor आहे, त्याआधीचे सर्व लेख तपासले गेले याचा पुरावा नाही."
     }
   ],
   "total_articles": 1164,
@@ -2397,8 +2399,8 @@
   ],
   "next_file": "narayana-guru.md",
   "last_verified_main": "6564ea48245d727963ef87abce4d2c5de25e0917",
-  "index_note": "content/index.md हा homepage source आहे; त्यात स्थिर article links नाहीत. build.js content/ मधील १,१६४ Markdown लेख गोळा करून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो; पाच legacy alias slugs त्यांच्या canonical pages कडे redirect होतात. Homepage वर निवडक cards व काही category links आहेत; संपूर्ण article list /sitemap.xml मध्ये उपलब्ध आहे. सर्व लेखांचे title-to-frontmatter matching अजून बाकी आहे.",
-  "last_checkpoint_commit": "5f54ea779422272a20e96bad12cede7781ab9178",
+  "index_note": "content/index.md हा homepage source आहे; त्यात स्थिर article links नाहीत. build.js content/ मधील १,१६४ Markdown लेख गोळा करून पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण canonical लेखसूची /sitemap.xml मध्ये आहे. सर्व लेखांचे title-to-frontmatter matching अजून बाकी आहे.",
+  "last_checkpoint_commit": "3aa3e35f3857fcd9d22da665ef00a8bb0687d79d",
   "last_run_date": "2026-12-02",
   "last_updated": "2026-12-02",
   "reviewed_files": [
@@ -2581,5 +2583,143 @@
       "commit": "6564ea48245d727963ef87abce4d2c5de25e0917",
       "reason": "Refined the 1802 slavery-law wording to match Fondation Napoléon's published analysis."
     }
-  ]
+  ],
+  "coverage_reconciliation_required": true,
+  "explicitly_tracked_unique_files": 211,
+  "top_level_status_tracked_files": 64,
+  "coverage_reconciliation_runs": [
+    {
+      "i": 0,
+      "date": "2026-11-08",
+      "checked": 150,
+      "range": [
+        "abraham-lincoln.md",
+        "cote-divoire.md"
+      ],
+      "explicit": 0
+    },
+    {
+      "i": 1,
+      "date": "2026-11-08",
+      "checked": 10,
+      "range": [
+        "cricket-india.md",
+        "daman-diu-dnh.md"
+      ],
+      "explicit": 0
+    },
+    {
+      "i": 2,
+      "date": "2026-11-09",
+      "checked": 150,
+      "range": [
+        "danube-river.md",
+        "indapur-taluka.md"
+      ],
+      "explicit": 0
+    },
+    {
+      "i": 5,
+      "date": "2026-11-10",
+      "checked": 150,
+      "range": [
+        "industrial-revolution.md",
+        "madhuri-dixit.md"
+      ],
+      "explicit": 0
+    },
+    {
+      "i": 8,
+      "date": "2026-11-11",
+      "checked": 150,
+      "range": [
+        "manipuri-dance.md",
+        "palghar-taluka.md"
+      ],
+      "explicit": 0
+    },
+    {
+      "i": 11,
+      "date": "2026-11-12",
+      "checked": 150,
+      "range": [
+        "patan-taluka.md",
+        "sebi.md"
+      ],
+      "explicit": 0
+    },
+    {
+      "i": 12,
+      "date": "2026-11-13",
+      "checked": 150,
+      "range": [
+        "senegal.md",
+        "upi.md"
+      ],
+      "explicit": 0
+    },
+    {
+      "i": 14,
+      "date": "2026-11-14",
+      "checked": 150,
+      "range": [
+        "vasco-da-gama.md",
+        "zambia.md",
+        "aadhaar.md",
+        "atal-bihari-vajpayee.md"
+      ],
+      "explicit": 0
+    },
+    {
+      "i": 16,
+      "date": "2026-11-15",
+      "checked": 150,
+      "range": [
+        "australia.md",
+        "dead-sea.md"
+      ],
+      "explicit": 0
+    },
+    {
+      "i": 18,
+      "date": "2026-11-16",
+      "checked": 150,
+      "range": [
+        "denmark.md",
+        "indian-rupee.md"
+      ],
+      "explicit": 0
+    },
+    {
+      "i": 19,
+      "date": "2026-11-17",
+      "checked": 150,
+      "range": [
+        "indira-gandhi-peace-prize.md",
+        "lucknow-city.md"
+      ],
+      "explicit": 0
+    },
+    {
+      "i": 20,
+      "date": "2026-11-17",
+      "checked": 10,
+      "range": [
+        "lucknow-district.md",
+        "madan-mohan-malaviya.md"
+      ],
+      "explicit": 0
+    },
+    {
+      "i": 22,
+      "date": "2026-11-18",
+      "checked": 150,
+      "range": [
+        "mahad-taluka.md",
+        "nifty-50.md"
+      ],
+      "explicit": 0
+    }
+  ],
+  "coverage_note": "महत्त्वाची मर्यादा: जुन्या १३ bulk-run नोंदींमध्ये checked संख्या व सुरुवातीचा/शेवटचा slug आहे, परंतु प्रत्येक तपासलेल्या फाइलचे नाव नाही. काही नोंदींतील range मध्ये असलेल्या लेखांची संख्या checked संख्येशी जुळत नाही. त्यामुळे त्या runs मधील नेमक्या फाइल्स व संपूर्ण repository मधील उर्वरित लेखांची अचूक संख्या सुरक्षितपणे मोजता येत नाही. ३६ run नोंदींमध्ये २११ अद्वितीय फाइलनावे स्पष्टपणे नोंदली आहेत; पुढील audit मध्ये जुने bulk ranges reconcile करणे आवश्यक आहे. next_file हा पुढील alphabetical cursor आहे, त्याआधीचे सर्व लेख तपासले गेले याचा पुरावा नाही."
 }
