@@ -40,7 +40,7 @@ description: नांदगाव खंडेश्वर तालुक्�
 ## संदर्भ
 
 1. [अमरावती जिल्हा प्रशासन — तहसील व प्रशासकीय रचना](https://amravati.gov.in/en/about-district/administrative-setup/subdivision-blocks/)
-2. [भूजल सर्वेक्षण व विकास यंत्रणा — अमरावती जिल्ह्याची भूगर्भरचना](https://gsda.maharashtra.gov.in/en-amravati-district/)
+2. [भूजल सर्वेक्षण व विकास यंत्रणा — अमरावती जिल्ह्याची भूगर्भरचना](https://gsda.maharashtra.gov.in/en-amravati/)
 3. [भारताची जनगणना २०११ — अमरावती जिल्हा जनगणना पुस्तिका भाग अ](https://censusindia.gov.in/nada/index.php/catalog/776)
 4. [भारताची जनगणना २०११ — अमरावती जिल्हा, तालुका/गट प्राथमिक जनगणना सारांश](https://censusindia.gov.in/nada/index.php/catalog/41181)
 
