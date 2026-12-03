@@ -5,7 +5,7 @@ description: नरिंदर सिंग कपानी हे भारत
 
 # नरिंदर सिंग कपानी
 
-**नरिंदर सिंग कपानी** हे भारतीय वंशाचे अमेरिकी भौतिकशास्त्रज्ञ होते. त्यांनी काचेच्या तंतूंमधून प्रतिमा पाठवण्याची पद्धत विकसित करून तंतुप्रकाशिकी (fibre optics) या क्षेत्राची पायाभरणी केली. १९६० मध्ये त्यांनी तंतुप्रकाशिकी हा शब्द प्रचलित केला आणि या विषयावरील पहिले पुस्तक लिहिले. म्हणूनच त्यांना तंतुप्रकाशिकीचे जनक असे म्हटले जाते.
+**नरिंदर सिंग कपानी** हे भारतीय वंशाचे अमेरिकी भौतिकशास्त्रज्ञ होते. त्यांनी काचेच्या तंतूंच्या गठ्ठ्यांमधून प्रतिमा पाठवण्याच्या तंत्राच्या विकासात महत्त्वाचे योगदान दिले. हॅरॉल्ड हॉपकिन्स यांच्यासोबत केलेले त्यांचे संशोधन १९५४ मध्ये *Nature* नियतकालिकात प्रसिद्ध झाले. तंतुप्रकाशिकीच्या प्रारंभीच्या संशोधन व प्रसारातील योगदानामुळे त्यांना अनेकदा 'तंतुप्रकाशिकीचे जनक' म्हटले जाते.
 
 ## माहिती
 
@@ -51,10 +51,10 @@ description: नरिंदर सिंग कपानी हे भारत
 
 ## संदर्भ
 
-1. [Narinder Singh Kapany — English Wikipedia](https://en.wikipedia.org/wiki/Narinder_Singh_Kapany)
-2. [Optica — अधिकृत संकेतस्थळ](https://www.optica.org/)
-3. [भारत सरकार — अधिकृत संकेतस्थळ](https://www.india.gov.in/)
+1. [Optica — Narinder S. Kapany (In Memoriam)](https://www.optica.org/about/newsroom/obituaries/2020/narinder_s_kapany/)
+2. [Imperial College London — Narinder Singh Kapany: Biographical Information](https://www.imperial.ac.uk/media/imperial-college/administration-and-support-services/equality/public/history-group/Appendix-6---Narinder-Singh-Kapany-Biographical-Information.pdf)
+3. [भारत सरकार — पद्म पुरस्कार २०२१](https://www.padmaawards.gov.in/)
 
 ---
 
-*शेवटचे संपादन: १८ नोव्हेंबर २०२६*
+*शेवटचे संपादन: ३ डिसेंबर २०२६*
