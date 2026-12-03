@@ -2297,6 +2297,88 @@
           "reason": "Replaced the live-blog election reference with the Election Commission of India's official 2024 successful-candidates list."
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "checked": 6,
+      "reviewed_files": [
+        "content/narayana-guru.md",
+        "content/narinder-singh-kapany.md",
+        "content/narkhed-taluka.md",
+        "content/narmada-river.md",
+        "content/nasa.md",
+        "content/nashik-district.md"
+      ],
+      "updated_articles": [
+        "content/narayana-guru.md",
+        "content/narinder-singh-kapany.md",
+        "content/narkhed-taluka.md",
+        "content/narmada-river.md",
+        "content/nasa.md",
+        "content/nashik-district.md"
+      ],
+      "unchanged_articles": [],
+      "internal_links_checked": 1,
+      "broken_internal_links": 0,
+      "title_frontmatter_checks": 6,
+      "title_frontmatter_matches": 6,
+      "references_sections_checked": 6,
+      "table_structure_checks": 6,
+      "index_checked": true,
+      "index_changed": false,
+      "index_markdown_links": 0,
+      "index_static_article_links": 0,
+      "duplicate_slugs": 0,
+      "total_articles": 1164,
+      "new_articles_added": 0,
+      "next_index": 698,
+      "next_file": "narayana-murthy.md",
+      "cycle": 2,
+      "base_commit": "f79e7b05c003d1f11498dc417c68f6571e97b9e6",
+      "article_commits": [
+        {
+          "path": "content/narayana-guru.md",
+          "commit": "e168bcbade702ecbdc1bf60a6c38005ffcef5099",
+          "blob": "1961f93402be7b160b6bb146a6dacc6d1f0aad37"
+        },
+        {
+          "path": "content/narinder-singh-kapany.md",
+          "commit": "04b6bbd64156ca2001ff546489c39993fc71b88f",
+          "blob": "98515ac5e96803e8562353ec097bb0e3aa1dc0d0"
+        },
+        {
+          "path": "content/narkhed-taluka.md",
+          "commit": "df79fc1e07a7bd53367299fc32bf8cad952d7e3d",
+          "blob": "22a48114be66a3ad67b6ac25fd7a01e644585b1b"
+        },
+        {
+          "path": "content/narmada-river.md",
+          "commit": "ac5f547a1ce0950c587b6d6757e0aedb9ac9947a",
+          "blob": "ff136f14523d5fa989d2ff3786ab5a23b9911d83"
+        },
+        {
+          "path": "content/nasa.md",
+          "commit": "019d230020f778eae7cb26cb09f927e010198893",
+          "blob": "11675f45463d3df8a54699fa9c550be91547fe07"
+        },
+        {
+          "path": "content/nashik-district.md",
+          "commit": "be2af5b2ebf6f3403e62c52f80a6c5b07b5271ab",
+          "blob": "119bf4baa5e4d93e605c3e6a7fe57a07980ea3f4"
+        }
+      ],
+      "corrections": [
+        "narayana-guru.md: removed duplicated biographical and SNDP paragraphs; clarified Narayana Guru as founder-president of SNDP Yogam, with Dr. Padmanabhan Palpu's organizing role and Kumaran Asan as founding secretary; replaced Wikipedia and generic references with Kerala Tourism, SNDP, Oxford Bibliographies and Census DCHB sources.",
+        "narinder-singh-kapany.md: narrowed the fiber-optics attribution to his documented contribution to image transmission through fiber bundles; replaced Wikipedia and generic portal references with Optica's obituary and Imperial College London biographical material.",
+        "narkhed-taluka.md: replaced generic district/state portals with the specific Narkhed tahsil profile, Nagpur district economy page, Maharashtra ODOP booklet identifying Narkhed as an orange hub, and district administrative setup.",
+        "narmada-river.md: replaced generic government homepages with specific Madhya Pradesh Pollution Control Board and state-government basin material, alongside the CWC water-quality report and Narmada Control Authority.",
+        "nasa.md: replaced generic references with NASA's Space Act, origins, operations-start and historical timeline pages.",
+        "nashik-district.md: removed an unsupported seaport claim and replaced broad homepage references with the specific district profile and 2011 Census District Handbook; updated the current municipal-corporation count from one to two using the district administration's current profile."
+      ],
+      "human_review_flags_added": [
+        "content/narayana-guru.md: केरळ पर्यटन विभाग जन्मतारीख २८ ऑगस्ट १८५६ देतो, तर Census of India च्या Thiruvananthapuram District Census Handbook मध्ये २० सप्टेंबर १८५४ दिले आहे; Oxford Bibliographies मध्ये १८५६ (कदाचित २० ऑगस्ट) असा उल्लेख आहे. लेखात फक्त जन्मवर्ष ठेवले आहे; अचूक दिनांकासाठी अधिकृत/ऐतिहासिक नोंदींची तज्ज्ञ पडताळणी आवश्यक.",
+        "content/nashik-district.md: २०११ District Census Handbook मध्ये क्षेत्रफळ १५,५३० चौ. किमी आहे, तर नाशिक जिल्हा प्रशासनाच्या सध्याच्या 'District at a Glance' पृष्ठावर १५,५८२ चौ. किमी आहे. लेखात Census-संदर्भित १५,५३० ठेवले आहे; दोन्ही आकड्यांमधील मोजणी/सीमा व्याख्या स्पष्ट करावी."
+      ]
     }
   ],
   "total_articles": 1164,
@@ -2402,14 +2484,16 @@
     "content/nandurbar-district.md: लेखातील ९४३ गावांचा आकडा जिल्हा प्रशासनाच्या ८८७ महसूल गावांच्या आकड्याशी विसंगत आहे; जनगणनेतील एकूण, वस्ती असलेली व महसूल गावे यांतील फरक PCA/DCHB मधून स्पष्ट करावा.",
     "content/nandurbar-taluka.md: GSDA ने दक्षिणेकडील डोंगराळ भागाची माहिती दिली आहे; मात्र लेखातील पिके, वाहतूक व स्थानिक अर्थव्यवस्थेचे दावे तालुका-स्तरीय कृषी/महसूल स्रोतांनी स्वतंत्रपणे पडताळणे आवश्यक आहे.",
     "content/nandgaon-khandeshwar-taluka.md: तालुक्याचे प्रशासकीय अस्तित्व व भूगर्भरचना अधिकृत स्रोतांनी पुष्टी केली; मात्र शेती व ग्रामीण बाजारपेठांवरील सर्वसाधारण दाव्यांसाठी तालुका-विशिष्ट कृषी आकडे/अहवाल अद्याप जोडलेले नाहीत.",
-    "content/nana-patekar.md: लेखात पूर्ण नाव 'विश्वनाथ पाटेकर' दिले आहे, तर २०१३ च्या Padma Gazette मध्ये 'Nana Gajanan Patekar' असे नाव आहे; जन्मनाव/कायदेशीर नाव आणि पुरस्कार नोंदीतील नाव यांचा विश्वसनीय प्राथमिक नोंदींवरून मेळ घालावा."
+    "content/nana-patekar.md: लेखात पूर्ण नाव 'विश्वनाथ पाटेकर' दिले आहे, तर २०१३ च्या Padma Gazette मध्ये 'Nana Gajanan Patekar' असे नाव आहे; जन्मनाव/कायदेशीर नाव आणि पुरस्कार नोंदीतील नाव यांचा विश्वसनीय प्राथमिक नोंदींवरून मेळ घालावा.",
+    "content/narayana-guru.md: केरळ पर्यटन विभाग जन्मतारीख २८ ऑगस्ट १८५६ देतो, तर Census of India च्या Thiruvananthapuram District Census Handbook मध्ये २० सप्टेंबर १८५४ दिले आहे; Oxford Bibliographies मध्ये १८५६ (कदाचित २० ऑगस्ट) असा उल्लेख आहे. लेखात फक्त जन्मवर्ष ठेवले आहे; अचूक दिनांकासाठी अधिकृत/ऐतिहासिक नोंदींची तज्ज्ञ पडताळणी आवश्यक.",
+    "content/nashik-district.md: २०११ District Census Handbook मध्ये क्षेत्रफळ १५,५३० चौ. किमी आहे, तर नाशिक जिल्हा प्रशासनाच्या सध्याच्या 'District at a Glance' पृष्ठावर १५,५८२ चौ. किमी आहे. लेखात Census-संदर्भित १५,५३० ठेवले आहे; दोन्ही आकड्यांमधील मोजणी/सीमा व्याख्या स्पष्ट करावी."
   ],
-  "next_file": "narayana-guru.md",
-  "last_verified_main": "122d5dd05e1830ce7ea1b64a894e74e00fe53cc1",
-  "index_note": "content/index.md हा homepage source आहे; त्यात स्थिर article links नाहीत. build.js content/ मधील १,१६४ Markdown लेख गोळा करून पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण canonical लेखसूची /sitemap.xml मध्ये आहे. सर्व लेखांचे title-to-frontmatter matching अजून बाकी आहे.",
+  "next_file": "narayana-murthy.md",
+  "last_verified_main": "be2af5b2ebf6f3403e62c52f80a6c5b07b5271ab",
+  "index_note": "content/index.md हा homepage source आहे; त्यात स्थिर article links नाहीत. build.js content/ मधील १,१६४ Markdown लेख गोळा करून पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण canonical लेखसूची /sitemap.xml मध्ये आहे. सर्व लेखांचे title-to-frontmatter matching अजून बाकी आहे. ३ डिसेंबर २०२६: content/index.md पुन्हा वाचले; ते frontmatter-आधारित homepage source असून त्यात स्थिर लेखदुवे नाहीत. या रनमध्ये त्यात बदल केलेला नाही. संपूर्ण title-to-frontmatter तुलना अद्याप प्रलंबित.",
   "last_checkpoint_commit": "17d0b2a4c8a65fb7576a3ed8304805c23b7ef1fc",
-  "last_run_date": "2026-12-02",
-  "last_updated": "2026-12-02",
+  "last_run_date": "2026-12-03",
+  "last_updated": "2026-12-03",
   "reviewed_files": [
     "content/moon.md",
     "content/morarji-desai.md",
@@ -2458,7 +2542,13 @@
     "content/nandurbar-district.md",
     "content/nandurbar-taluka.md",
     "content/napoleon-bonaparte.md",
-    "content/narayan-rane.md"
+    "content/narayan-rane.md",
+    "content/narayana-guru.md",
+    "content/narinder-singh-kapany.md",
+    "content/narkhed-taluka.md",
+    "content/narmada-river.md",
+    "content/nasa.md",
+    "content/nashik-district.md"
   ],
   "updated_files": [
     "content/mgnrega.md",
@@ -2508,7 +2598,13 @@
     "content/nandurbar-district.md",
     "content/nandurbar-taluka.md",
     "content/napoleon-bonaparte.md",
-    "content/narayan-rane.md"
+    "content/narayan-rane.md",
+    "content/narayana-guru.md",
+    "content/narinder-singh-kapany.md",
+    "content/narkhed-taluka.md",
+    "content/narmada-river.md",
+    "content/nasa.md",
+    "content/nashik-district.md"
   ],
   "verified_no_change": [
     "content/mangaon-taluka.md",
