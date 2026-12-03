@@ -46,10 +46,10 @@ description: नर्मदा नदीचा उगम, पश्चिमव
 
 ## संदर्भ
 
-1. [केंद्रीय जल आयोग](https://cwc.gov.in/sites/default/files/admin/8_NBO_Bhopal_Narmada_WQYB_2015-16.pdf)
-2. [नर्मदा नियंत्रण प्राधिकरण](https://nca.gov.in/)
-3. [भारत जलसंपदा माहिती](https://indiawris.gov.in/)
-4. [जलशक्ती मंत्रालय](https://jalshakti-dowr.gov.in/)
-5. [मध्य प्रदेश शासन](https://mp.gov.in/)
+1. [मध्य प्रदेश प्रदूषण नियंत्रण मंडळ — नर्मदा नदीचा अभ्यास अहवाल](https://www.mppcb.mp.gov.in/pdf/Ord_Notice/Biomap/4.pdf)
+2. [मध्य प्रदेश शासन — नमामि नर्मदे व नर्मदा खोऱ्याची माहिती](https://ugconclave.mp.gov.in/ebook/udebook/pdf/Namami%20Narmade%20-%20English.pdf)
+3. [केंद्रीय जल आयोग — नर्मदा खोऱ्यातील जलगुणवत्ता अहवाल](https://cwc.gov.in/sites/default/files/admin/8_NBO_Bhopal_Narmada_WQYB_2015-16.pdf)
+4. [नर्मदा नियंत्रण प्राधिकरण](https://nca.gov.in/)
+5. [भारत जलसंपदा माहिती प्रणाली](https://indiawris.gov.in/)
 
-*शेवटचे संपादन: १८ नोव्हेंबर २०२६*
+*शेवटचे संपादन: ३ डिसेंबर २०२६*
