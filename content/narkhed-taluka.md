@@ -39,10 +39,11 @@ description: नरखेड तालुक्याचे स्थान, भ
 
 ## संदर्भ
 
-1. [नागपूर जिल्हा प्रशासन — अधिकृत संकेतस्थळ](https://nagpur.gov.in/)
-2. [महाराष्ट्र शासन — महाभूमी तालुका व गाव निर्देशिका](https://mahavillages.mahabhumi.gov.in/all_list.php)
-3. [महाराष्ट्र शासन — जिल्हा सामाजिक व आर्थिक समालोचन](https://mahades.maharashtra.gov.in/)
+1. [नागपूर जिल्हा प्रशासन — नरखेड तहसीलची माहिती](https://nagpur.gov.in/narkhed/)
+2. [नागपूर जिल्हा प्रशासन — जिल्ह्याची अर्थव्यवस्था व संत्रा-आधारित उद्योग](https://nagpur.gov.in/economy/)
+3. [महाराष्ट्र शासन, उद्योग संचालनालय — एक जिल्हा एक उत्पादन: नागपूर संत्री](https://industry.maharashtra.gov.in/sites/default/files/2025-09/odop-coffee-table-booklet.pdf#page=88)
+4. [नागपूर जिल्हा प्रशासन — तहसीलनिहाय प्रशासन](https://nagpur.gov.in/administration/)
 
 ---
 
-*शेवटचे संपादन: १८ नोव्हेंबर २०२६*
+*शेवटचे संपादन: ३ डिसेंबर २०२६*
