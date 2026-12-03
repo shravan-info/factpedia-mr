@@ -68,13 +68,9 @@ description: अमेरिकेची राष्ट्रीय वैम�
 
 ## संदर्भ
 
-1. [नासा — अधिकृत संकेतस्थळ](https://www.nasa.gov/)
-2. [नासा इतिहास कार्यालय](https://www.nasa.gov/history/)
-3. [अपोलो कार्यक्रमाचा परिचय](https://www.nasa.gov/the-apollo-program/)
-4. [जेम्स वेब स्पेस टेलिस्कोप](https://webb.nasa.gov/)
-5. [आंतरराष्ट्रीय अंतराळ स्थानक](https://www.nasa.gov/international-space-station/)
-6. [ब्रिटानिका — नासा](https://www.britannica.com/topic/National-Aeronautics-and-Space-Administration)
+1. [NASA — National Aeronautics and Space Act of 1958](https://www.nasa.gov/history/national-aeronautics-and-space-act-of-1958-unamended/)
+2. [NASA — NASA's Origins](https://www.nasa.gov/image-article/nasas-origins/)
+3. [NASA — 65 Years Ago: NASA Begins Operations](https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/)
+4. [NASA — 60 Moments in NASA History](https://www.nasa.gov/specials/timeline/)
 
----
-
-*शेवटचे संपादन: १८ नोव्हेंबर २०२६*
+*शेवटचे संपादन: ३ डिसेंबर २०२६*
