@@ -181,7 +181,7 @@ function escapeRegExp(value) {
 const articleTitles = collectArticleTitles(contentDir).sort((a, b) => b.title.length - a.title.length);
 function appendMissingHomepageArticles(markdown) {
   const intro = markdown.split(/^##\s+सर्व लेख\s*$/m)[0].replace(/\n+$/, "");
-  const marathiCount = String(articleTitles.length).replace(/[0-9]/g, digit => "०१२३४५६७८९"[Number(digit)]);
+  const marathiCount = new Intl.NumberFormat("en-IN").format(articleTitles.length).replace(/[0-9]/g, digit => "०१२३४५६७८९"[Number(digit)]);
   const count = '<div class="article-count" aria-label="Factpedia वरील एकूण प्रकाशित लेख"><span>एकूण प्रकाशित लेख</span><strong>' + marathiCount + '</strong></div>';
   const featuredSlugs = ["bharat", "artificial-intelligence", "chandrayaan-3", "ajanta-caves", "taj-mahal", "dr-babasaheb-ambedkar", "mahatma-gandhi", "maharashtra", "indian-constitution", "solar-system", "shivaji-maharaj", "sahyadri"];
   const featured = featuredSlugs.map(slug => articleTitles.find(item => item.slug === slug)).filter(Boolean).slice(0, 8);
