@@ -1,5 +1,5 @@
 {
-  "next_index": 698,
+  "next_index": 702,
   "cycle": 2,
   "runs": [
     {
@@ -2379,9 +2379,65 @@
         "content/narayana-guru.md: केरळ पर्यटन विभाग जन्मतारीख २८ ऑगस्ट १८५६ देतो, तर Census of India च्या Thiruvananthapuram District Census Handbook मध्ये २० सप्टेंबर १८५४ दिले आहे; Oxford Bibliographies मध्ये १८५६ (कदाचित २० ऑगस्ट) असा उल्लेख आहे. लेखात फक्त जन्मवर्ष ठेवले आहे; अचूक दिनांकासाठी अधिकृत/ऐतिहासिक नोंदींची तज्ज्ञ पडताळणी आवश्यक.",
         "content/nashik-district.md: २०११ District Census Handbook मध्ये क्षेत्रफळ १५,५३० चौ. किमी आहे, तर नाशिक जिल्हा प्रशासनाच्या सध्याच्या 'District at a Glance' पृष्ठावर १५,५८२ चौ. किमी आहे. लेखात Census-संदर्भित १५,५३० ठेवले आहे; दोन्ही आकड्यांमधील मोजणी/सीमा व्याख्या स्पष्ट करावी."
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "checked": 3,
+      "reviewed_files": [
+        "content/narayana-murthy.md",
+        "content/narendra-modi.md",
+        "content/nargis.md"
+      ],
+      "updated_articles": [
+        "content/narayana-murthy.md",
+        "content/narendra-modi.md",
+        "content/nargis.md"
+      ],
+      "unchanged_articles": [],
+      "internal_links_checked": 0,
+      "broken_internal_links": 0,
+      "title_frontmatter_checks": 3,
+      "title_frontmatter_matches": 3,
+      "references_sections_checked": 3,
+      "table_structure_checks": 3,
+      "footer_dates_refreshed": 3,
+      "total_articles": 1165,
+      "index_checked": true,
+      "index_changed": false,
+      "index_markdown_links": 0,
+      "duplicate_slugs": 0,
+      "new_articles_added": 0,
+      "next_index": 702,
+      "next_file": "narendra-modi.md",
+      "cycle": 2,
+      "base_commit": "d30a0112d566044d2817ffced7bda5ba5412429a",
+      "article_commits": [
+        {
+          "path": "content/narayana-murthy.md",
+          "commit": "1f695cb7536a5a48eba6cf31b0463c16637301f2"
+        },
+        {
+          "path": "content/narendra-modi.md",
+          "commit": "21af7814ab628985391e776f8d094775508f653e"
+        },
+        {
+          "path": "content/nargis.md",
+          "commit": "781ddf2e967be9ab897c86ea53013d7c5211c423"
+        }
+      ],
+      "corrections": [
+        "narayana-murthy.md: corrected the Global Delivery Model explanation to describe distributed onsite/offshore work rather than claiming all work was performed from India; corrected Softronics' closure chronology; removed repeated sections and unsupported employee-share attribution; corrected the 2013–2014 executive-chairman chronology; replaced the unsupported claim about Rohan Murty's venture-capital role with Soroco and Murty Classical Library details; updated the IIT Kanpur reference URL.",
+        "narendra-modi.md: corrected RSS pracharak year to 1972 using PMO biography; updated 2024 election distinction (BJP 240 seats, NDA majority) and third oath date; added current 30 Nov 2026 Cabinet Secretariat confirmation; refined the Supreme Court/SIT account to match the 24 June 2022 judgment; corrected GST wording to a multi-rate common framework; clarified Article 370/2019 reorganisation and added specific primary references.",
+        "nargis.md: removed unsupported claim that her father was an Urdu singer/stage performer; corrected/expanded public-life chronology with Rajya Sabha service; removed the unsupported 'first film actress to receive Padma Shri' claim because the 1958 Gazette also lists Devika Rani; replaced three Wikipedia references with Rajya Sabha Secretariat, Government Gazette, National Film Archive of India, Academy Awards database, WIPO and specialist film archive sources."
+      ],
+      "human_review_flags_added": [
+        "content/nargis.md: Rajya Sabha biographical book lists Nargis's Padma Shri year as 1959, while the contemporaneous 26 January 1958 Gazette lists her under Padma Shri. The article follows the Gazette; retain the discrepancy as a source-record conflict.",
+        "content/nargis.md: birthplace is reported as Calcutta by Akashvani and several biographies, while the National Film Archive catalogue's OCR/text has an ambiguous Allahabad reference. Calcutta retained based on the clearer contemporary/official broadcast source; a primary birth record has not been verified."
+      ],
+      "notes": "या बॅचमध्ये नारायण मूर्ती, नरेंद्र मोदी आणि नरगिस हे तीन लेख पूर्ण वाचून तपासले. तिन्ही लेखांत frontmatter title व H1 जुळले; संदर्भ विभाग आणि तक्ते तपासले. या लेखांमध्ये अंतर्गत लेखदुवे नव्हते. content/index.md पुन्हा वाचले; तो homepage source आहे आणि त्यात स्थिर लेखदुवे नाहीत, म्हणून बदल केला नाही. Git tree recursive response truncation शिवाय वाचला; content/ मध्ये १,१६५ Markdown लेख आहेत. संपूर्ण repository title-to-frontmatter तुलना अद्याप बाकी. जुन्या bulk-run coverage records मधील reconciliation_required caveat कायम आहे."
     }
   ],
-  "total_articles": 1164,
+  "total_articles": 1165,
   "human_review": [
     "dadabhai-naoroji.md: जन्मस्थळाबाबत Azim Premji University मुंबई सांगते, तर गुजरात शासनाचे Navsari पृष्ठ नवसारी सांगते; अतिरिक्त प्राथमिक पुरावा मिळेपर्यंत मजकूर बदललेला नाही.",
     "dadasaheb-phalke-award.md: अधिकृत DFF/PIB पानांवर ₹10 लाख, तर 18 सप्टेंबर 2026 च्या Gazette मजकूराच्या उपलब्ध प्रतिलिपीत ₹15 लाख दिसते; मूळ eGazette PDF पडताळता न आल्याने रक्कम बदललेली नाही.",
@@ -2488,12 +2544,12 @@
     "content/narayana-guru.md: केरळ पर्यटन विभाग जन्मतारीख २८ ऑगस्ट १८५६ देतो, तर Census of India च्या Thiruvananthapuram District Census Handbook मध्ये २० सप्टेंबर १८५४ दिले आहे; Oxford Bibliographies मध्ये १८५६ (कदाचित २० ऑगस्ट) असा उल्लेख आहे. लेखात फक्त जन्मवर्ष ठेवले आहे; अचूक दिनांकासाठी अधिकृत/ऐतिहासिक नोंदींची तज्ज्ञ पडताळणी आवश्यक.",
     "content/nashik-district.md: २०११ District Census Handbook मध्ये क्षेत्रफळ १५,५३० चौ. किमी आहे, तर नाशिक जिल्हा प्रशासनाच्या सध्याच्या 'District at a Glance' पृष्ठावर १५,५८२ चौ. किमी आहे. लेखात Census-संदर्भित १५,५३० ठेवले आहे; दोन्ही आकड्यांमधील मोजणी/सीमा व्याख्या स्पष्ट करावी."
   ],
-  "next_file": "narayana-murthy.md",
-  "last_verified_main": "be2af5b2ebf6f3403e62c52f80a6c5b07b5271ab",
+  "next_file": "narendra-modi.md",
+  "last_verified_main": "781ddf2e967be9ab897c86ea53013d7c5211c423",
   "index_note": "content/index.md हा homepage source आहे; त्यात स्थिर article links नाहीत. build.js content/ मधील १,१६४ Markdown लेख गोळा करून पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण canonical लेखसूची /sitemap.xml मध्ये आहे. सर्व लेखांचे title-to-frontmatter matching अजून बाकी आहे. ३ डिसेंबर २०२६: content/index.md पुन्हा वाचले; ते frontmatter-आधारित homepage source असून त्यात स्थिर लेखदुवे नाहीत. या रनमध्ये त्यात बदल केलेला नाही. संपूर्ण title-to-frontmatter तुलना अद्याप प्रलंबित.",
-  "last_checkpoint_commit": "17d0b2a4c8a65fb7576a3ed8304805c23b7ef1fc",
-  "last_run_date": "2026-12-03",
-  "last_updated": "2026-12-03",
+  "last_checkpoint_commit": "781ddf2e967be9ab897c86ea53013d7c5211c423",
+  "last_run_date": "2026-12-04",
+  "last_updated": "2026-12-04",
   "reviewed_files": [
     "content/moon.md",
     "content/morarji-desai.md",
@@ -2548,7 +2604,10 @@
     "content/narkhed-taluka.md",
     "content/narmada-river.md",
     "content/nasa.md",
-    "content/nashik-district.md"
+    "content/nashik-district.md",
+    "content/narayana-murthy.md",
+    "content/narendra-modi.md",
+    "content/nargis.md"
   ],
   "updated_files": [
     "content/mgnrega.md",
@@ -2604,7 +2663,10 @@
     "content/narkhed-taluka.md",
     "content/narmada-river.md",
     "content/nasa.md",
-    "content/nashik-district.md"
+    "content/nashik-district.md",
+    "content/narayana-murthy.md",
+    "content/narendra-modi.md",
+    "content/nargis.md"
   ],
   "verified_no_change": [
     "content/mangaon-taluka.md",
@@ -2829,5 +2891,9 @@
       "explicit": 0
     }
   ],
-  "coverage_note": "महत्त्वाची मर्यादा: जुन्या १३ bulk-run नोंदींमध्ये checked संख्या व सुरुवातीचा/शेवटचा slug आहे, परंतु प्रत्येक तपासलेल्या फाइलचे नाव नाही. काही नोंदींतील range मध्ये असलेल्या लेखांची संख्या checked संख्येशी जुळत नाही. त्यामुळे त्या runs मधील नेमक्या फाइल्स व संपूर्ण repository मधील उर्वरित लेखांची अचूक संख्या सुरक्षितपणे मोजता येत नाही. ३६ run नोंदींमध्ये २११ अद्वितीय फाइलनावे स्पष्टपणे नोंदली आहेत; पुढील audit मध्ये जुने bulk ranges reconcile करणे आवश्यक आहे. next_file हा पुढील alphabetical cursor आहे, त्याआधीचे सर्व लेख तपासले गेले याचा पुरावा नाही."
+  "coverage_note": "महत्त्वाची मर्यादा: जुन्या १३ bulk-run नोंदींमध्ये checked संख्या व सुरुवातीचा/शेवटचा slug आहे, परंतु प्रत्येक तपासलेल्या फाइलचे नाव नाही. काही नोंदींतील range मध्ये असलेल्या लेखांची संख्या checked संख्येशी जुळत नाही. त्यामुळे त्या runs मधील नेमक्या फाइल्स व संपूर्ण repository मधील उर्वरित लेखांची अचूक संख्या सुरक्षितपणे मोजता येत नाही. ३६ run नोंदींमध्ये २११ अद्वितीय फाइलनावे स्पष्टपणे नोंदली आहेत; पुढील audit मध्ये जुने bulk ranges reconcile करणे आवश्यक आहे. next_file हा पुढील alphabetical cursor आहे, त्याआधीचे सर्व लेख तपासले गेले याचा पुरावा नाही.",
+  "human_review_flags": [
+    "content/nargis.md: Rajya Sabha biographical book lists Nargis's Padma Shri year as 1959, while the contemporaneous 26 January 1958 Gazette lists her under Padma Shri. The article follows the Gazette; retain the discrepancy as a source-record conflict.",
+    "content/nargis.md: birthplace is reported as Calcutta by Akashvani and several biographies, while the National Film Archive catalogue's OCR/text has an ambiguous Allahabad reference. Calcutta retained based on the clearer contemporary/official broadcast source; a primary birth record has not been verified."
+  ]
 }
