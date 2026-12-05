@@ -1,5 +1,5 @@
 {
-  "next_index": 707,
+  "next_index": 709,
   "cycle": 2,
   "runs": [
     {
@@ -2435,6 +2435,28 @@
         "content/nargis.md: birthplace is reported as Calcutta by Akashvani and several biographies, while the National Film Archive catalogue's OCR/text has an ambiguous Allahabad reference. Calcutta retained based on the clearer contemporary/official broadcast source; a primary birth record has not been verified."
       ],
       "notes": "या बॅचमध्ये नारायण मूर्ती, नरेंद्र मोदी आणि नरगिस हे तीन लेख पूर्ण वाचून तपासले. तिन्ही लेखांत frontmatter title व H1 जुळले; संदर्भ विभाग आणि तक्ते तपासले. या लेखांमध्ये अंतर्गत लेखदुवे नव्हते. content/index.md पुन्हा वाचले; तो homepage source आहे आणि त्यात स्थिर लेखदुवे नाहीत, म्हणून बदल केला नाही. Git tree recursive response truncation शिवाय वाचला; content/ मध्ये १,१६५ Markdown लेख आहेत. संपूर्ण repository title-to-frontmatter तुलना अद्याप बाकी. जुन्या bulk-run coverage records मधील reconciliation_required caveat कायम आहे."
+    },
+    {
+      "date": "2026-12-05",
+      "checked": 1,
+      "reviewed_files": [
+        "content/nashik-city.md"
+      ],
+      "updated_articles": [
+        "content/nashik-city.md"
+      ],
+      "corrections": [
+        "nashik-city.md: corrected the city's elevation to approximately 560 m using Nashik Municipal Corporation's Environment Status Report 2022–23; replaced the generic Census homepage reference with specific NMC, YCMOU and MUHS institutional sources; refreshed the edit date."
+      ],
+      "internal_links_checked": 0,
+      "broken_internal_links": 0,
+      "index_checked": true,
+      "index_changed": false,
+      "title_frontmatter_checks": 1,
+      "next_index": 709,
+      "next_file": "nashik-taluka.md",
+      "cycle": 2,
+      "base_commit": "661013bac45027397e2d3078921913b4940c5945"
     }
   ],
   "total_articles": 1165,
@@ -2544,12 +2566,12 @@
     "content/narayana-guru.md: केरळ पर्यटन विभाग जन्मतारीख २८ ऑगस्ट १८५६ देतो, तर Census of India च्या Thiruvananthapuram District Census Handbook मध्ये २० सप्टेंबर १८५४ दिले आहे; Oxford Bibliographies मध्ये १८५६ (कदाचित २० ऑगस्ट) असा उल्लेख आहे. लेखात फक्त जन्मवर्ष ठेवले आहे; अचूक दिनांकासाठी अधिकृत/ऐतिहासिक नोंदींची तज्ज्ञ पडताळणी आवश्यक.",
     "content/nashik-district.md: २०११ District Census Handbook मध्ये क्षेत्रफळ १५,५३० चौ. किमी आहे, तर नाशिक जिल्हा प्रशासनाच्या सध्याच्या 'District at a Glance' पृष्ठावर १५,५८२ चौ. किमी आहे. लेखात Census-संदर्भित १५,५३० ठेवले आहे; दोन्ही आकड्यांमधील मोजणी/सीमा व्याख्या स्पष्ट करावी."
   ],
-  "next_file": "nashik-city.md",
-  "last_verified_main": "3c159d7469e2ba573cc5a61dc77c3618b7c882af",
+  "next_file": "nashik-taluka.md",
+  "last_verified_main": "cab8922325bb0b73d7b2f31e75f4fb84bda457a4",
   "index_note": "content/index.md हा homepage source आहे; त्यात स्थिर article links नाहीत. build.js content/ मधील १,१६४ Markdown लेख गोळा करून पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण canonical लेखसूची /sitemap.xml मध्ये आहे. सर्व लेखांचे title-to-frontmatter matching अजून बाकी आहे. ३ डिसेंबर २०२६: content/index.md पुन्हा वाचले; ते frontmatter-आधारित homepage source असून त्यात स्थिर लेखदुवे नाहीत. या रनमध्ये त्यात बदल केलेला नाही. संपूर्ण title-to-frontmatter तुलना अद्याप प्रलंबित.",
-  "last_checkpoint_commit": "3c159d7469e2ba573cc5a61dc77c3618b7c882af",
-  "last_run_date": "2026-12-04",
-  "last_updated": "2026-12-04",
+  "last_checkpoint_commit": "cab8922325bb0b73d7b2f31e75f4fb84bda457a4",
+  "last_run_date": "2026-12-05",
+  "last_updated": "2026-12-05",
   "reviewed_files": [
     "content/moon.md",
     "content/morarji-desai.md",
@@ -2607,7 +2629,8 @@
     "content/nashik-district.md",
     "content/narayana-murthy.md",
     "content/narendra-modi.md",
-    "content/nargis.md"
+    "content/nargis.md",
+    "content/nashik-city.md"
   ],
   "updated_files": [
     "content/mgnrega.md",
@@ -2666,7 +2689,8 @@
     "content/nashik-district.md",
     "content/narayana-murthy.md",
     "content/narendra-modi.md",
-    "content/nargis.md"
+    "content/nargis.md",
+    "content/nashik-city.md"
   ],
   "verified_no_change": [
     "content/mangaon-taluka.md",
