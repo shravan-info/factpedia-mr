@@ -2457,9 +2457,52 @@
       "next_file": "nashik-taluka.md",
       "cycle": 2,
       "base_commit": "661013bac45027397e2d3078921913b4940c5945"
+    },
+    {
+      "date": "2026-12-06",
+      "checked": 1,
+      "reviewed_files": [
+        "content/nashik-taluka.md"
+      ],
+      "updated_articles": [
+        "content/nashik-taluka.md"
+      ],
+      "unchanged_articles": [],
+      "corrections": [
+        "nashik-taluka.md: replaced the broad claim that the taluka is known for grapes/onions/vegetables with a distinction between district-wide horticultural crops and the taluka-specific crop combination (wheat, paddy, nachani, jowar, onion) in the Nashik District Disaster Management Plan.",
+        "nashik-taluka.md: removed the unsupported generalization about tribal-majority areas; the cited administrative village list does not establish that demographic claim.",
+        "nashik-taluka.md: replaced the generic Mahabhumi directory and district homepage references with specific Nashik district tehsil, village, agriculture and disaster-management sources; refreshed the edit date."
+      ],
+      "internal_links_checked": 1,
+      "broken_internal_links": 0,
+      "title_frontmatter_checks": 1,
+      "title_frontmatter_matches": 1,
+      "references_sections_checked": 1,
+      "table_structure_checks": 1,
+      "index_checked": true,
+      "index_changed": false,
+      "index_markdown_links": 0,
+      "index_static_article_links": 0,
+      "duplicate_slugs": 0,
+      "total_articles": 1164,
+      "new_articles_added": 0,
+      "next_index": 709,
+      "next_file": "national-bravery-award.md",
+      "cycle": 2,
+      "base_commit": "e28a8d1ce103330fc117bd5549f61f9b30f3eec1",
+      "content_commit": "c594b9aedf0a517fc1243f3cd4ee5c95c05118d0",
+      "article_commits": [
+        {
+          "path": "content/nashik-taluka.md",
+          "commit": "c594b9aedf0a517fc1243f3cd4ee5c95c05118d0",
+          "blob": "8240f0fed89abc09cbda331d376070918bb22b9f"
+        }
+      ],
+      "corrections_summary": "Nashik taluka agriculture description narrowed to district-plan evidence; unsupported tribal-demographic statement removed; references made specific and official.",
+      "human_review_flags_added": []
     }
   ],
-  "total_articles": 1165,
+  "total_articles": 1164,
   "human_review": [
     "dadabhai-naoroji.md: जन्मस्थळाबाबत Azim Premji University मुंबई सांगते, तर गुजरात शासनाचे Navsari पृष्ठ नवसारी सांगते; अतिरिक्त प्राथमिक पुरावा मिळेपर्यंत मजकूर बदललेला नाही.",
     "dadasaheb-phalke-award.md: अधिकृत DFF/PIB पानांवर ₹10 लाख, तर 18 सप्टेंबर 2026 च्या Gazette मजकूराच्या उपलब्ध प्रतिलिपीत ₹15 लाख दिसते; मूळ eGazette PDF पडताळता न आल्याने रक्कम बदललेली नाही.",
@@ -2566,12 +2609,12 @@
     "content/narayana-guru.md: केरळ पर्यटन विभाग जन्मतारीख २८ ऑगस्ट १८५६ देतो, तर Census of India च्या Thiruvananthapuram District Census Handbook मध्ये २० सप्टेंबर १८५४ दिले आहे; Oxford Bibliographies मध्ये १८५६ (कदाचित २० ऑगस्ट) असा उल्लेख आहे. लेखात फक्त जन्मवर्ष ठेवले आहे; अचूक दिनांकासाठी अधिकृत/ऐतिहासिक नोंदींची तज्ज्ञ पडताळणी आवश्यक.",
     "content/nashik-district.md: २०११ District Census Handbook मध्ये क्षेत्रफळ १५,५३० चौ. किमी आहे, तर नाशिक जिल्हा प्रशासनाच्या सध्याच्या 'District at a Glance' पृष्ठावर १५,५८२ चौ. किमी आहे. लेखात Census-संदर्भित १५,५३० ठेवले आहे; दोन्ही आकड्यांमधील मोजणी/सीमा व्याख्या स्पष्ट करावी."
   ],
-  "next_file": "nashik-taluka.md",
-  "last_verified_main": "cab8922325bb0b73d7b2f31e75f4fb84bda457a4",
+  "next_file": "national-bravery-award.md",
+  "last_verified_main": "c594b9aedf0a517fc1243f3cd4ee5c95c05118d0",
   "index_note": "content/index.md हा homepage source आहे; त्यात स्थिर article links नाहीत. build.js content/ मधील १,१६४ Markdown लेख गोळा करून पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण canonical लेखसूची /sitemap.xml मध्ये आहे. सर्व लेखांचे title-to-frontmatter matching अजून बाकी आहे. ३ डिसेंबर २०२६: content/index.md पुन्हा वाचले; ते frontmatter-आधारित homepage source असून त्यात स्थिर लेखदुवे नाहीत. या रनमध्ये त्यात बदल केलेला नाही. संपूर्ण title-to-frontmatter तुलना अद्याप प्रलंबित.",
-  "last_checkpoint_commit": "cab8922325bb0b73d7b2f31e75f4fb84bda457a4",
-  "last_run_date": "2026-12-05",
-  "last_updated": "2026-12-05",
+  "last_checkpoint_commit": "c594b9aedf0a517fc1243f3cd4ee5c95c05118d0",
+  "last_run_date": "2026-12-06",
+  "last_updated": "2026-12-06",
   "reviewed_files": [
     "content/moon.md",
     "content/morarji-desai.md",
