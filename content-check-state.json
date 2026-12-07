@@ -2609,12 +2609,12 @@
     "content/narayana-guru.md: केरळ पर्यटन विभाग जन्मतारीख २८ ऑगस्ट १८५६ देतो, तर Census of India च्या Thiruvananthapuram District Census Handbook मध्ये २० सप्टेंबर १८५४ दिले आहे; Oxford Bibliographies मध्ये १८५६ (कदाचित २० ऑगस्ट) असा उल्लेख आहे. लेखात फक्त जन्मवर्ष ठेवले आहे; अचूक दिनांकासाठी अधिकृत/ऐतिहासिक नोंदींची तज्ज्ञ पडताळणी आवश्यक.",
     "content/nashik-district.md: २०११ District Census Handbook मध्ये क्षेत्रफळ १५,५३० चौ. किमी आहे, तर नाशिक जिल्हा प्रशासनाच्या सध्याच्या 'District at a Glance' पृष्ठावर १५,५८२ चौ. किमी आहे. लेखात Census-संदर्भित १५,५३० ठेवले आहे; दोन्ही आकड्यांमधील मोजणी/सीमा व्याख्या स्पष्ट करावी."
   ],
-  "next_file": "national-bravery-award.md",
-  "last_verified_main": "c594b9aedf0a517fc1243f3cd4ee5c95c05118d0",
-  "index_note": "content/index.md हा homepage source आहे; त्यात स्थिर article links नाहीत. build.js content/ मधील १,१६४ Markdown लेख गोळा करून पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण canonical लेखसूची /sitemap.xml मध्ये आहे. सर्व लेखांचे title-to-frontmatter matching अजून बाकी आहे. ३ डिसेंबर २०२६: content/index.md पुन्हा वाचले; ते frontmatter-आधारित homepage source असून त्यात स्थिर लेखदुवे नाहीत. या रनमध्ये त्यात बदल केलेला नाही. संपूर्ण title-to-frontmatter तुलना अद्याप प्रलंबित.",
-  "last_checkpoint_commit": "c594b9aedf0a517fc1243f3cd4ee5c95c05118d0",
-  "last_run_date": "2026-12-06",
-  "last_updated": "2026-12-06",
+  "next_file": "national-film-awards.md",
+  "last_verified_main": "fd6553092327d58a6d502e31e6ee0ba7b46605a2",
+  "index_note": "content/index.md हा homepage source आहे; त्यात स्थिर article links नाहीत. build.js content/ मधील १,१६४ Markdown लेख गोळा करून पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण canonical लेखसूची /sitemap.xml मध्ये आहे. सर्व लेखांचे title-to-frontmatter matching अजून बाकी आहे. ३ डिसेंबर २०२६: content/index.md पुन्हा वाचले; ते frontmatter-आधारित homepage source असून त्यात स्थिर लेखदुवे नाहीत. या रनमध्ये त्यात बदल केलेला नाही. संपूर्ण title-to-frontmatter तुलना अद्याप प्रलंबित. ७ डिसेंबर २०२६: content/index.md पुन्हा तपासले; तो homepage source आहे आणि त्यात स्थिर article links नाहीत. बदल आवश्यक नव्हता. राष्ट्रीय शौर्य पुरस्कार लेखाचा title/slug व canonical listing build configuration शी सुसंगत असल्याची तपासणी पुढील संपूर्ण title-to-frontmatter audit मध्ये करावी.",
+  "last_checkpoint_commit": "fd6553092327d58a6d502e31e6ee0ba7b46605a2",
+  "last_run_date": "2026-12-07",
+  "last_updated": "2026-12-07",
   "reviewed_files": [
     "content/moon.md",
     "content/morarji-desai.md",
@@ -2673,7 +2673,8 @@
     "content/narayana-murthy.md",
     "content/narendra-modi.md",
     "content/nargis.md",
-    "content/nashik-city.md"
+    "content/nashik-city.md",
+    "content/national-bravery-award.md"
   ],
   "updated_files": [
     "content/mgnrega.md",
@@ -2733,7 +2734,8 @@
     "content/narayana-murthy.md",
     "content/narendra-modi.md",
     "content/nargis.md",
-    "content/nashik-city.md"
+    "content/nashik-city.md",
+    "content/national-bravery-award.md"
   ],
   "verified_no_change": [
     "content/mangaon-taluka.md",
@@ -2961,6 +2963,9 @@
   "coverage_note": "महत्त्वाची मर्यादा: जुन्या १३ bulk-run नोंदींमध्ये checked संख्या व सुरुवातीचा/शेवटचा slug आहे, परंतु प्रत्येक तपासलेल्या फाइलचे नाव नाही. काही नोंदींतील range मध्ये असलेल्या लेखांची संख्या checked संख्येशी जुळत नाही. त्यामुळे त्या runs मधील नेमक्या फाइल्स व संपूर्ण repository मधील उर्वरित लेखांची अचूक संख्या सुरक्षितपणे मोजता येत नाही. ३६ run नोंदींमध्ये २११ अद्वितीय फाइलनावे स्पष्टपणे नोंदली आहेत; पुढील audit मध्ये जुने bulk ranges reconcile करणे आवश्यक आहे. next_file हा पुढील alphabetical cursor आहे, त्याआधीचे सर्व लेख तपासले गेले याचा पुरावा नाही.",
   "human_review_flags": [
     "content/nargis.md: Rajya Sabha biographical book lists Nargis's Padma Shri year as 1959, while the contemporaneous 26 January 1958 Gazette lists her under Padma Shri. The article follows the Gazette; retain the discrepancy as a source-record conflict.",
-    "content/nargis.md: birthplace is reported as Calcutta by Akashvani and several biographies, while the National Film Archive catalogue's OCR/text has an ambiguous Allahabad reference. Calcutta retained based on the clearer contemporary/official broadcast source; a primary birth record has not been verified."
+    "content/nargis.md: birthplace is reported as Calcutta by Akashvani and several biographies, while the National Film Archive catalogue's OCR/text has an ambiguous Allahabad reference. Calcutta retained based on the clearer contemporary/official broadcast source; a primary birth record has not been verified.",
+    "content/national-bravery-award.md: ICCW/PIB sources state the scheme began and the first two children were recognized in 1957, while the prior article gave 4 February 1958 as the first presentation date. The exact inaugural presentation date and identities were not independently established; the precise date has been omitted pending historical corroboration.",
+    "content/national-bravery-award.md: ICCW's live page links a 2026 nomination form and awardee lists through 2024, but the public page does not specify current cash amounts or all historical category amounts. The article therefore omits unverified fixed amounts and the unsupported claim of about 25 annual awardees.",
+    "content/national-bravery-award.md: The earlier detailed Harish Chandra Mehra/Ramlila incident narrative was not retained because its precise sequence and details were not established by the authoritative sources reviewed."
   ]
 }
