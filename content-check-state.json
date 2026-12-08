@@ -1,5 +1,5 @@
 {
-  "next_index": 709,
+  "next_index": 712,
   "cycle": 2,
   "runs": [
     {
@@ -2500,6 +2500,22 @@
       ],
       "corrections_summary": "Nashik taluka agriculture description narrowed to district-plan evidence; unsupported tribal-demographic statement removed; references made specific and official.",
       "human_review_flags_added": []
+    },
+    {
+      "date": "2026-12-08",
+      "checked": 1,
+      "range": [
+        "national-film-awards.md",
+        "national-film-awards.md"
+      ],
+      "reviewed_files": [
+        "content/national-film-awards.md"
+      ],
+      "updated_articles": [
+        "content/national-film-awards.md"
+      ],
+      "next_index": 712,
+      "cycle": 2
     }
   ],
   "total_articles": 1164,
@@ -2609,12 +2625,12 @@
     "content/narayana-guru.md: केरळ पर्यटन विभाग जन्मतारीख २८ ऑगस्ट १८५६ देतो, तर Census of India च्या Thiruvananthapuram District Census Handbook मध्ये २० सप्टेंबर १८५४ दिले आहे; Oxford Bibliographies मध्ये १८५६ (कदाचित २० ऑगस्ट) असा उल्लेख आहे. लेखात फक्त जन्मवर्ष ठेवले आहे; अचूक दिनांकासाठी अधिकृत/ऐतिहासिक नोंदींची तज्ज्ञ पडताळणी आवश्यक.",
     "content/nashik-district.md: २०११ District Census Handbook मध्ये क्षेत्रफळ १५,५३० चौ. किमी आहे, तर नाशिक जिल्हा प्रशासनाच्या सध्याच्या 'District at a Glance' पृष्ठावर १५,५८२ चौ. किमी आहे. लेखात Census-संदर्भित १५,५३० ठेवले आहे; दोन्ही आकड्यांमधील मोजणी/सीमा व्याख्या स्पष्ट करावी."
   ],
-  "next_file": "national-film-awards.md",
-  "last_verified_main": "fd6553092327d58a6d502e31e6ee0ba7b46605a2",
-  "index_note": "content/index.md हा homepage source आहे; त्यात स्थिर article links नाहीत. build.js content/ मधील १,१६४ Markdown लेख गोळा करून पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण canonical लेखसूची /sitemap.xml मध्ये आहे. सर्व लेखांचे title-to-frontmatter matching अजून बाकी आहे. ३ डिसेंबर २०२६: content/index.md पुन्हा वाचले; ते frontmatter-आधारित homepage source असून त्यात स्थिर लेखदुवे नाहीत. या रनमध्ये त्यात बदल केलेला नाही. संपूर्ण title-to-frontmatter तुलना अद्याप प्रलंबित. ७ डिसेंबर २०२६: content/index.md पुन्हा तपासले; तो homepage source आहे आणि त्यात स्थिर article links नाहीत. बदल आवश्यक नव्हता. राष्ट्रीय शौर्य पुरस्कार लेखाचा title/slug व canonical listing build configuration शी सुसंगत असल्याची तपासणी पुढील संपूर्ण title-to-frontmatter audit मध्ये करावी.",
+  "next_file": "national-flag-of-india.md",
+  "last_verified_main": "8584631688a9228f25c64e36f2ab748d06e3bf8f",
+  "index_note": "content/index.md हा homepage source आहे; त्यात स्थिर article links नाहीत. build.js content/ मधील १,१६४ Markdown लेख गोळा करून पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण canonical लेखसूची /sitemap.xml मध्ये आहे. सर्व लेखांचे title-to-frontmatter matching अजून बाकी आहे. ३ डिसेंबर २०२६: content/index.md पुन्हा वाचले; ते frontmatter-आधारित homepage source असून त्यात स्थिर लेखदुवे नाहीत. या रनमध्ये त्यात बदल केलेला नाही. संपूर्ण title-to-frontmatter तुलना अद्याप प्रलंबित. ७ डिसेंबर २०२६: content/index.md पुन्हा तपासले; तो homepage source आहे आणि त्यात स्थिर article links नाहीत. बदल आवश्यक नव्हता. राष्ट्रीय शौर्य पुरस्कार लेखाचा title/slug व canonical listing build configuration शी सुसंगत असल्याची तपासणी पुढील संपूर्ण title-to-frontmatter audit मध्ये करावी. ८ डिसेंबर २०२६: content/index.md पुन्हा वाचले; तो frontmatter-आधारित homepage source असून त्यात स्थिर article links नाहीत. कोणताही बदल आवश्यक नव्हता. राष्ट्रीय चित्रपट पुरस्कार लेखातील १९५४ च्या पहिल्या सोहळ्याचे स्थळ, ७२ व्या पुरस्कारांतील लघुपट विजेता, पुरस्कार विभाग/पदके, १९६८ अभिनय पुरस्कार, आणि NFDC कडे हस्तांतरणाची प्रभावी तारीख अधिकृत स्रोतांनुसार तपासली व दुरुस्त केली.",
   "last_checkpoint_commit": "fd6553092327d58a6d502e31e6ee0ba7b46605a2",
-  "last_run_date": "2026-12-07",
-  "last_updated": "2026-12-07",
+  "last_run_date": "2026-12-08",
+  "last_updated": "2026-12-08",
   "reviewed_files": [
     "content/moon.md",
     "content/morarji-desai.md",
@@ -2674,7 +2690,8 @@
     "content/narendra-modi.md",
     "content/nargis.md",
     "content/nashik-city.md",
-    "content/national-bravery-award.md"
+    "content/national-bravery-award.md",
+    "content/national-film-awards.md"
   ],
   "updated_files": [
     "content/mgnrega.md",
@@ -2735,7 +2752,8 @@
     "content/narendra-modi.md",
     "content/nargis.md",
     "content/nashik-city.md",
-    "content/national-bravery-award.md"
+    "content/national-bravery-award.md",
+    "content/national-film-awards.md"
   ],
   "verified_no_change": [
     "content/mangaon-taluka.md",
@@ -2824,7 +2842,7 @@
     }
   ],
   "coverage_reconciliation_required": true,
-  "explicitly_tracked_unique_files": 211,
+  "explicitly_tracked_unique_files": 60,
   "top_level_status_tracked_files": 64,
   "coverage_reconciliation_runs": [
     {
