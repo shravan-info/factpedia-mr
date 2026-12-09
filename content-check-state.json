@@ -2516,6 +2516,62 @@
       ],
       "next_index": 712,
       "cycle": 2
+    },
+    {
+      "date": "2026-12-09",
+      "checked": 1,
+      "reviewed_files": [
+        "content/national-flag-of-india.md"
+      ],
+      "updated_articles": [
+        "content/national-flag-of-india.md"
+      ],
+      "unchanged_articles": [],
+      "corrections": [
+        "भारतीय राष्ट्रध्वज: १५ ऑगस्ट १९४७ ते २५ जानेवारी १९५० या काळात ध्वज भारताच्या अधिराज्याचा होता; २६ जानेवारी १९५० पासून प्रजासत्ताकाचा राष्ट्रध्वज झाला.",
+        "रंगांच्या अर्थाबाबत लोकप्रिय पण अधिकृत Flag Code मधील स्पष्टीकरणाशी विसंगत मांडणी बदलून डॉ. सर्वपल्ली राधाकृष्णन यांनी संविधान सभेत दिलेले स्पष्टीकरण नोंदवले.",
+        "ध्वजाचा व्यास पट्ट्याच्या उंचीइतका असल्याचा असमर्थित दावा काढून २४ समान अंतरावरील आऱ्यांची व दोन्ही बाजूंनी पूर्ण दिसण्याची अधिकृत अट दिली.",
+        "आडव्या व उभ्या प्रदर्शनात केशरी पट्ट्याची दिशा स्पष्ट केली; ध्वज जमिनीला/पाण्याला जाणीवपूर्वक लागू न देणे आणि खराब/मळलेल्या ध्वजाची सन्मानपूर्वक विल्हेवाट यांचे नियम अचूक केले.",
+        "२०२६ च्या Prevention of Insults to National Honour (Amendment) Act ने १९७१ च्या अधिनियमातील कलम ३ (राष्ट्रगीत/राष्ट्रीय गीत) बदलले; राष्ट्रध्वजासंबंधी कलम २ स्वतंत्र राहते, हे स्पष्ट केले.",
+        "१९२१ च्या विजयवाड्याचा भौगोलिक संदर्भ आजच्या आंध्र प्रदेशातील असा केला; ध्वजवंदन, संचलन आणि नागरी कर्तव्य विभागांतील असमर्थित सर्वसाधारण दावे मर्यादित केले."
+      ],
+      "internal_links_checked": 0,
+      "broken_internal_links": 0,
+      "title_frontmatter_checks": 1,
+      "title_frontmatter_matches": 1,
+      "references_sections_checked": 1,
+      "table_structure_checks": 1,
+      "index_checked": true,
+      "index_changed": false,
+      "index_markdown_links": 0,
+      "index_static_article_links": 0,
+      "duplicate_slugs": 0,
+      "total_articles": 1164,
+      "new_articles_added": 0,
+      "next_index": 712,
+      "next_file": "national-stock-exchange.md",
+      "cycle": 2,
+      "base_commit": "f60626318a01e6a4211a8421859dfaa5d26e6f93",
+      "content_commit": "8b74a13ec1852ee8e4f515532dd200c3f057e967",
+      "article_commits": [
+        {
+          "path": "content/national-flag-of-india.md",
+          "commit": "04e850eb1e87a482fe27610d149cc415ba494632",
+          "blob": "ee4411f9b8e6fd77fa3be3f1b2cf5bb1480903a1"
+        },
+        {
+          "path": "content/national-flag-of-india.md",
+          "commit": "8b74a13ec1852ee8e4f515532dd200c3f057e967",
+          "blob": "6b761a8330d2bfaf2930ed8000f4ebac3ef000ef"
+        }
+      ],
+      "references": [
+        "https://www.mha.gov.in/sites/default/files/flagcode2002_20072023_0.pdf",
+        "https://mha.gov.in/files/national_flag_emblem_anthem_documents/salientfeaturesFlagCodeE_10082022.pdf",
+        "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jul/doc202272975301.pdf",
+        "https://www.indiacode.nic.in/bitstream/123456789/15401/1/insults_to_national_honour_act%2C_1971.pdf",
+        "https://mha.gov.in/files/national_flag_emblem_anthem_documents/2PreventionIsultsNationalHonour_16092026.pdf"
+      ]
     }
   ],
   "total_articles": 1164,
@@ -2625,12 +2681,12 @@
     "content/narayana-guru.md: केरळ पर्यटन विभाग जन्मतारीख २८ ऑगस्ट १८५६ देतो, तर Census of India च्या Thiruvananthapuram District Census Handbook मध्ये २० सप्टेंबर १८५४ दिले आहे; Oxford Bibliographies मध्ये १८५६ (कदाचित २० ऑगस्ट) असा उल्लेख आहे. लेखात फक्त जन्मवर्ष ठेवले आहे; अचूक दिनांकासाठी अधिकृत/ऐतिहासिक नोंदींची तज्ज्ञ पडताळणी आवश्यक.",
     "content/nashik-district.md: २०११ District Census Handbook मध्ये क्षेत्रफळ १५,५३० चौ. किमी आहे, तर नाशिक जिल्हा प्रशासनाच्या सध्याच्या 'District at a Glance' पृष्ठावर १५,५८२ चौ. किमी आहे. लेखात Census-संदर्भित १५,५३० ठेवले आहे; दोन्ही आकड्यांमधील मोजणी/सीमा व्याख्या स्पष्ट करावी."
   ],
-  "next_file": "national-flag-of-india.md",
-  "last_verified_main": "8584631688a9228f25c64e36f2ab748d06e3bf8f",
-  "index_note": "content/index.md हा homepage source आहे; त्यात स्थिर article links नाहीत. build.js content/ मधील १,१६४ Markdown लेख गोळा करून पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण canonical लेखसूची /sitemap.xml मध्ये आहे. सर्व लेखांचे title-to-frontmatter matching अजून बाकी आहे. ३ डिसेंबर २०२६: content/index.md पुन्हा वाचले; ते frontmatter-आधारित homepage source असून त्यात स्थिर लेखदुवे नाहीत. या रनमध्ये त्यात बदल केलेला नाही. संपूर्ण title-to-frontmatter तुलना अद्याप प्रलंबित. ७ डिसेंबर २०२६: content/index.md पुन्हा तपासले; तो homepage source आहे आणि त्यात स्थिर article links नाहीत. बदल आवश्यक नव्हता. राष्ट्रीय शौर्य पुरस्कार लेखाचा title/slug व canonical listing build configuration शी सुसंगत असल्याची तपासणी पुढील संपूर्ण title-to-frontmatter audit मध्ये करावी. ८ डिसेंबर २०२६: content/index.md पुन्हा वाचले; तो frontmatter-आधारित homepage source असून त्यात स्थिर article links नाहीत. कोणताही बदल आवश्यक नव्हता. राष्ट्रीय चित्रपट पुरस्कार लेखातील १९५४ च्या पहिल्या सोहळ्याचे स्थळ, ७२ व्या पुरस्कारांतील लघुपट विजेता, पुरस्कार विभाग/पदके, १९६८ अभिनय पुरस्कार, आणि NFDC कडे हस्तांतरणाची प्रभावी तारीख अधिकृत स्रोतांनुसार तपासली व दुरुस्त केली.",
-  "last_checkpoint_commit": "fd6553092327d58a6d502e31e6ee0ba7b46605a2",
-  "last_run_date": "2026-12-08",
-  "last_updated": "2026-12-08",
+  "next_file": "national-stock-exchange.md",
+  "last_verified_main": "8b74a13ec1852ee8e4f515532dd200c3f057e967",
+  "index_note": "content/index.md हा homepage source आहे; त्यात स्थिर article links नाहीत. build.js content/ मधील १,१६४ Markdown लेख गोळा करून पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण canonical लेखसूची /sitemap.xml मध्ये आहे. सर्व लेखांचे title-to-frontmatter matching अजून बाकी आहे. ३ डिसेंबर २०२६: content/index.md पुन्हा वाचले; ते frontmatter-आधारित homepage source असून त्यात स्थिर लेखदुवे नाहीत. या रनमध्ये त्यात बदल केलेला नाही. संपूर्ण title-to-frontmatter तुलना अद्याप प्रलंबित. ७ डिसेंबर २०२६: content/index.md पुन्हा तपासले; तो homepage source आहे आणि त्यात स्थिर article links नाहीत. बदल आवश्यक नव्हता. राष्ट्रीय शौर्य पुरस्कार लेखाचा title/slug व canonical listing build configuration शी सुसंगत असल्याची तपासणी पुढील संपूर्ण title-to-frontmatter audit मध्ये करावी. ८ डिसेंबर २०२६: content/index.md पुन्हा वाचले; तो frontmatter-आधारित homepage source असून त्यात स्थिर article links नाहीत. कोणताही बदल आवश्यक नव्हता. राष्ट्रीय चित्रपट पुरस्कार लेखातील १९५४ च्या पहिल्या सोहळ्याचे स्थळ, ७२ व्या पुरस्कारांतील लघुपट विजेता, पुरस्कार विभाग/पदके, १९६८ अभिनय पुरस्कार, आणि NFDC कडे हस्तांतरणाची प्रभावी तारीख अधिकृत स्रोतांनुसार तपासली व दुरुस्त केली. ९ डिसेंबर २०२६: content/index.md पूर्ण वाचले; ते homepage source असून त्यात स्थिर article links नाहीत. build.js सर्व १,१६४ content Markdown लेखांमधून canonical routes तयार करतो आणि पाच legacy aliases वगळतो. संपूर्ण title-to-frontmatter तुलना अद्याप प्रलंबित. भारतीय राष्ट्रध्वज लेखात १९४७–१९५० मधील अधिराज्याच्या ध्वजाचा दर्जा स्पष्ट केला; रंगांच्या अर्थासाठी Flag Code मधील डॉ. राधाकृष्णन यांचे अधिकृत स्पष्टीकरण वापरले; उभ्या प्रदर्शनातील केशरी पट्ट्याची दिशा, खराब ध्वजाची विल्हेवाट आणि २०२६ च्या दुरुस्तीचा नेमका कलम ३ वरील परिणाम स्पष्ट केला.",
+  "last_checkpoint_commit": "8b74a13ec1852ee8e4f515532dd200c3f057e967",
+  "last_run_date": "2026-12-09",
+  "last_updated": "2026-12-09",
   "reviewed_files": [
     "content/moon.md",
     "content/morarji-desai.md",
@@ -2691,7 +2747,8 @@
     "content/nargis.md",
     "content/nashik-city.md",
     "content/national-bravery-award.md",
-    "content/national-film-awards.md"
+    "content/national-film-awards.md",
+    "content/national-flag-of-india.md"
   ],
   "updated_files": [
     "content/mgnrega.md",
@@ -2753,7 +2810,8 @@
     "content/nargis.md",
     "content/nashik-city.md",
     "content/national-bravery-award.md",
-    "content/national-film-awards.md"
+    "content/national-film-awards.md",
+    "content/national-flag-of-india.md"
   ],
   "verified_no_change": [
     "content/mangaon-taluka.md",
@@ -2842,8 +2900,8 @@
     }
   ],
   "coverage_reconciliation_required": true,
-  "explicitly_tracked_unique_files": 60,
-  "top_level_status_tracked_files": 64,
+  "explicitly_tracked_unique_files": 61,
+  "top_level_status_tracked_files": 65,
   "coverage_reconciliation_runs": [
     {
       "i": 0,
