@@ -2627,6 +2627,56 @@
         "ac405f613875b32c22dce3ec643ad0681bf1c91e"
       ],
       "base_commit": "f437f3286897dd640d7064ce8a43689799fc8d5d"
+    },
+    {
+      "date": "2026-12-12",
+      "checked": 1,
+      "reviewed_files": [
+        "content/navapur-taluka.md"
+      ],
+      "updated_articles": [
+        "content/navapur-taluka.md"
+      ],
+      "unchanged_articles": [],
+      "corrections": [
+        "नवापूर तालुक्याच्या गुजरात व मध्य प्रदेशाशी थेट सीमा असल्याचा अप्रमाणित उल्लेख काढून टाकला; जिल्हा-सीमा व तालुका-सीमा यांतील फरक स्पष्ट केला.",
+        "नवापूर तालुक्यातील पिकांची विशिष्ट यादी व बाजारपेठ/सीमावर्ती व्यापारासंबंधी असमर्थित दावे काढले; तालुकास्तरीय अद्ययावत पीक आकडे उपलब्ध नसल्याचे स्पष्ट केले.",
+        "रेल्वे संपर्काचा उल्लेख २०११ च्या जनगणना पुस्तिकेतील तालुका नकाशाच्या मर्यादित पुराव्याशी जोडला; सध्याच्या वेळापत्रकाबाबत दावा केला नाही.",
+        "सामान्य जिल्हा मुख्यपृष्ठ व महाभूमी निर्देशिकेऐवजी जिल्हा प्रशासन, GSDA, MRSAC आणि Census 2011 चे विशिष्ट स्रोत दिले.",
+        "जिल्हास्तरीय भाषा माहितीतून प्रत्येक भाषा नवापूरच्या सर्व गावांत समान प्रमाणात वापरली जाते असा निष्कर्ष निघत नाही, हे स्पष्ट केले."
+      ],
+      "internal_links_checked": 1,
+      "broken_internal_links": 0,
+      "title_frontmatter_checks": 1,
+      "title_frontmatter_matches": 1,
+      "references_sections_checked": 1,
+      "table_structure_checks": 1,
+      "index_checked": true,
+      "index_changed": false,
+      "index_markdown_links": 0,
+      "index_static_article_links": 0,
+      "duplicate_slugs": 0,
+      "total_articles": 1164,
+      "new_articles_added": 0,
+      "next_index": 716,
+      "next_file": "navratri.md",
+      "cycle": 2,
+      "base_commit": "2e42d1aceb65bc7b08ddb5a47bc9c904d94ad306",
+      "content_commit": "5d0b08e16216c3dd40f0c0c8dfe41734ca9f9a6b",
+      "article_commits": [
+        {
+          "path": "content/navapur-taluka.md",
+          "commit": "5d0b08e16216c3dd40f0c0c8dfe41734ca9f9a6b",
+          "blob": "054666c331c088da00351fa4a4a2636976024f26"
+        }
+      ],
+      "references": [
+        "https://nandurbar.gov.in/en/tehsil-information/",
+        "https://gsda.maharashtra.gov.in/en-district-nandubar/",
+        "https://mrsac.gov.in/writereaddata/MRSAC/map/15616335965d14a33c56298Dist_Nandurbar.pdf",
+        "https://censusindia.gov.in/nada/index.php/catalog/812/download/2898/DH_2011_2701_PART_A_DCHB_NANDURBAR.pdf",
+        "https://nandurbar.gov.in/en/district-profile-info/"
+      ]
     }
   ],
   "total_articles": 1164,
