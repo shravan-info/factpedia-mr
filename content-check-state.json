@@ -1,5 +1,5 @@
 {
-  "next_index": 714,
+  "next_index": 717,
   "cycle": 2,
   "runs": [
     {
@@ -2676,6 +2676,52 @@
         "https://mrsac.gov.in/writereaddata/MRSAC/map/15616335965d14a33c56298Dist_Nandurbar.pdf",
         "https://censusindia.gov.in/nada/index.php/catalog/812/download/2898/DH_2011_2701_PART_A_DCHB_NANDURBAR.pdf",
         "https://nandurbar.gov.in/en/district-profile-info/"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "checked": 1,
+      "reviewed_files": [
+        "content/navratri.md"
+      ],
+      "updated_articles": [
+        "content/navratri.md"
+      ],
+      "unchanged_articles": [],
+      "corrections": [
+        "नवरात्रातील धार्मिक आख्यायिका व विधी सार्वत्रिक तथ्य म्हणून न मांडता लोकप्रिय परंपरा/विशिष्ट प्रादेशिक आचार म्हणून स्पष्ट केले.",
+        "चार नवरात्र सर्व भारतात समान प्रमाणात साजरे होतात हा अर्थ काढून चैत्र व आश्विन ही प्रमुख नवरात्रे, तर आषाढ व माघची गुप्त नवरात्रे काही शाक्त परंपरांपुरती असल्याचे स्पष्ट केले.",
+        "दुर्गा-लक्ष्मी-सरस्वती अशा तीन टप्प्यांची विभागणी सर्वत्र समान नसल्याचे नमूद केले; उपवासाचे नियम व कन्यापूजन प्रदेश/कुटुंबानुसार बदलतात असे स्पष्ट केले.",
+        "बंगालच्या दुर्गापूजेतील महालया आणि मुख्य सार्वजनिक पूजा यांचा कालक्रम स्पष्ट केला; कोलकात्यातील दुर्गापूजा २०२१ आणि गुजरातचा गरबा २०२३ मध्ये युनेस्को अमूर्त सांस्कृतिक वारसा यादीत समाविष्ट झाल्याची माहिती अधिकृत स्रोतांनी जोडली.",
+        "लेखातील पुनरुक्त परिच्छेद संक्षिप्त करून प्रादेशिक परंपरा, खाद्यसंस्कृती आणि सामाजिक महत्त्वाची रचना सुधारली; generic Gujarat/Maharashtra tourism references ऐवजी विशिष्ट उत्सव पृष्ठे व UNESCO नोंदी दिल्या."
+      ],
+      "internal_links_checked": 0,
+      "broken_internal_links": 0,
+      "title_frontmatter_checks": 1,
+      "title_frontmatter_matches": 1,
+      "references_sections_checked": 1,
+      "table_structure_checks": 1,
+      "index_checked": true,
+      "index_changed": false,
+      "index_markdown_links": 0,
+      "index_static_article_links": 0,
+      "duplicate_slugs": 0,
+      "total_articles": 1164,
+      "new_articles_added": 0,
+      "next_index": 717,
+      "next_file": "content/neeraj-chopra.md",
+      "cycle": 2,
+      "base_commit": "5d0b08e16216c3dd40f0c0c8dfe41734ca9f9a6b",
+      "article_commit": "57bf54e2dc2ed0c927bc42e9a669205ff4279609",
+      "article_blob": "f67d300472276e6dc28e12a3dabda315c2832c81",
+      "references": [
+        "https://www.incredibleindia.gov.in/en/festivals-and-events/navratri",
+        "https://gujarattourism.com/fair-and-festival/navratri-festival.html",
+        "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/navratri-utsav",
+        "https://ich.unesco.org/en/RL/garba-of-gujarat-01962",
+        "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703",
+        "https://www.britannica.com/topic/Navratri",
+        "https://www.britannica.com/topic/Durga-Puja"
       ]
     }
   ],
