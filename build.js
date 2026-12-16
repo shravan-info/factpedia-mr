@@ -442,12 +442,6 @@ ${urls.map(u => `  <url><loc>${siteUrl}/${u ? u + "/" : ""}</loc></url>`).join("
 
 fs.writeFileSync(path.join(distDir, "sitemap.xml"), sitemapContent);
 
-const robotsContent = `User-agent: *
-Allow: /
-
-Sitemap: ${siteUrl}/sitemap.xml
-`;
-fs.writeFileSync(path.join(distDir, "robots.txt"), robotsContent);
 
 const bingVerificationFile = "BingSiteAuth.xml";
 if (fs.existsSync(bingVerificationFile)) {
@@ -486,6 +480,15 @@ if (fs.existsSync("./public")) {
   fs.cpSync("./public", distDir, { recursive: true });
   console.log("PWA assets copied to dist.");
 }
+
+ // Ensure public assets cannot overwrite the crawl policy.
+const robotsContent = `User-agent: *
+Allow: /
+
+Sitemap: ${siteUrl}/sitemap.xml
+`;
+fs.writeFileSync(path.join(distDir, "robots.txt"), robotsContent);
+console.log("robots.txt generated: all public paths allowed for all crawlers.");
 
 if (fs.existsSync("./public/og-image.svg")) {
   await sharp("./public/og-image.svg").resize(1200, 630, { fit: "cover" }).png({ compressionLevel: 9 }).toFile(path.join(distDir, "og-image.png"));
