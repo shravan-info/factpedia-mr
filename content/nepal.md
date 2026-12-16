@@ -67,12 +67,12 @@ description: नेपाळ हा हिमालयातील दक्ष�
 
 ## संदर्भ
 
-१. Government of Nepal. https://nepal.gov.np/
-२. Encyclopaedia Britannica — Nepal: History. https://www.britannica.com/place/Nepal
-३. UNESCO — Nepal, World Heritage Convention. https://whc.unesco.org/en/statesparties/np
-४. National Statistics Office Nepal. https://nsonepal.gov.np/
-५. World Bank — Nepal Data. https://data.worldbank.org/country/nepal
+१. Nepal Law Commission — नेपालको संविधान (Constitution of Nepal). https://lawcommission.gov.np/content/13437/nepal-s-constitution/
+२. National Statistics Office, Nepal — National Population and Housing Census 2021 Results. https://censusresults.nsonepal.gov.np/
+३. UNESCO World Heritage Centre — Nepal: World Heritage properties. https://whc.unesco.org/en/statesparties/np/
+४. U.S. Embassy in Nepal — Main Features of the Constitution of Nepal, 2015. https://us.nepalembassy.gov.np/wp-content/uploads/2017/03/Main-Features-of-the-constitution-English.pdf
+५. Encyclopaedia Britannica — Nepal: History. https://www.britannica.com/place/Nepal/History
 
 ---
 
-*शेवटचे संपादन: १८ नोव्हेंबर २०२६*
+*शेवटचे संपादन: १६ डिसेंबर २०२६*
