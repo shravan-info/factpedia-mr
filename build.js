@@ -186,11 +186,12 @@ function collectContentLastmodDates() {
   try {
     const log = execFileSync("git", ["log", "--format=--DATE--%cs", "--name-only", "--", contentDir], { encoding: "utf8" });
     let currentDate = "";
-    for (const line of log.split(/\\r?\\n/)) {
+    for (const line of log.split(/\r?\n/)) {
       if (line.startsWith("--DATE--")) {
         currentDate = line.slice("--DATE--".length).trim();
       } else if (currentDate && line.trim()) {
-        dates.set(line.trim().replace(/\\\\/g, "/"), currentDate);
+        const filePath = line.trim().replace(/\\/g, "/");
+        if (!dates.has(filePath)) dates.set(filePath, currentDate);
       }
     }
   } catch (error) {
