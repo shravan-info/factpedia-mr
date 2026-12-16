@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import { marked } from "marked";
 import sharp from "sharp";
+import { execFileSync } from "child_process";
 
 const contentDir = "./content";
 const distDir = "./dist";
@@ -178,6 +179,28 @@ function collectArticleTitles(dir, currentSlug = "", output = []) {
 function escapeRegExp(value) {
   return value.split("").map(ch => "\\^$.*+?()[]{}|".includes(ch) ? "\\" + ch : ch).join("");
 }
+// Read the most recent Git commit date for each content file. Google recommends
+// using lastmod only when it reflects a real, significant content update.
+function collectContentLastmodDates() {
+  const dates = new Map();
+  try {
+    const log = execFileSync("git", ["log", "--format=--DATE--%cs", "--name-only", "--", contentDir], { encoding: "utf8" });
+    let currentDate = "";
+    for (const line of log.split(/\\r?\\n/)) {
+      if (line.startsWith("--DATE--")) {
+        currentDate = line.slice("--DATE--".length).trim();
+      } else if (currentDate && line.trim()) {
+        dates.set(line.trim().replace(/\\\\/g, "/"), currentDate);
+      }
+    }
+  } catch (error) {
+    console.warn("Could not read Git history for sitemap lastmod values:", error.message);
+  }
+  return dates;
+}
+const contentLastmodDates = collectContentLastmodDates();
+const sitemapEntries = [];
+
 const articleTitles = collectArticleTitles(contentDir).sort((a, b) => b.title.length - a.title.length);
 function appendMissingHomepageArticles(markdown) {
   const intro = markdown.split(/^##\s+सर्व लेख\s*$/m)[0].replace(/\n+$/, "");
@@ -376,6 +399,10 @@ function processDir(dir, currentSlug = "") {
         console.log(`Skipping duplicate article route /${pagePath}/; redirecting to /${articleRedirects.get(pagePath)}/`);
         continue;
       }
+      sitemapEntries.push({
+        url: pageUrl,
+        lastmod: contentLastmodDates.get(path.relative(".", fullPath).split(path.sep).join("/")) || ""
+      });
       if (!isHomePage) {
         const searchText = plainSearchText(markdownBody);
         searchDocuments.push({
@@ -437,7 +464,7 @@ console.log(`Search index generated with ${searchDocuments.length} articles.`);
 
 const sitemapContent = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map(u => `  <url><loc>${siteUrl}/${u ? u + "/" : ""}</loc></url>`).join("\n")}
+${sitemapEntries.map(({ url, lastmod }) => `  <url>\n    <loc>${url}</loc>${lastmod ? `\n    <lastmod>${lastmod}</lastmod>` : ""}\n  </url>`).join("\n")}
 </urlset>`;
 
 fs.writeFileSync(path.join(distDir, "sitemap.xml"), sitemapContent);
