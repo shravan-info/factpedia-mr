@@ -69,4 +69,4 @@ description: केंद्रीय कृषी खात्यातील �
 5. [The Nehru Archive — १४ ऑगस्ट १९४७ चे मंत्रिमंडळ](https://nehruarchive.in/documents/the-new-cabinet-14-august-1947-l5vkgq)
 6. [मराठी विश्वकोश — पंजाबराव देशमुख](https://vishwakosh.marathi.gov.in/18622/)
 
-*शेवटचे संपादन: ११ नोव्हेंबर २०२६*
+*शेवटचे संपादन: १६ डिसेंबर २०२६*
