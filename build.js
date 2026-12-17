@@ -218,7 +218,20 @@ function appendMissingHomepageArticles(markdown) {
     const links = slugs.map(slug => articleTitles.find(item => item.slug === slug)).filter(Boolean);
     return links.length ? '<section class="fp-home-category"><h2>' + name + '</h2><div>' + links.map(item => '<a href="/' + item.slug + '/">' + escapeHtml(item.title) + '</a>').join("") + '</div></section>' : "";
   }).join("");
-  return intro + "\n" + count + "\n<section class=\"fp-home-explore\"><div class=\"fp-home-section-head\"><div><span>FACTPEDIA • मराठी ज्ञानकोश</span><h2>निवडक ज्ञानविश्व</h2></div><a href=\"/sitemap.xml\">सर्व विषय शोधा ↗</a></div><div class=\"fp-home-grid\">" + cards + "</div>" + categories + "</section>\n";
+  const allArticles = [...articleTitles].sort((a, b) => a.title.localeCompare(b.title, "mr"));
+  const articleGroups = new Map();
+  for (const item of allArticles) {
+    const firstLetter = Array.from(item.title.trim())[0] || "#";
+    if (!articleGroups.has(firstLetter)) articleGroups.set(firstLetter, []);
+    articleGroups.get(firstLetter).push(item);
+  }
+  const allArticleList = [...articleGroups].map(([letter, items]) =>
+    '<section class="fp-all-article-group"><h3>' + escapeHtml(letter) + '</h3><ul>' +
+    items.map(item => '<li><a href="/' + item.slug + '/">' + escapeHtml(item.title) + '</a></li>').join("") +
+    '</ul></section>'
+  ).join("");
+  return intro + "\\n" + count + "\\n<section class=\\"fp-home-explore\\"><div class=\\"fp-home-section-head\\"><div><span>FACTPEDIA • मराठी ज्ञानकोश</span><h2>निवडक ज्ञानविश्व</h2></div><a href=\\"/sitemap.xml\\">सर्व विषय शोधा ↗</a></div><div class=\\"fp-home-grid\\">" + cards + "</div>" + categories +
+    '</section><section class="fp-all-articles" aria-labelledby="all-articles-title"><h2 id="all-articles-title">Factpedia वरील सर्व लेख</h2><p>एकूण प्रकाशित लेख: <strong>' + marathiCount + '</strong></p><details><summary>सर्व ' + marathiCount + ' लेखांची यादी पाहा</summary>' + allArticleList + '</details></section>\\n';
 }
 
 const searchDocuments = [];
