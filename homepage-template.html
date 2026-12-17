@@ -43,99 +43,230 @@
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@500;600;700&display=swap" rel="stylesheet">
-
-
-
-
 <style>
-:root{color-scheme:light;--bg:#fff;--surface:#fff;--surface-soft:#f8f9fa;--text:#202122;--muted:#54595d;--border:#c8ccd1;--border-soft:#eaecf0;--link:#0645ad;--accent:#3366cc;--shadow:0 1px 3px rgba(0,0,0,.06)}
-html.dark{color-scheme:dark;--bg:#202122;--surface:#202122;--surface-soft:#27292b;--text:#eaecf0;--muted:#a2a9b1;--border:#54595d;--border-soft:#3b3d3f;--link:#8ab4f8;--accent:#8ab4f8;--shadow:none}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:15px/1.75 "Noto Sans Devanagari",Arial,sans-serif}
-a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
-header{position:sticky;top:0;z-index:30;background:var(--surface);border-bottom:1px solid var(--border-soft)}\n.homepage #searchBtn{display:none}
-.header-inner{width:min(100%,1240px);height:64px;margin:auto;padding:8px 28px;display:flex;align-items:center;gap:18px}
-.brand{display:inline-flex;align-items:center;gap:10px;flex:0 0 auto;color:var(--text);font-size:21px;font-weight:700;letter-spacing:-.03em}
-.brand img{width:36px;height:36px;object-fit:contain}
-.header-actions{display:flex;align-items:center;gap:5px;margin-left:auto}
-.icon-btn{width:38px;height:38px;display:grid;place-items:center;border:1px solid transparent;border-radius:4px;background:transparent;color:var(--text);cursor:pointer}
-.icon-btn:hover{background:var(--surface-soft);border-color:var(--border-soft)}.icon-btn svg{width:20px;height:20px}
-.container{width:min(100%,1240px);margin:0 auto;padding:0 28px 52px}
-.search-hero{max-width:820px;margin:54px auto 42px;text-align:center}
-.hero-wordmark{margin:0 0 8px;color:var(--text);font:600 clamp(2.6rem,7vw,4.2rem)/1.2 "Noto Serif Devanagari",Georgia,serif;letter-spacing:-.04em}
-.hero-wordmark .version{display:block;margin-top:4px;color:var(--muted);font:400 14px/1.6 "Noto Sans Devanagari",sans-serif;letter-spacing:0}
-.hero-tagline{margin:12px 0 22px;color:var(--muted);font-size:16px}
-.hero-search{display:flex;align-items:center;gap:12px;max-width:760px;min-height:58px;margin:0 auto;padding:6px 8px 6px 17px;border:1px solid var(--border);border-radius:5px;background:var(--surface);box-shadow:var(--shadow)}
-.hero-search:focus-within{border-color:var(--accent);box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 16%,transparent)}
-.hero-search>svg{width:21px;height:21px;flex:0 0 auto;color:var(--muted)}
-.hero-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:var(--text);font:15px "Noto Sans Devanagari",sans-serif}
-.hero-search input::placeholder{color:var(--muted)}
-.hero-search-go{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border:0;border-radius:4px;background:var(--accent);color:#fff;cursor:pointer}
-.hero-search-go:hover{filter:brightness(.94)}.hero-search-go svg{width:19px;height:19px}
-.search-hint{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;margin-top:15px;color:var(--muted);font-size:13px}
-.search-hint a{padding:4px 10px;border:1px solid var(--border-soft);border-radius:4px;background:var(--surface-soft);color:var(--link)}
-.search-results{max-width:820px;margin:0 auto 34px}.search-results[hidden]{display:none}
-.results-heading{margin:0 0 10px;color:var(--muted);font-size:13px}.result-list{display:grid;gap:0}
-.search-result{display:block;padding:12px 6px;border-bottom:1px solid var(--border-soft);background:transparent;color:var(--text)}
-.search-result strong{display:block;margin-bottom:3px;color:var(--link);font-size:16px;font-weight:600}
-.search-result span{display:block;color:var(--muted);font-size:13px;line-height:1.65}
-.search-result:hover{background:var(--surface-soft);text-decoration:none}
-#mainContent{max-width:960px;margin:0 auto}
-#mainContent>h1{margin:30px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--border);font:500 clamp(1.65rem,3vw,2rem)/1.35 "Noto Serif Devanagari",serif}
-#mainContent>h2{margin:30px 0 12px;padding-bottom:7px;border-bottom:1px solid var(--border);font:600 1.35rem/1.4 "Noto Serif Devanagari",serif}
-#mainContent>h3{margin:22px 0 8px;font-size:1.08rem}
-#mainContent p{max-width:900px;margin:0 0 14px;color:var(--text);line-height:1.85}
-#mainContent ol,#mainContent ul{padding-left:28px;margin:10px 0 22px}
-#mainContent li{padding:4px 2px;border-bottom:1px solid var(--border-soft)}
-#mainContent li:last-child{border-bottom:0}
-#mainContent table{max-width:100%;border-collapse:collapse}#mainContent th,#mainContent td{padding:8px 11px;border:1px solid var(--border)}#mainContent th{background:var(--surface-soft)}
-.article-count{display:flex;align-items:baseline;gap:9px;width:max-content;max-width:100%;margin:18px 0 22px;padding:7px 12px;border:1px solid var(--border-soft);background:var(--surface-soft)}
-.article-count strong{font-size:1.25rem;font-weight:700}.article-count span{color:var(--muted);font-size:13px}
-.fp-home-explore{margin:32px auto 12px}
-.fp-home-section-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid var(--border)}
-.fp-home-section-head>div>span{color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.06em}
-.fp-home-section-head h2{margin:3px 0 0!important;padding:0!important;border:0!important;font-size:1.4rem!important}
-.fp-home-section-head>a{font-size:13px;white-space:nowrap}
-.fp-home-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.fp-home-card{display:flex;min-height:120px;flex-direction:column;justify-content:space-between;padding:14px;border:1px solid var(--border-soft);background:var(--surface);color:var(--text)!important;transition:border-color .15s,background .15s}
-.fp-home-card:hover{border-color:var(--accent);background:var(--surface-soft);text-decoration:none}
-.fp-home-card-kicker{color:var(--muted);font-size:11px}.fp-home-card strong{font:600 16px/1.5 "Noto Serif Devanagari",serif}
-.fp-home-card>span:last-child{color:var(--link);font-size:12px}
-.fp-home-category{margin-top:24px}.fp-home-category h2{margin:0 0 10px!important;padding:0!important;border:0!important;font-size:1.15rem!important}
-.fp-home-category>div{display:flex;flex-wrap:wrap;gap:7px}.fp-home-category a{padding:5px 10px;border:1px solid var(--border-soft);background:var(--surface-soft);font-size:13px}
-footer{max-width:960px;margin:36px auto 0;padding:15px 0;border-top:1px solid var(--border-soft);color:var(--muted);font-size:12px}
-.no-results{display:none}.no-results.show{display:block}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-@media(max-width:900px){.fp-home-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:640px){
-.header-inner{height:56px;padding:7px 14px;gap:8px}.brand{font-size:18px;gap:7px}.brand img{width:31px;height:31px}.icon-btn{width:35px;height:35px}
-.container{padding:0 15px 38px}.search-hero{margin:34px auto 30px}.hero-wordmark{font-size:2.7rem}
-.hero-tagline{font-size:14px;margin:8px 0 17px}.hero-search{min-height:53px;padding-left:12px;gap:8px}
-.hero-search input{font-size:14px}.hero-search-go{width:38px;height:38px;flex-basis:38px}
-.search-hint{gap:6px;font-size:12px}.search-hint a{padding:4px 8px}
-#mainContent>h1{font-size:1.55rem}#mainContent>h2{font-size:1.2rem}#mainContent p{font-size:14px}
-.fp-home-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.fp-home-card{min-height:108px;padding:10px}.fp-home-card strong{font-size:14px}
-.fp-home-section-head h2{font-size:1.2rem!important}.fp-home-section-head>a{font-size:11px}
+:root {
+  color-scheme: light;
+  --wk-bg: #f6f7f9;
+  --wk-surface: #ffffff;
+  --wk-surface-soft: #f1f4f8;
+  --wk-header-bg: rgba(255, 255, 255, 0.88);
+  --wk-text: #202122;
+  --wk-muted: #54595d;
+  --wk-border: #cfd5dd;
+  --wk-border-soft: #e6e9ef;
+  --wk-blue: #3366cc;
+  --wk-blue-hover: #254ea3;
+  --wk-blue-soft: #eaf2ff;
+  --wk-green: #14866d;
+  --wk-green-soft: #e8f7f3;
+  --wk-amber: #b45309;
+  --wk-amber-soft: #fef3c7;
+  --wk-purple: #6d28d9;
+  --wk-purple-soft: #f3e8ff;
+  --wk-shadow: 0 1px 3px rgba(16, 24, 40, 0.06), 0 1px 2px rgba(16, 24, 40, 0.04);
+  --wk-shadow-hover: 0 8px 20px rgba(16, 24, 40, 0.08);
+  --wk-radius: 6px;
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+html.dark {
+  color-scheme: dark;
+  --wk-bg: #0f141a;
+  --wk-surface: #161c24;
+  --wk-surface-soft: #1d2530;
+  --wk-header-bg: rgba(22, 28, 36, 0.88);
+  --wk-text: #e6edf3;
+  --wk-muted: #9aa4b2;
+  --wk-border: #2f3845;
+  --wk-border-soft: #232b36;
+  --wk-blue: #7aa2f7;
+  --wk-blue-hover: #9bbaf9;
+  --wk-blue-soft: rgba(122, 162, 247, 0.14);
+  --wk-green: #34d399;
+  --wk-green-soft: rgba(52, 211, 153, 0.12);
+  --wk-amber: #fbbf24;
+  --wk-amber-soft: rgba(251, 191, 36, 0.12);
+  --wk-purple: #c084fc;
+  --wk-purple-soft: rgba(192, 132, 252, 0.12);
+  --wk-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --wk-shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--wk-bg); color: var(--wk-text); font-family: "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-size: 15px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+a { color: var(--wk-blue); text-decoration: none; }
+a:hover { color: var(--wk-blue-hover); text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--wk-blue); outline-offset: 2px; }
+.wk-header { position: sticky; top: 0; z-index: 40; height: 60px; background: var(--wk-header-bg); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--wk-border-soft); }
+.header-inner { max-width: 1320px; height: 100%; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; gap: 20px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; flex: 0 0 auto; color: var(--wk-text); text-decoration: none; }
+.brand:hover { color: var(--wk-text); text-decoration: none; }
+.brand-mark { width: 34px; height: 34px; border-radius: 50%; background: var(--wk-blue); color: #ffffff; display: grid; place-items: center; font-family: "Noto Serif Devanagari", Georgia, serif; font-size: 18px; font-weight: 700; line-height: 1; flex: 0 0 34px; }
+html.dark .brand-mark { color: #0f141a; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+.brand-title { font-family: "Noto Serif Devanagari", Georgia, serif; font-size: 18px; font-weight: 700; letter-spacing: -0.02em; color: var(--wk-text); }
+.brand-sub { font-size: 11px; font-weight: 500; color: var(--wk-muted); }
+.wiki-nav { display: flex; align-items: center; gap: 4px; margin-left: 8px; }
+.wiki-nav a { padding: 6px 12px; border-radius: 5px; color: var(--wk-muted); font-size: 13.5px; font-weight: 500; white-space: nowrap; transition: background-color 0.15s ease, color 0.15s ease; }
+.wiki-nav a:hover { background: var(--wk-blue-soft); color: var(--wk-blue); text-decoration: none; }
+.header-actions { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+.lang-pill { display: inline-flex; align-items: center; padding: 4px 10px; border: 1px solid var(--wk-border-soft); border-radius: 999px; background: var(--wk-surface-soft); color: var(--wk-muted); font-size: 12px; font-weight: 600; white-space: nowrap; }
+.homepage #searchBtn { display: none; }
+.icon-btn { width: 36px; height: 36px; display: grid; place-items: center; border: 1px solid var(--wk-border-soft); border-radius: 6px; background: var(--wk-surface); color: var(--wk-text); cursor: pointer; transition: background-color 0.15s ease, border-color 0.15s ease; }
+.icon-btn:hover { background: var(--wk-surface-soft); border-color: var(--wk-border); }
+.icon-btn svg { width: 18px; height: 18px; }
+.container { max-width: 1320px; margin: 0 auto; padding: 24px 24px 48px; display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 24px; align-items: start; }
+.wk-sidebar { position: sticky; top: 78px; display: flex; flex-direction: column; gap: 14px; }
+.sidebar-card { background: var(--wk-surface); border: 1px solid var(--wk-border); border-radius: var(--wk-radius); padding: 14px 16px; box-shadow: var(--wk-shadow); }
+.sidebar-card h2 { margin: 0 0 10px; padding-bottom: 7px; border-bottom: 1px solid var(--wk-border-soft); font-size: 12.5px; font-weight: 700; letter-spacing: 0.03em; color: var(--wk-muted); }
+.sidebar-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3px; }
+.sidebar-links a { display: block; padding: 5px 8px; border-radius: 4px; font-size: 13.5px; color: var(--wk-text); transition: background-color 0.15s ease, color 0.15s ease; }
+.sidebar-links a:hover { background: var(--wk-blue-soft); color: var(--wk-blue); text-decoration: none; }
+.sidebar-meta { display: grid; gap: 8px; font-size: 13px; }
+.sidebar-meta-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 0; border-bottom: 1px dashed var(--wk-border-soft); }
+.sidebar-meta-row:last-child { border-bottom: 0; padding-bottom: 0; }
+.sidebar-meta-row span { color: var(--wk-muted); }
+.sidebar-meta-row strong { color: var(--wk-text); font-weight: 700; }
+.wk-primary { min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+.search-hero { background: var(--wk-surface); border: 1px solid var(--wk-border); border-top: 3px solid var(--wk-blue); border-radius: var(--wk-radius); padding: 24px 26px; box-shadow: var(--wk-shadow); display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(260px, 1fr); gap: 24px; align-items: center; }
+.hero-kicker { display: inline-block; margin-bottom: 10px; padding: 3px 10px; border-radius: 999px; background: var(--wk-blue-soft); color: var(--wk-blue); font-size: 11.5px; font-weight: 700; letter-spacing: 0.05em; }
+.hero-wordmark { margin: 0 0 4px; font-family: "Noto Serif Devanagari", Georgia, serif; font-size: clamp(1.7rem, 3vw, 2.35rem); font-weight: 700; line-height: 1.25; letter-spacing: -0.02em; color: var(--wk-text); }
+.hero-subtitle { margin: 0 0 8px; font-size: 13.5px; font-weight: 600; color: var(--wk-blue); }
+.hero-tagline { margin: 0 0 16px; color: var(--wk-muted); font-size: 14.5px; }
+.hero-search { display: flex; align-items: center; gap: 8px; min-height: 46px; padding: 4px 4px 4px 12px; border: 1px solid var(--wk-border); border-radius: 6px; background: var(--wk-bg); transition: border-color 0.15s ease, box-shadow 0.15s ease; }
+.hero-search:focus-within { border-color: var(--wk-blue); background: var(--wk-surface); box-shadow: 0 0 0 3px var(--wk-blue-soft); }
+.hero-search > svg { width: 19px; height: 19px; flex: 0 0 19px; color: var(--wk-muted); }
+.hero-search input { width: 100%; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--wk-text); font-family: inherit; font-size: 14.5px; }
+.hero-search input::placeholder { color: var(--wk-muted); }
+.kbd-hint { display: inline-flex; align-items: center; justify-content: center; min-width: 24px; height: 24px; padding: 0 6px; border: 1px solid var(--wk-border); border-radius: 4px; background: var(--wk-surface); color: var(--wk-muted); font-size: 12px; font-weight: 600; flex: 0 0 auto; }
+.hero-search-go { height: 36px; padding: 0 16px; border: 0; border-radius: 4px; background: var(--wk-blue); color: #ffffff; font-family: inherit; font-size: 13.5px; font-weight: 600; white-space: nowrap; cursor: pointer; transition: background-color 0.15s ease; }
+html.dark .hero-search-go { color: #0f141a; }
+.hero-search-go:hover { background: var(--wk-blue-hover); }
+.search-hint { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin-top: 12px; font-size: 12.5px; color: var(--wk-muted); }
+.search-hint a { padding: 3px 10px; border: 1px solid var(--wk-border-soft); border-radius: 999px; background: var(--wk-surface-soft); color: var(--wk-blue); font-weight: 500; transition: background-color 0.15s ease, border-color 0.15s ease; }
+.search-hint a:hover { background: var(--wk-blue-soft); border-color: var(--wk-blue); text-decoration: none; }
+.hero-stats-box { background: var(--wk-surface-soft); border: 1px solid var(--wk-border-soft); border-radius: var(--wk-radius); padding: 14px; }
+.stats-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.stat-tile { background: var(--wk-surface); border: 1px solid var(--wk-border-soft); border-radius: 5px; padding: 10px 12px; }
+.stat-tile strong { display: block; font-family: "Noto Serif Devanagari", Georgia, serif; font-size: 1.15rem; font-weight: 700; color: var(--wk-blue); line-height: 1.3; }
+.stat-tile span { display: block; margin-top: 2px; font-size: 12px; color: var(--wk-muted); }
+.stats-footer-hint { margin: 10px 0 0; padding-top: 8px; border-top: 1px solid var(--wk-border-soft); font-size: 12px; color: var(--wk-muted); text-align: center; }
+.search-results { background: var(--wk-surface); border: 1px solid var(--wk-border); border-radius: var(--wk-radius); padding: 18px 22px; box-shadow: var(--wk-shadow); }
+.search-results[hidden] { display: none; }
+.results-heading { margin: 0 0 10px; color: var(--wk-muted); font-size: 13px; font-weight: 600; }
+.result-list { display: grid; gap: 0; }
+.search-result { display: block; padding: 12px 10px; border-bottom: 1px solid var(--wk-border-soft); border-radius: 4px; color: var(--wk-text); transition: background-color 0.15s ease; }
+.search-result:last-child { border-bottom: 0; }
+.search-result strong { display: block; margin-bottom: 3px; color: var(--wk-blue); font-size: 16px; font-weight: 600; }
+.search-result span { display: block; color: var(--wk-muted); font-size: 13.5px; line-height: 1.6; }
+.search-result:hover { background: var(--wk-surface-soft); text-decoration: none; }
+.no-results { display: none; padding: 14px 18px; background: var(--wk-surface); border: 1px solid var(--wk-border); border-radius: var(--wk-radius); color: var(--wk-muted); }
+.no-results.show { display: block; }
+#mainContent { background: var(--wk-surface); border: 1px solid var(--wk-border); border-radius: var(--wk-radius); padding: 24px 28px; box-shadow: var(--wk-shadow); }
+#mainContent > h1 { margin: 0 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--wk-border); font-family: "Noto Serif Devanagari", Georgia, serif; font-size: clamp(1.5rem, 2.6vw, 1.9rem); font-weight: 700; line-height: 1.35; }
+#mainContent > h2 { margin: 26px 0 12px; padding-bottom: 7px; border-bottom: 1px solid var(--wk-border-soft); font-family: "Noto Serif Devanagari", Georgia, serif; font-size: 1.3rem; font-weight: 600; }
+#mainContent > h3 { margin: 20px 0 8px; font-size: 1.08rem; }
+#mainContent p { margin: 0 0 14px; line-height: 1.8; }
+#mainContent ol, #mainContent ul { padding-left: 24px; margin: 10px 0 20px; }
+#mainContent li { padding: 4px 2px; border-bottom: 1px solid var(--wk-border-soft); }
+#mainContent li:last-child { border-bottom: 0; }
+#mainContent table { width: 100%; border-collapse: collapse; margin: 14px 0; }
+#mainContent th, #mainContent td { padding: 8px 11px; border: 1px solid var(--wk-border); text-align: left; }
+#mainContent th { background: var(--wk-surface-soft); }
+.article-count { display: inline-flex; align-items: baseline; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 8px 14px; background: var(--wk-blue-soft); border: 1px solid var(--wk-border-soft); border-left: 3.5px solid var(--wk-blue); border-radius: 5px; }
+.article-count strong { color: var(--wk-blue); font-size: 1.15rem; font-weight: 700; }
+.article-count span { color: var(--wk-text); font-size: 13px; font-weight: 500; }
+.fp-home-explore { margin: 24px 0 18px; }
+.fp-home-section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; margin-bottom: 16px; padding-bottom: 10px; border-bottom: 2px solid var(--wk-blue); }
+.fp-home-section-head > div > span { color: var(--wk-muted); font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+.fp-home-section-head h2 { margin: 3px 0 0 !important; padding: 0 !important; border: 0 !important; font-family: "Noto Serif Devanagari", Georgia, serif !important; font-size: 1.35rem !important; }
+.fp-home-section-head > a { font-size: 13px; font-weight: 600; white-space: nowrap; }
+.fp-home-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.fp-home-card { display: flex; min-height: 124px; flex-direction: column; justify-content: space-between; padding: 14px 15px; background: var(--wk-surface); border: 1px solid var(--wk-border-soft); border-top: 3px solid var(--wk-blue); border-radius: 5px; color: var(--wk-text) !important; box-shadow: var(--wk-shadow); transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease; }
+.fp-home-card:nth-child(4n+1) { border-top-color: var(--wk-blue); }
+.fp-home-card:nth-child(4n+2) { border-top-color: var(--wk-green); }
+.fp-home-card:nth-child(4n+3) { border-top-color: var(--wk-amber); }
+.fp-home-card:nth-child(4n+4) { border-top-color: var(--wk-purple); }
+.fp-home-card:hover { transform: translateY(-2px); box-shadow: var(--wk-shadow-hover); border-color: var(--wk-blue); text-decoration: none; }
+.fp-home-card-kicker { color: var(--wk-muted); font-size: 11.5px; font-weight: 600; }
+.fp-home-card strong { margin: 6px 0; font-family: "Noto Serif Devanagari", Georgia, serif; font-size: 15.5px; font-weight: 600; line-height: 1.45; color: var(--wk-text); }
+.fp-home-card > span:last-child { color: var(--wk-blue); font-size: 12.5px; font-weight: 600; }
+.fp-home-category { margin-top: 18px; padding: 16px 18px; background: var(--wk-surface-soft); border: 1px solid var(--wk-border-soft); border-left: 3.5px solid var(--wk-amber); border-radius: 5px; }
+.fp-home-category + .fp-home-category { border-left-color: var(--wk-green); }
+.fp-home-category + .fp-home-category + .fp-home-category { border-left-color: var(--wk-purple); }
+.fp-home-category h2 { margin: 0 0 10px !important; padding: 0 0 6px !important; border-bottom: 1px solid var(--wk-border) !important; font-family: "Noto Serif Devanagari", Georgia, serif !important; font-size: 1.15rem !important; }
+.fp-home-category > div { display: flex; flex-wrap: wrap; gap: 7px; }
+.fp-home-category a { padding: 4px 11px; background: var(--wk-surface); border: 1px solid var(--wk-border-soft); border-radius: 999px; color: var(--wk-blue); font-size: 13px; font-weight: 500; transition: background-color 0.15s ease, border-color 0.15s ease; }
+.fp-home-category a:hover { background: var(--wk-blue-soft); border-color: var(--wk-blue); text-decoration: none; }
+.fp-all-articles { margin-top: 24px; border: 1px solid var(--wk-border); border-radius: 6px; background: var(--wk-surface); overflow: hidden; }
+.fp-all-articles > summary { padding: 12px 18px; background: var(--wk-surface-soft); color: var(--wk-text); font-weight: 700; font-size: 14.5px; cursor: pointer; list-style-position: inside; border-bottom: 1px solid transparent; transition: background-color 0.15s ease; }
+.fp-all-articles > summary:hover { background: var(--wk-blue-soft); color: var(--wk-blue); }
+.fp-all-articles[open] > summary { border-bottom-color: var(--wk-border-soft); }
+.fp-all-articles > div { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; padding: 16px; }
+.fp-all-article-group { padding: 12px 14px; background: var(--wk-surface-soft); border: 1px solid var(--wk-border-soft); border-radius: 5px; }
+.fp-all-article-group h3 { margin: 0 0 8px; padding-bottom: 5px; border-bottom: 1px solid var(--wk-border); font-family: "Noto Serif Devanagari", Georgia, serif; font-size: 1rem; color: var(--wk-text); }
+.fp-all-article-group ul { margin: 0 !important; padding: 0 !important; list-style: none; }
+.fp-all-article-group li { padding: 3px 0 !important; border-bottom: 0 !important; font-size: 13.5px; }
+.wk-footer { background: var(--wk-surface); border: 1px solid var(--wk-border); border-radius: var(--wk-radius); padding: 16px 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; color: var(--wk-muted); font-size: 13px; }
+.wk-footer-links { display: flex; flex-wrap: wrap; gap: 14px; }
+@media (max-width: 1080px) {
+  .container { grid-template-columns: 1fr; gap: 18px; }
+  .wk-sidebar { position: static; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .fp-home-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 820px) {
+  .header-inner { padding: 0 16px; gap: 12px; }
+  .wiki-nav { display: none; }
+  .wk-sidebar { grid-template-columns: 1fr; }
+  .search-hero { grid-template-columns: 1fr; padding: 20px; gap: 18px; }
+}
+@media (max-width: 640px) {
+  .wk-header { height: 56px; }
+  .header-inner { padding: 0 12px; gap: 8px; }
+  .brand-sub { display: none; }
+  .lang-pill { padding: 3px 8px; font-size: 11px; }
+  .container { padding: 14px 12px 36px; }
+  .search-hero { padding: 16px 14px; }
+  .hero-wordmark { font-size: 1.55rem; }
+  .hero-search { min-height: 42px; padding: 3px 3px 3px 10px; }
+  .kbd-hint { display: none; }
+  .hero-search-go { height: 34px; padding: 0 12px; font-size: 13px; }
+  #mainContent { padding: 18px 14px; }
+  .fp-home-grid { grid-template-columns: 1fr; gap: 10px; }
+  .fp-all-articles > div { grid-template-columns: 1fr; padding: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
 </style>
-  <link rel="stylesheet" href="/factpedia-v3.css">
 </head>
 <body class="homepage">
-<header>
+<header class="wk-header">
   <div class="header-inner">
-    <a href="/" class="brand" aria-label="Factpedia मुख्यपृष्ठ"><img src="/favicon.svg" alt="" width="34" height="34">Factpedia</a>
+    <a href="/" class="brand" aria-label="Factpedia मुख्यपृष्ठ">
+      <span class="brand-mark" aria-hidden="true">फ</span>
+      <span class="brand-text">
+        <span class="brand-title">Factpedia</span>
+        <span class="brand-sub">मुक्त मराठी ज्ञानकोश</span>
+      </span>
+    </a>
+    <nav class="wiki-nav" aria-label="ज्ञानकोश विभाग">
+      <a href="/">मुख्यपृष्ठ</a>
+      <a href="#featured-knowledge">निवडक लेख</a>
+      <a href="#categories">विषय सूची</a>
+      <a href="#all-articles-title">सर्व लेख</a>
+    </nav>
     <div class="header-actions">
-      <button class="icon-btn" id="searchBtn" aria-label="Search">
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
+      <span class="lang-pill">मराठी · MR</span>
+      <button class="icon-btn" id="searchBtn" type="button" aria-label="Search">
+        <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
         </svg>
       </button>
-      <button class="icon-btn" id="darkToggle" aria-label="Toggle theme">
-        <svg id="icon-moon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
+      <button class="icon-btn" id="darkToggle" type="button" aria-label="Toggle theme">
+        <svg id="icon-moon" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
         </svg>
-        <svg id="icon-sun" style="display:none" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
+        <svg id="icon-sun" style="display:none" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M3 12h2.25m.386-6.364 1.591 1.591M12 12a2.25 2.25 0 0 0-2.25 2.25 2.25 2.25 0 0 0 2.25 2.25 2.25 2.25 0 0 0 2.25-2.25A2.25 2.25 0 0 0 12 12Z" />
         </svg>
       </button>
@@ -144,28 +275,109 @@ footer{max-width:960px;margin:36px auto 0;padding:15px 0;border-top:1px solid va
 </header>
 
 <div class="container">
-  <section class="search-hero" aria-label="Factpedia article search">
-    <div class="hero-wordmark">Factpedia <span class="version">मराठी ज्ञानकोश · Marathi Encyclopedia</span></div>
-    <p class="hero-tagline">संदर्भांसह पडताळलेली माहिती मराठीत वाचा.</p>
-    <div class="hero-search">
-      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="11" cy="11" r="7.5"/><path stroke-linecap="round" stroke-linejoin="round" d="m16.5 16.5 4 4"/></svg>
-      <input id="searchInput" type="search" placeholder="काहीही शोधा किंवा प्रश्न विचारा..." autocomplete="off" aria-label="Search Factpedia articles">
-      <button type="button" class="hero-search-go" id="searchGo" aria-label="शोध सुरू करा">
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m0 0-6 6m6-6 6 6"/></svg>
-      </button>
+  <aside class="wk-sidebar" aria-label="ज्ञानकोश साइडबार">
+    <div class="sidebar-card">
+      <h2>नेव्हिगेशन</h2>
+      <ul class="sidebar-links">
+        <li><a href="/">मुख्यपृष्ठ</a></li>
+        <li><a href="#featured-knowledge">निवडक लेख</a></li>
+        <li><a href="#categories">विषय सूची</a></li>
+        <li><a href="#all-articles-title">सर्व लेख</a></li>
+      </ul>
     </div>
-    <div class="search-hint"><span>ट्रेंडिंग</span><a href="/bharat/">भारत</a><a href="/artificial-intelligence/">कृत्रिम बुद्धिमत्ता</a><a href="/chandrayaan-3/">चांद्रयान-३</a></div>
-  </section>
-  <section class="search-results" id="searchResults" aria-live="polite" hidden>
-    <p class="results-heading" id="searchMeta"></p>
-    <div class="result-list" id="resultList"></div>
-  </section>
-  <div class="home-version" aria-label="Website version">Factpedia</div>
-  <main id="mainContent">
-    {{content}}
-  </main>
-  <div class="no-results" id="noResults">कोणतेही परिणाम सापडले नाहीत 😕</div>
-  <footer>© 2026 Factpedia • सर्व ज्ञानाचा एक खुला संग्रह</footer>
+    <div class="sidebar-card">
+      <h2>मुख्य विषय</h2>
+      <ul class="sidebar-links">
+        <li><a href="/bharat/">भारत</a></li>
+        <li><a href="/maharashtra/">महाराष्ट्र</a></li>
+        <li><a href="/artificial-intelligence/">कृत्रिम बुद्धिमत्ता</a></li>
+        <li><a href="/indian-constitution/">भारतीय संविधान</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-card">
+      <h2>ज्ञानकोशाविषयी</h2>
+      <div class="sidebar-meta">
+        <div class="sidebar-meta-row">
+          <span>प्रकाशित लेख</span>
+          <strong>१,१९०+</strong>
+        </div>
+        <div class="sidebar-meta-row">
+          <span>भाषा</span>
+          <strong>मराठी</strong>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="wk-primary">
+    <section class="search-hero" aria-label="Factpedia article search">
+      <div class="hero-main">
+        <span class="hero-kicker">FACTPEDIA · मराठी ज्ञानकोश</span>
+        <h1 class="hero-wordmark">Factpedia मध्ये आपले स्वागत आहे</h1>
+        <p class="hero-subtitle">मुक्त मराठी ज्ञानकोश · Modern Marathi Encyclopedia</p>
+        <p class="hero-tagline">संदर्भांसह पडताळलेली, सखोल आणि अद्ययावत माहिती मराठीत वाचा.</p>
+        <div class="hero-search">
+          <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+          </svg>
+          <input id="searchInput" type="search" placeholder="ज्ञानकोशात शोधा... (उदा. भारत, चांद्रयान-३, AI)" aria-label="Factpedia वर लेख शोधा" autocomplete="off">
+          <kbd class="kbd-hint" title="शोधण्यासाठी / दाबा">/</kbd>
+          <button class="hero-search-go" id="searchGo" type="button">शोध घ्या</button>
+        </div>
+        <div class="search-hint">
+          <span>लोकप्रिय विषय:</span>
+          <a href="/bharat/">भारत</a>
+          <a href="/artificial-intelligence/">कृत्रिम बुद्धिमत्ता</a>
+          <a href="/chandrayaan-3/">चांद्रयान-३</a>
+          <a href="/chhatrapati-shivaji-maharaj/">छत्रपती शिवाजी महाराज</a>
+          <a href="/maharashtra/">महाराष्ट्र</a>
+        </div>
+      </div>
+
+      <aside class="hero-stats-box" aria-label="ज्ञानकोश आकडेवारी">
+        <div class="stats-grid">
+          <div class="stat-tile">
+            <strong>१,१९०+</strong>
+            <span>एकूण लेख</span>
+          </div>
+          <div class="stat-tile">
+            <strong>३</strong>
+            <span>प्रमुख ज्ञानविभाग</span>
+          </div>
+          <div class="stat-tile">
+            <strong>मराठी</strong>
+            <span>प्राथमिक भाषा</span>
+          </div>
+          <div class="stat-tile">
+            <strong>जलद</strong>
+            <span>ऑफलाइन वाचन (PWA)</span>
+          </div>
+        </div>
+        <p class="stats-footer-hint">झटपट शोधण्यासाठी कीबोर्डवर <strong>/</strong> दाबा</p>
+      </aside>
+    </section>
+
+    <section class="search-results" id="searchResults" hidden aria-live="polite">
+      <p class="results-heading" id="searchMeta"></p>
+      <div class="result-list" id="resultList"></div>
+    </section>
+
+    <div class="no-results" id="noResults">कोणतेही परिणाम सापडले नाहीत 😕</div>
+
+    <main id="mainContent">
+      {{content}}
+    </main>
+
+    <footer class="wk-footer">
+      <span>© 2026 Factpedia मराठी • संदर्भांसह मुक्त मराठी ज्ञानकोश</span>
+      <div class="wk-footer-links">
+        <a href="/">मुख्यपृष्ठ</a>
+        <a href="#featured-knowledge">निवडक लेख</a>
+        <a href="#categories">विषय सूची</a>
+        <a href="#all-articles-title">सर्व लेख</a>
+      </div>
+    </footer>
+  </div>
 </div>
 
 <script>
@@ -176,26 +388,38 @@ footer{max-width:960px;margin:36px auto 0;padding:15px 0;border-top:1px solid va
     const sun = document.getElementById('icon-sun');
     const searchBtn = document.getElementById('searchBtn');
     const searchInput = document.getElementById('searchInput');
+    const searchGo = document.getElementById('searchGo');
     const searchResults = document.getElementById('searchResults');
     const searchMeta = document.getElementById('searchMeta');
     const resultList = document.getElementById('resultList');
+    const noResults = document.getElementById('noResults');
+
     const saved = localStorage.getItem('factpedia-theme');
     const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
     function applyTheme(isDark) {
       html.classList.toggle('dark', isDark);
-      moon.style.display = isDark ? 'none' : 'block';
-      sun.style.display = isDark ? 'block' : 'none';
+      if (moon) moon.style.display = isDark ? 'none' : 'block';
+      if (sun) sun.style.display = isDark ? 'block' : 'none';
     }
+
     applyTheme(saved ? saved === 'dark' : prefersDark);
-    darkBtn.addEventListener('click', () => {
-      const isDark = !html.classList.contains('dark');
-      applyTheme(isDark);
-      localStorage.setItem('factpedia-theme', isDark ? 'dark' : 'light');
-    });
-    searchBtn.addEventListener('click', () => {
-      searchInput.focus();
-      searchInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    });
+
+    if (darkBtn) {
+      darkBtn.addEventListener('click', () => {
+        const isDark = !html.classList.contains('dark');
+        applyTheme(isDark);
+        localStorage.setItem('factpedia-theme', isDark ? 'dark' : 'light');
+      });
+    }
+
+    if (searchBtn) {
+      searchBtn.addEventListener('click', () => {
+        searchInput.focus();
+        searchInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    }
+
     let documents = [];
     let prepared = [];
     let prefixIndex = new Map();
@@ -203,19 +427,36 @@ footer{max-width:960px;margin:36px auto 0;padding:15px 0;border-top:1px solid va
     let indexReady = false;
     const MAX_PREFIX = 10;
     let indexPromise = null;
+
     function loadSearchIndex() {
       if (indexPromise) return indexPromise;
       indexPromise = fetch('/search-index.json')
-        .then(response => { if (!response.ok) throw new Error('Search index unavailable'); return response.json(); })
-        .then(data => { documents = Array.isArray(data) ? data : []; buildIndex(); indexReady = true; if (searchInput.value.trim()) renderSearch(searchInput.value); })
-        .catch(() => { indexPromise = null; searchMeta.textContent = 'शोध निर्देशांक सध्या उपलब्ध नाही. कृपया पुन्हा प्रयत्न करा.'; });
+        .then(response => {
+          if (!response.ok) throw new Error('Search index unavailable');
+          return response.json();
+        })
+        .then(data => {
+          documents = Array.isArray(data) ? data : [];
+          buildIndex();
+          indexReady = true;
+          if (searchInput.value.trim()) renderSearch(searchInput.value);
+        })
+        .catch(() => {
+          indexPromise = null;
+          searchMeta.textContent = 'शोध निर्देशांक सध्या उपलब्ध नाही. कृपया पुन्हा प्रयत्न करा.';
+        });
       return indexPromise;
     }
+
     searchInput.addEventListener('focus', loadSearchIndex);
-    const normalize = value => String(value || '').toLocaleLowerCase('en').normalize('NFKC')
-      .replace(/[’']/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-    // Pre-compute normalised fields and a prefix index once, so typing never
-    // re-normalises 500+ documents on every keystroke.
+
+    const normalize = value => String(value || '')
+      .toLocaleLowerCase('en')
+      .normalize('NFKC')
+      .replace(/[’']/g, '')
+      .replace(/[^\p{L}\p{N}]+/gu, ' ')
+      .trim();
+
     function buildIndex() {
       prepared = documents.map(doc => {
         const title = normalize(doc.title);
@@ -223,7 +464,7 @@ footer{max-width:960px;margin:36px auto 0;padding:15px 0;border-top:1px solid va
         const slug = normalize(String(doc.slug || '').replace(/-/g, ' '));
         const description = normalize(doc.description);
         const text = normalize(doc.text);
-        const heads = new Set([...title.split(' '), ...aliases.split(' '), ...slug.split(' ')].filter(Boolean));
+        const heads = new Set([...title.split(/\s+/), ...aliases.split(/\s+/), ...slug.split(/\s+/)].filter(Boolean));
         return { doc, title, aliases, slug, description, text, heads };
       });
       prefixIndex = new Map();
@@ -234,21 +475,24 @@ footer{max-width:960px;margin:36px auto 0;padding:15px 0;border-top:1px solid va
           for (let len = 1; len <= limit; len++) {
             const key = token.slice(0, len);
             const bucket = prefixIndex.get(key);
-            if (bucket) bucket.push(i); else prefixIndex.set(key, [i]);
+            if (bucket) bucket.push(i);
+            else prefixIndex.set(key, [i]);
           }
         });
         const indexedPrefixes = new Set();
-        for (const token of entry.text.split(/\\s+/)) {
+        for (const token of entry.text.split(/\s+/)) {
           const chars = Array.from(token);
           if (chars.length < 3) continue;
           const key = chars.slice(0, 3).join('');
           if (indexedPrefixes.has(key)) continue;
           indexedPrefixes.add(key);
           const bucket = bodyPrefixIndex.get(key);
-          if (bucket) bucket.push(i); else bodyPrefixIndex.set(key, [i]);
+          if (bucket) bucket.push(i);
+          else bodyPrefixIndex.set(key, [i]);
         }
       });
     }
+
     function scoreEntry(entry, q, tokens) {
       const { title, aliases, slug, description, text } = entry;
       let score = 0;
@@ -268,9 +512,8 @@ footer{max-width:960px;margin:36px auto 0;padding:15px 0;border-top:1px solid va
       else if (matched > 0) score += matched * 3;
       return score;
     }
+
     function candidateIds(tokens) {
-      // Search every query term. Returning only the smallest bucket caused
-      // multi-word searches to miss articles matching another term.
       const candidates = new Set();
       let foundBucket = false;
       for (const token of tokens) {
@@ -286,21 +529,29 @@ footer{max-width:960px;margin:36px auto 0;padding:15px 0;border-top:1px solid va
       }
       return foundBucket ? candidates : null;
     }
+
     function renderSearch(query) {
       const q = query.trim();
       if (!q) {
         searchResults.hidden = true;
         resultList.replaceChildren();
+        if (noResults) noResults.classList.remove('show');
         return;
       }
       searchResults.hidden = false;
       if (!indexReady) {
+        loadSearchIndex();
         searchMeta.textContent = 'लेख शोधले जात आहेत...';
         return;
       }
       const normalizedQuery = normalize(q);
-      const tokens = normalizedQuery.split(' ').filter(Boolean);
-      if (!tokens.length) { searchMeta.textContent = 'शोधण्यासाठी अक्षरे किंवा शब्द टाइप करा.'; resultList.replaceChildren(); return; }
+      const tokens = normalizedQuery.split(/\s+/).filter(Boolean);
+      if (!tokens.length) {
+        searchMeta.textContent = 'शोधण्यासाठी अक्षरे किंवा शब्द टाइप करा.';
+        resultList.replaceChildren();
+        if (noResults) noResults.classList.remove('show');
+        return;
+      }
       const candidates = candidateIds(tokens);
       const pool = candidates && candidates.size ? candidates : prepared.map((_, i) => i);
       const results = [];
@@ -315,8 +566,9 @@ footer{max-width:960px;margin:36px auto 0;padding:15px 0;border-top:1px solid va
       searchMeta.textContent = results.length
         ? '“' + q + '” साठी ' + results.length + ' संबंधित लेख'
         : '“' + q + '” साठी लेख सापडला नाही. वेगळा शब्द वापरून पाहा.';
+      if (noResults) noResults.classList.toggle('show', results.length === 0);
       resultList.replaceChildren();
-      results.forEach(({doc}) => {
+      results.forEach(({ doc }) => {
         const link = document.createElement('a');
         link.className = 'search-result';
         link.href = doc.url;
@@ -328,6 +580,7 @@ footer{max-width:960px;margin:36px auto 0;padding:15px 0;border-top:1px solid va
         resultList.append(link);
       });
     }
+
     let pendingFrame = 0;
     searchInput.addEventListener('input', event => {
       const value = event.target.value;
@@ -337,26 +590,37 @@ footer{max-width:960px;margin:36px auto 0;padding:15px 0;border-top:1px solid va
         renderSearch(value);
       });
     });
+
     searchInput.addEventListener('keydown', event => {
-      if (event.key === 'Enter') { if (pendingFrame) cancelAnimationFrame(pendingFrame); pendingFrame = 0; renderSearch(searchInput.value); }
+      if (event.key === 'Enter') {
+        if (pendingFrame) cancelAnimationFrame(pendingFrame);
+        pendingFrame = 0;
+        renderSearch(searchInput.value);
+      }
     });
-    const searchGo = document.getElementById('searchGo');
-    if (searchGo) searchGo.addEventListener('click', () => {
-      if (searchInput.value.trim()) { renderSearch(searchInput.value); searchResults.scrollIntoView({behavior:'smooth',block:'start'}); }
-      else searchInput.focus();
-    });
+
+    if (searchGo) {
+      searchGo.addEventListener('click', () => {
+        if (searchInput.value.trim()) {
+          renderSearch(searchInput.value);
+          searchResults.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        } else {
+          searchInput.focus();
+        }
+      });
+    }
+
     document.addEventListener('keydown', event => {
       if (event.key === '/' && !event.target.matches('input,textarea')) {
-        event.preventDefault(); searchInput.focus();
+        event.preventDefault();
+        searchInput.focus();
       }
       if (event.key === 'Escape' && document.activeElement === searchInput) {
-        searchInput.value = ''; renderSearch('');
+        searchInput.value = '';
+        renderSearch('');
       }
     });
   })();
 </script>
-
-
-
 </body>
 </html>
