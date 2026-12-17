@@ -204,7 +204,7 @@ const sitemapEntries = [];
 
 const articleTitles = collectArticleTitles(contentDir).sort((a, b) => b.title.length - a.title.length);
 function appendMissingHomepageArticles(markdown) {
-  const intro = markdown.split(/^##\s+सर्व लेख\s*$/m)[0].replace(/\n+$/, "");
+  const intro = markdown.split(/^##\\s+सर्व लेख\\s*$/m)[0].replace(/\\n+$/, "");
   const marathiCount = new Intl.NumberFormat("en-IN").format(articleTitles.length).replace(/[0-9]/g, digit => "०१२३४५६७८९"[Number(digit)]);
   const count = '<div class="article-count" aria-label="Factpedia वरील एकूण प्रकाशित लेख"><span>एकूण प्रकाशित लेख</span><strong>' + marathiCount + '</strong></div>';
   const featuredSlugs = ["bharat", "artificial-intelligence", "chandrayaan-3", "ajanta-caves", "taj-mahal", "dr-babasaheb-ambedkar", "mahatma-gandhi", "maharashtra", "indian-constitution", "solar-system", "shivaji-maharaj", "sahyadri"];
@@ -230,7 +230,8 @@ function appendMissingHomepageArticles(markdown) {
     items.map(item => '<li><a href="/' + item.slug + '/">' + escapeHtml(item.title) + '</a></li>').join("") +
     '</ul></section>'
   ).join("");
-  return intro + "\\n" + count + "\\n<section class=\\"fp-home-explore\\"><div class=\\"fp-home-section-head\\"><div><span>FACTPEDIA • मराठी ज्ञानकोश</span><h2>निवडक ज्ञानविश्व</h2></div><a href=\\"/sitemap.xml\\">सर्व विषय शोधा ↗</a></div><div class=\\"fp-home-grid\\">" + cards + "</div>" + categories +
+  return intro + "\\n" + count + "\\n" +
+    '<section class="fp-home-explore"><div class="fp-home-section-head"><div><span>FACTPEDIA • मराठी ज्ञानकोश</span><h2>निवडक ज्ञानविश्व</h2></div><a href="/sitemap.xml">सर्व विषय शोधा ↗</a></div><div class="fp-home-grid">' + cards + "</div>" + categories +
     '</section><section class="fp-all-articles" aria-labelledby="all-articles-title"><h2 id="all-articles-title">Factpedia वरील सर्व लेख</h2><p>एकूण प्रकाशित लेख: <strong>' + marathiCount + '</strong></p><details><summary>सर्व ' + marathiCount + ' लेखांची यादी पाहा</summary>' + allArticleList + '</details></section>\\n';
 }
 
