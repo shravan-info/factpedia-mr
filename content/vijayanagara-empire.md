@@ -87,4 +87,4 @@ description: तुंगभद्रा नदीकाठी उभे रा�
 3. [Karnataka Tourism — Hampi](https://karnatakatourism.org/en/destinations/hampi/)
 ---
 
-*शेवटचे संपादन: १८ नोव्हेंबर २०२६*
+*शेवटचे संपादन: १७ डिसेंबर २०२६*

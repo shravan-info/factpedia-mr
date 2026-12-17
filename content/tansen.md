@@ -94,4 +94,4 @@ description: अकबराच्या दरबारातील प्र�
 2. [Encyclopaedia Britannica — Tansen](https://www.britannica.com/biography/Tansen)
 ---
 
-*शेवटचे संपादन: १८ नोव्हेंबर २०२६*
+*शेवटचे संपादन: १७ डिसेंबर २०२६*
