@@ -1,5 +1,5 @@
 {
-  "next_index": 55,
+  "next_index": 255,
   "cycle": 3,
   "runs": [
     {
@@ -2918,9 +2918,36 @@
         "https://aepos.ap.gov.in/smartepos/index.jsp"
       ],
       "notes": "content/index.md पूर्ण वाचले. त्यात स्थिर article links नाहीत; build.js content/ मधील Markdown फाइल्समधून title/slug घेऊन homepage listing, search आणि sitemap तयार करतो. Recursive Git tree मधून content/index.md वगळता 1,189 Markdown article files मोजल्या; tree truncated नव्हता. सर्व title-to-frontmatter जुळणी अद्याप पूर्ण नाही."
+    },
+    {
+      "date": "2026-12-18",
+      "checked": 200,
+      "cycle": 3,
+      "range": [
+        "andhra-pradesh.md",
+        "daulatabad-fort.md"
+      ],
+      "updated_articles": [
+        "content/arjuna-award.md"
+      ],
+      "extra_fixes": [
+        "content/khel-ratna-award.md"
+      ],
+      "unchanged_articles_count": 199,
+      "broken_internal_links": 0,
+      "title_frontmatter_checks": 200,
+      "footer_date_refreshed": 200,
+      "next_index": 255,
+      "next_file": "content/daund-taluka.md",
+      "verification": "The Hindu (१३ नोव्हेंबर २०२६) व Rediff/India Today/Amar Ujala — राष्ट्रीय क्रीडा पुरस्कार २०२५ सोहळा व विजेत्यांची यादी; PIB/मंत्रालयाची १८ ऑगस्ट २०२६ ची घोषणा.",
+      "corrections": [
+        "arjuna-award.md: '२०२५ साठीचे पुरस्कार' हा नवीन विभाग जोडला — यादी १८ ऑगस्ट २०२६ रोजी जाहीर, १३ नोव्हेंबर २०२६ रोजी राष्ट्रपती भवनात प्रदान; १७ अर्जुन पुरस्कार, आयुष्यभर श्रेणी आय. अरुमैनायगम (फुटबॉल); समारंभ २९ ऑगस्टऐवजी नोव्हेंबरमध्ये; संदर्भात दोन स्रोत जोडले.",
+        "khel-ratna-award.md: २०२५ साठी कोणालाही खेलरत्न नाही (२०१४ नंतर प्रथमच) ही नोंद जोडली; सोहळ्याची तारीख व १७ अर्जुन पुरस्कारांचा उल्लेख; स्रोत जोडला."
+      ],
+      "notes": "तपासलेल्या २०० पैकी १९९ लेखांतील तथ्ये ऐतिहासिक किंवा '२०२६ पर्यंत' अशा स्वरूपातील असल्याने बदल आवश्यक नाहीत; सर्व २०० लेखांची तळटीप १८ डिसेंबर २०२६ अद्ययावत. total_articles ११८९ वरून प्रत्यक्ष फाइलसंख्येनुसार १२१४ करण्यात आले."
     }
   ],
-  "total_articles": 1189,
+  "total_articles": 1214,
   "human_review": [
     "dadabhai-naoroji.md: जन्मस्थळाबाबत Azim Premji University मुंबई सांगते, तर गुजरात शासनाचे Navsari पृष्ठ नवसारी सांगते; अतिरिक्त प्राथमिक पुरावा मिळेपर्यंत मजकूर बदललेला नाही.",
     "dadasaheb-phalke-award.md: अधिकृत DFF/PIB पानांवर ₹10 लाख, तर 18 सप्टेंबर 2026 च्या Gazette मजकूराच्या उपलब्ध प्रतिलिपीत ₹15 लाख दिसते; मूळ eGazette PDF पडताळता न आल्याने रक्कम बदललेली नाही.",
@@ -3027,12 +3054,12 @@
     "content/narayana-guru.md: केरळ पर्यटन विभाग जन्मतारीख २८ ऑगस्ट १८५६ देतो, तर Census of India च्या Thiruvananthapuram District Census Handbook मध्ये २० सप्टेंबर १८५४ दिले आहे; Oxford Bibliographies मध्ये १८५६ (कदाचित २० ऑगस्ट) असा उल्लेख आहे. लेखात फक्त जन्मवर्ष ठेवले आहे; अचूक दिनांकासाठी अधिकृत/ऐतिहासिक नोंदींची तज्ज्ञ पडताळणी आवश्यक.",
     "content/nashik-district.md: २०११ District Census Handbook मध्ये क्षेत्रफळ १५,५३० चौ. किमी आहे, तर नाशिक जिल्हा प्रशासनाच्या सध्याच्या 'District at a Glance' पृष्ठावर १५,५८२ चौ. किमी आहे. लेखात Census-संदर्भित १५,५३० ठेवले आहे; दोन्ही आकड्यांमधील मोजणी/सीमा व्याख्या स्पष्ट करावी."
   ],
-  "next_file": "content/angkor-wat.md",
+  "next_file": "content/daund-taluka.md",
   "last_verified_main": "0f2f7393c6249c7f8ae436b921454d80a1317b1f",
   "index_note": "content/index.md हा homepage source आहे; त्यात स्थिर article links नाहीत. build.js content/ मधील १,१६४ Markdown लेख गोळा करून पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण canonical लेखसूची /sitemap.xml मध्ये आहे. सर्व लेखांचे title-to-frontmatter matching अजून बाकी आहे. ३ डिसेंबर २०२६: content/index.md पुन्हा वाचले; ते frontmatter-आधारित homepage source असून त्यात स्थिर लेखदुवे नाहीत. या रनमध्ये त्यात बदल केलेला नाही. संपूर्ण title-to-frontmatter तुलना अद्याप प्रलंबित. ७ डिसेंबर २०२६: content/index.md पुन्हा तपासले; तो homepage source आहे आणि त्यात स्थिर article links नाहीत. बदल आवश्यक नव्हता. राष्ट्रीय शौर्य पुरस्कार लेखाचा title/slug व canonical listing build configuration शी सुसंगत असल्याची तपासणी पुढील संपूर्ण title-to-frontmatter audit मध्ये करावी. ८ डिसेंबर २०२६: content/index.md पुन्हा वाचले; तो frontmatter-आधारित homepage source असून त्यात स्थिर article links नाहीत. कोणताही बदल आवश्यक नव्हता. राष्ट्रीय चित्रपट पुरस्कार लेखातील १९५४ च्या पहिल्या सोहळ्याचे स्थळ, ७२ व्या पुरस्कारांतील लघुपट विजेता, पुरस्कार विभाग/पदके, १९६८ अभिनय पुरस्कार, आणि NFDC कडे हस्तांतरणाची प्रभावी तारीख अधिकृत स्रोतांनुसार तपासली व दुरुस्त केली. ९ डिसेंबर २०२६: content/index.md पूर्ण वाचले; ते homepage source असून त्यात स्थिर article links नाहीत. build.js सर्व १,१६४ content Markdown लेखांमधून canonical routes तयार करतो आणि पाच legacy aliases वगळतो. संपूर्ण title-to-frontmatter तुलना अद्याप प्रलंबित. भारतीय राष्ट्रध्वज लेखात १९४७–१९५० मधील अधिराज्याच्या ध्वजाचा दर्जा स्पष्ट केला; रंगांच्या अर्थासाठी Flag Code मधील डॉ. राधाकृष्णन यांचे अधिकृत स्पष्टीकरण वापरले; उभ्या प्रदर्शनातील केशरी पट्ट्याची दिशा, खराब ध्वजाची विल्हेवाट आणि २०२६ च्या दुरुस्तीचा नेमका कलम ३ वरील परिणाम स्पष्ट केला. १० डिसेंबर २०२६: content/index.md पूर्ण वाचले; ते frontmatter-आधारित homepage source असून त्यात स्थिर लेखदुवे नाहीत. build.js सर्व content Markdown फाइल्समधून लेखांचे शीर्षक व slug वाचून canonical routes, search documents आणि sitemap तयार करतो; पाच legacy aliases वगळले जातात. या रनमध्ये NSE लेखाचा स्थापना (१९९२), SEBI मान्यता (एप्रिल १९९३), कर्जरोखे व्यवहार (जून १९९४), समभाग व्यवहार (३ नोव्हेंबर १९९४) आणि निफ्टी ५० प्रारंभ (२२ एप्रिल १९९६) अधिकृत NSE नोंदींनुसार दुरुस्त केला. पूर्ण repository title-to-frontmatter तुलना अद्याप प्रलंबित. ११ डिसेंबर २०२६: content/index.md पुन्हा वाचले; ते फ्रंटमॅटर-आधारित homepage source असून त्यात स्थिर article links नाहीत. content/ मधील १,१६४ लेखांची GitHub recursive tree नोंद तपासली; या रनमध्ये पूर्णपणे वाचलेला लेख content/nato.md आहे. NATO च्या अधिकृत करारमजकूर, Article 5 पृष्ठ, सदस्य यादी, २०२५ हेग शिखर परिषदेच्या ५% संरक्षण-गुंतवणूक बांधिलकी आणि २०२६ मध्ये अद्ययावत केलेल्या NATO मार्गदर्शनानुसार लेख दुरुस्त केला. संपूर्ण title-to-frontmatter तुलना अद्याप प्रलंबित. NATO च्या दोन धोरणात्मक कमांडविषयीची चुकीची भौगोलिक विभागणी काढून ACO व ACT यांच्या प्रत्यक्ष जबाबदाऱ्या अधिकृत NATO संरचना पृष्ठानुसार स्पष्ट केल्या. १७ डिसेंबर २०२६: content/index.md पूर्ण वाचले; त्यात स्थिर लेखदुवे नाहीत. build.js content/ मधील Markdown फाइल्समधून शीर्षके व slug घेऊन homepage व sitemap तयार करतो. GitHub recursive tree मध्ये १,१८९ लेख फाइल्स आढळल्या; पाच legacy redirects वगळून canonical routes तयार होतात. आंध्र प्रदेश लेखातील राजधानीचा २०२६ कायदा व २८ जिल्ह्यांची स्थिती अधिकृत राजपत्र, RBI आणि राज्याच्या यादीने पडताळून दुरुस्त केली. संपूर्ण title-to-frontmatter तुलना प्रलंबित.",
   "last_checkpoint_commit": "0f2f7393c6249c7f8ae436b921454d80a1317b1f",
-  "last_run_date": "2026-12-17",
-  "last_updated": "2026-12-17",
+  "last_run_date": "2026-12-18",
+  "last_updated": "2026-12-18",
   "reviewed_files": [
     "content/moon.md",
     "content/morarji-desai.md",

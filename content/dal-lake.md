@@ -98,4 +98,4 @@ CAGच्या २०२५ अहवालातील २००७–२०�
 2. [Comptroller and Auditor General of India — Report on Conservation and Management of Lakes in Jammu and Kashmir, period ended March 2022 (published 2025)](https://cag.gov.in/uploads/download_audit_report/2025/Report-No-04-Lakes-Final-English-J%26amp%3BK---20-11-2025-signed-069cabc661d1667.35200540.pdf)
 ---
 
-*शेवटचे संपादन: १८ नोव्हेंबर २०२६*
+*शेवटचे संपादन: १८ डिसेंबर २०२६*

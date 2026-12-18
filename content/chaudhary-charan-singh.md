@@ -59,4 +59,4 @@ description: चौधरी चरण सिंग हे शेतकऱ्य
 4. [Ministry of Agriculture and Farmers Welfare](https://agriwelfare.gov.in/)
 
 ---
-*शेवटचे संपादन: १५ नोव्हेंबर २०२६*
+*शेवटचे संपादन: १८ डिसेंबर २०२६*

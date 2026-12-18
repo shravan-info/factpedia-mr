@@ -138,6 +138,8 @@ description: भारताचा सर्वोच्च क्रीडा �
 
 पुरस्कारविजेत्यांची यादी मंत्रालयाच्या संकेतस्थळावर उपलब्ध आहे. ती दरवर्षी अद्ययावत केली जाते.
 
+२०२५ साठी मात्र कोणत्याही खेळाडूला खेलरत्न देण्यात आले नाही — २०१४ नंतर प्रथमच. १३ नोव्हेंबर २०२६ रोजी राष्ट्रपती भवनात झालेल्या राष्ट्रीय क्रीडा पुरस्कार समारंभात १७ अर्जुन पुरस्कार, अर्जुन पुरस्कार (आयुष्यभर) व द्रोणाचार्य पुरस्कार प्रदान झाले. माजी न्यायमूर्ती अरुण कुमार मिश्रा यांच्या अध्यक्षतेखालील समितीच्या शिफारसींचे पुनर्मूल्यांकन झाल्याने २०२५ ची यादी १८ ऑगस्ट २०२६ रोजी जाहीर झाली होती.
+
 ## पुरस्काराचे स्वरूप व नोंदी
 
 पदक हे कायमस्वरूपी सन्मानचिन्ह आहे. ते घरी जतन करून ठेवले जाते.
@@ -154,7 +156,8 @@ description: भारताचा सर्वोच्च क्रीडा �
 4. [Olympics.com — National Sports Awards of India](https://www.olympics.com/en/news/national-sports-awards-india)
 5. [Awards Portal, Government of India](https://www.awards.gov.in/)
 6. [Times of India — Khel Ratna renamed](https://timesofindia.indiatimes.com/india/on-public-wish-khel-ratna-renamed-after-dhyan-chand/articleshow/85116954.cms)
+7. [The Hindu — राष्ट्रीय क्रीडा पुरस्कार सोहळा, १३ नोव्हेंबर २०२६](https://www.thehindu.com/sport/president-murmu-gives-away-national-sports-awards-lalremsiami-first-from-mizoram-to-receive-arjuna-award/article71697423.ece)
 
 ---
 
-*शेवटचे संपादन: १७ नोव्हेंबर २०२६*
+*शेवटचे संपादन: १८ डिसेंबर २०२६*

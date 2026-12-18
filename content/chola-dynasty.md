@@ -96,4 +96,4 @@ description: कावेरी खोऱ्यातून उदयास आ�
 2. [INFLIBNET e-PG Pathshala — Uttaramerur Inscription of Parantaka Chola I](https://epgp.inflibnet.ac.in/epgpdata/uploads/epgp_content/S000829IC/P001689/M024922/ET/1510554232P08-M36-UttaramerurInscriptionofParantakaChola-I-ET.pdf)
 ---
 
-*शेवटचे संपादन: १८ नोव्हेंबर २०२६*
+*शेवटचे संपादन: १८ डिसेंबर २०२६*
