@@ -1,5 +1,5 @@
 {
-  "next_index": 255,
+  "next_index": 265,
   "cycle": 3,
   "runs": [
     {
@@ -2945,6 +2945,62 @@
         "khel-ratna-award.md: २०२५ साठी कोणालाही खेलरत्न नाही (२०१४ नंतर प्रथमच) ही नोंद जोडली; सोहळ्याची तारीख व १७ अर्जुन पुरस्कारांचा उल्लेख; स्रोत जोडला."
       ],
       "notes": "तपासलेल्या २०० पैकी १९९ लेखांतील तथ्ये ऐतिहासिक किंवा '२०२६ पर्यंत' अशा स्वरूपातील असल्याने बदल आवश्यक नाहीत; सर्व २०० लेखांची तळटीप १८ डिसेंबर २०२६ अद्ययावत. total_articles ११८९ वरून प्रत्यक्ष फाइलसंख्येनुसार १२१४ करण्यात आले."
+    },
+    {
+      "date": "2026-12-18",
+      "cycle": 3,
+      "checked": 10,
+      "range": [
+        "daund-taluka.md",
+        "deola-taluka.md"
+      ],
+      "reviewed_files": [
+        "content/daund-taluka.md",
+        "content/daya-pawar.md",
+        "content/dead-sea.md",
+        "content/deccan-plateau.md",
+        "content/decolonisation.md",
+        "content/dehradun-city.md",
+        "content/delhi-metro.md",
+        "content/delhi.md",
+        "content/denmark.md",
+        "content/deola-taluka.md"
+      ],
+      "updated_articles": [
+        "content/daund-taluka.md",
+        "content/daya-pawar.md",
+        "content/dead-sea.md",
+        "content/deccan-plateau.md",
+        "content/decolonisation.md",
+        "content/dehradun-city.md"
+      ],
+      "unchanged_articles": [
+        "content/delhi-metro.md",
+        "content/delhi.md",
+        "content/denmark.md",
+        "content/deola-taluka.md"
+      ],
+      "title_frontmatter_checks": 10,
+      "internal_links_checked": 0,
+      "broken_internal_links": 0,
+      "index_checked": true,
+      "index_static_links": 15,
+      "index_unique_slugs": 15,
+      "index_broken_links": 0,
+      "total_articles": 1214,
+      "new_articles_added": 0,
+      "next_index": 265,
+      "next_file": "content/deulgaon-raja-taluka.md",
+      "verification": "Pune Zilla Parishad Daund taluka page (population, rivers, agriculture, transport); Sahitya Akademi Daya Pawar author chronology and bibliography; Government of Israel 2025 national report and recommendations on Dead Sea decline; NOAA Dead Sea geography; Maharashtra GSDA hydrogeology of Deccan Trap; IUGS Deccan Traps geoheritage; UN Digital Library A/RES/1514(XV); Uttarakhand CM official geography page (Dehradun temporary and Gairsain summer capital); Delhi Planning 2026-27 budget and DMRC network information.",
+      "corrections": [
+        "daund-taluka.md: Pune ZP source gives male 196,283 and female 184,213 (derived total 380,496); article now explicitly says source year is not specified rather than mislabelling the old approximate 300,000 as 2011 census. Replaced unsupported Nira river claim with official Mula-Mutha and Bhima geography; refreshed crops and removed Wikipedia references.",
+        "daya-pawar.md: Sahitya Akademi chronology verifies Maharashtra Government awards: Kondwada 1975 and Balute 1979. Replaced Wikipedia and generic Sahitya Akademi links with the specific official author profile PDF.",
+        "dead-sea.md: removed Eilat from nearby places (it is far south on the Red Sea, not near the Dead Sea); replaced generic/irrelevant references with specific Israeli government reports and NOAA.",
+        "deccan-plateau.md: replaced unrelated GSI pyroclastic-rock and CWC salinity references with Maharashtra GSDA hydrogeology, IUGS geoheritage and GSI Deccan Traps explainer.",
+        "decolonisation.md: replaced broad UN legal audiovisual-library landing URL with the exact UN Digital Library record for A/RES/1514(XV).",
+        "dehradun-city.md: clarified that Dehradun is Uttarakhand's temporary capital and Gairsain is its summer capital, matching the state CM office."
+      ],
+      "notes": "Delhi Metro's 416.49 km/303 stations figure matches Delhi government's 2026-27 planning document and DMRC's current network page. Delhi, Denmark and Deola articles were reviewed; no substantiated corrections warranted. content/index.md remains a curated homepage source; build.js generates the complete A-Z article directory dynamically."
     }
   ],
   "total_articles": 1214,
@@ -3054,9 +3110,9 @@
     "content/narayana-guru.md: केरळ पर्यटन विभाग जन्मतारीख २८ ऑगस्ट १८५६ देतो, तर Census of India च्या Thiruvananthapuram District Census Handbook मध्ये २० सप्टेंबर १८५४ दिले आहे; Oxford Bibliographies मध्ये १८५६ (कदाचित २० ऑगस्ट) असा उल्लेख आहे. लेखात फक्त जन्मवर्ष ठेवले आहे; अचूक दिनांकासाठी अधिकृत/ऐतिहासिक नोंदींची तज्ज्ञ पडताळणी आवश्यक.",
     "content/nashik-district.md: २०११ District Census Handbook मध्ये क्षेत्रफळ १५,५३० चौ. किमी आहे, तर नाशिक जिल्हा प्रशासनाच्या सध्याच्या 'District at a Glance' पृष्ठावर १५,५८२ चौ. किमी आहे. लेखात Census-संदर्भित १५,५३० ठेवले आहे; दोन्ही आकड्यांमधील मोजणी/सीमा व्याख्या स्पष्ट करावी."
   ],
-  "next_file": "content/daund-taluka.md",
-  "last_verified_main": "0f2f7393c6249c7f8ae436b921454d80a1317b1f",
-  "index_note": "content/index.md हा homepage source आहे; त्यात स्थिर article links नाहीत. build.js content/ मधील १,१६४ Markdown लेख गोळा करून पाच legacy aliases वगळून १,१५९ canonical article routes, search documents आणि sitemap entries तयार करतो. Homepage वर निवडक cards व category links आहेत; संपूर्ण canonical लेखसूची /sitemap.xml मध्ये आहे. सर्व लेखांचे title-to-frontmatter matching अजून बाकी आहे. ३ डिसेंबर २०२६: content/index.md पुन्हा वाचले; ते frontmatter-आधारित homepage source असून त्यात स्थिर लेखदुवे नाहीत. या रनमध्ये त्यात बदल केलेला नाही. संपूर्ण title-to-frontmatter तुलना अद्याप प्रलंबित. ७ डिसेंबर २०२६: content/index.md पुन्हा तपासले; तो homepage source आहे आणि त्यात स्थिर article links नाहीत. बदल आवश्यक नव्हता. राष्ट्रीय शौर्य पुरस्कार लेखाचा title/slug व canonical listing build configuration शी सुसंगत असल्याची तपासणी पुढील संपूर्ण title-to-frontmatter audit मध्ये करावी. ८ डिसेंबर २०२६: content/index.md पुन्हा वाचले; तो frontmatter-आधारित homepage source असून त्यात स्थिर article links नाहीत. कोणताही बदल आवश्यक नव्हता. राष्ट्रीय चित्रपट पुरस्कार लेखातील १९५४ च्या पहिल्या सोहळ्याचे स्थळ, ७२ व्या पुरस्कारांतील लघुपट विजेता, पुरस्कार विभाग/पदके, १९६८ अभिनय पुरस्कार, आणि NFDC कडे हस्तांतरणाची प्रभावी तारीख अधिकृत स्रोतांनुसार तपासली व दुरुस्त केली. ९ डिसेंबर २०२६: content/index.md पूर्ण वाचले; ते homepage source असून त्यात स्थिर article links नाहीत. build.js सर्व १,१६४ content Markdown लेखांमधून canonical routes तयार करतो आणि पाच legacy aliases वगळतो. संपूर्ण title-to-frontmatter तुलना अद्याप प्रलंबित. भारतीय राष्ट्रध्वज लेखात १९४७–१९५० मधील अधिराज्याच्या ध्वजाचा दर्जा स्पष्ट केला; रंगांच्या अर्थासाठी Flag Code मधील डॉ. राधाकृष्णन यांचे अधिकृत स्पष्टीकरण वापरले; उभ्या प्रदर्शनातील केशरी पट्ट्याची दिशा, खराब ध्वजाची विल्हेवाट आणि २०२६ च्या दुरुस्तीचा नेमका कलम ३ वरील परिणाम स्पष्ट केला. १० डिसेंबर २०२६: content/index.md पूर्ण वाचले; ते frontmatter-आधारित homepage source असून त्यात स्थिर लेखदुवे नाहीत. build.js सर्व content Markdown फाइल्समधून लेखांचे शीर्षक व slug वाचून canonical routes, search documents आणि sitemap तयार करतो; पाच legacy aliases वगळले जातात. या रनमध्ये NSE लेखाचा स्थापना (१९९२), SEBI मान्यता (एप्रिल १९९३), कर्जरोखे व्यवहार (जून १९९४), समभाग व्यवहार (३ नोव्हेंबर १९९४) आणि निफ्टी ५० प्रारंभ (२२ एप्रिल १९९६) अधिकृत NSE नोंदींनुसार दुरुस्त केला. पूर्ण repository title-to-frontmatter तुलना अद्याप प्रलंबित. ११ डिसेंबर २०२६: content/index.md पुन्हा वाचले; ते फ्रंटमॅटर-आधारित homepage source असून त्यात स्थिर article links नाहीत. content/ मधील १,१६४ लेखांची GitHub recursive tree नोंद तपासली; या रनमध्ये पूर्णपणे वाचलेला लेख content/nato.md आहे. NATO च्या अधिकृत करारमजकूर, Article 5 पृष्ठ, सदस्य यादी, २०२५ हेग शिखर परिषदेच्या ५% संरक्षण-गुंतवणूक बांधिलकी आणि २०२६ मध्ये अद्ययावत केलेल्या NATO मार्गदर्शनानुसार लेख दुरुस्त केला. संपूर्ण title-to-frontmatter तुलना अद्याप प्रलंबित. NATO च्या दोन धोरणात्मक कमांडविषयीची चुकीची भौगोलिक विभागणी काढून ACO व ACT यांच्या प्रत्यक्ष जबाबदाऱ्या अधिकृत NATO संरचना पृष्ठानुसार स्पष्ट केल्या. १७ डिसेंबर २०२६: content/index.md पूर्ण वाचले; त्यात स्थिर लेखदुवे नाहीत. build.js content/ मधील Markdown फाइल्समधून शीर्षके व slug घेऊन homepage व sitemap तयार करतो. GitHub recursive tree मध्ये १,१८९ लेख फाइल्स आढळल्या; पाच legacy redirects वगळून canonical routes तयार होतात. आंध्र प्रदेश लेखातील राजधानीचा २०२६ कायदा व २८ जिल्ह्यांची स्थिती अधिकृत राजपत्र, RBI आणि राज्याच्या यादीने पडताळून दुरुस्त केली. संपूर्ण title-to-frontmatter तुलना प्रलंबित.",
+  "next_file": "content/deulgaon-raja-taluka.md",
+  "last_verified_main": "64ebeda3b70c3b5393744ceb4f51f638d6256c55",
+  "index_note": "content/index.md मध्ये १५ निवडक नदी-लेखांच्या स्थिर लिंक आहेत; त्या सर्व वैध व अद्वितीय आहेत. build.js collectArticleTitles() content/ मधील सर्व article Markdown फाइल्स शोधतो आणि appendMissingHomepageArticles() द्वारे सर्व प्रकाशित लेखांची A-Z यादी व एकूण संख्या तयार करतो. त्यामुळे १,२१४ लेखांची यादी homepage build मध्ये गतिशीलपणे समाविष्ट होते; १,१९९ लेख content/index.md च्या निवडक लिंक विभागात स्थिरपणे नाहीत.",
   "last_checkpoint_commit": "0f2f7393c6249c7f8ae436b921454d80a1317b1f",
   "last_run_date": "2026-12-18",
   "last_updated": "2026-12-18",
@@ -3126,7 +3182,17 @@
     "content/nato.md",
     "content/neeraj-chopra.md",
     "content/nelson-mandela.md",
-    "content/andhra-pradesh.md"
+    "content/andhra-pradesh.md",
+    "content/daund-taluka.md",
+    "content/daya-pawar.md",
+    "content/dead-sea.md",
+    "content/deccan-plateau.md",
+    "content/decolonisation.md",
+    "content/dehradun-city.md",
+    "content/delhi-metro.md",
+    "content/delhi.md",
+    "content/denmark.md",
+    "content/deola-taluka.md"
   ],
   "updated_files": [
     "content/mgnrega.md",
@@ -3194,7 +3260,13 @@
     "content/nato.md",
     "content/neeraj-chopra.md",
     "content/nelson-mandela.md",
-    "content/andhra-pradesh.md"
+    "content/andhra-pradesh.md",
+    "content/daund-taluka.md",
+    "content/daya-pawar.md",
+    "content/dead-sea.md",
+    "content/deccan-plateau.md",
+    "content/decolonisation.md",
+    "content/dehradun-city.md"
   ],
   "verified_no_change": [
     "content/mangaon-taluka.md",
@@ -3222,7 +3294,11 @@
     "content/mysuru-city.md",
     "content/nagaland.md",
     "content/nandgaon-taluka.md",
-    "content/nandura-taluka.md"
+    "content/nandura-taluka.md",
+    "content/delhi-metro.md",
+    "content/delhi.md",
+    "content/denmark.md",
+    "content/deola-taluka.md"
   ],
   "followup_commits": [
     {
@@ -3283,7 +3359,7 @@
     }
   ],
   "coverage_reconciliation_required": true,
-  "explicitly_tracked_unique_files": 66,
+  "explicitly_tracked_unique_files": 76,
   "top_level_status_tracked_files": 66,
   "coverage_reconciliation_runs": [
     {
@@ -3419,7 +3495,7 @@
       "explicit": 0
     }
   ],
-  "coverage_note": "महत्त्वाची मर्यादा: जुन्या १३ bulk-run नोंदींमध्ये checked संख्या व सुरुवातीचा/शेवटचा slug आहे, परंतु प्रत्येक तपासलेल्या फाइलचे नाव नाही. काही नोंदींतील range मध्ये असलेल्या लेखांची संख्या checked संख्येशी जुळत नाही. त्यामुळे त्या runs मधील नेमक्या फाइल्स व संपूर्ण repository मधील उर्वरित लेखांची अचूक संख्या सुरक्षितपणे मोजता येत नाही. ३६ run नोंदींमध्ये २११ अद्वितीय फाइलनावे स्पष्टपणे नोंदली आहेत; पुढील audit मध्ये जुने bulk ranges reconcile करणे आवश्यक आहे. next_file हा पुढील alphabetical cursor आहे, त्याआधीचे सर्व लेख तपासले गेले याचा पुरावा नाही.",
+  "coverage_note": "महत्त्वाची मर्यादा: जुन्या १३ bulk-run नोंदींमध्ये checked संख्या व सुरुवातीचा/शेवटचा slug आहे, परंतु प्रत्येक तपासलेल्या फाइलचे नाव नाही. काही नोंदींतील range मध्ये असलेल्या लेखांची संख्या checked संख्येशी जुळत नाही. त्यामुळे त्या runs मधील नेमक्या फाइल्स व संपूर्ण repository मधील उर्वरित लेखांची अचूक संख्या सुरक्षितपणे मोजता येत नाही. ३६ run नोंदींमध्ये २११ अद्वितीय फाइलनावे स्पष्टपणे नोंदली आहेत; पुढील audit मध्ये जुने bulk ranges reconcile करणे आवश्यक आहे. next_file हा पुढील alphabetical cursor आहे, त्याआधीचे सर्व लेख तपासले गेले याचा पुरावा नाही. १८ डिसेंबर २०२६: सध्याच्या main tree मध्ये content/index.md वगळता १,२१४ Markdown लेख आहेत. या run मध्ये daund-taluka.md ते deola-taluka.md या सलग १० alphabetical files पूर्ण तपासल्या; सहा अद्ययावत, चार बदलांशिवाय ठेवले. पुढील cursor deulgaon-raja-taluka.md (index 265). जुन्या bulk runs ची फाइलनिहाय reconciliation अद्याप अपूर्ण.",
   "human_review_flags": [
     "content/nargis.md: Rajya Sabha biographical book lists Nargis's Padma Shri year as 1959, while the contemporaneous 26 January 1958 Gazette lists her under Padma Shri. The article follows the Gazette; retain the discrepancy as a source-record conflict.",
     "content/nargis.md: birthplace is reported as Calcutta by Akashvani and several biographies, while the National Film Archive catalogue's OCR/text has an ambiguous Allahabad reference. Calcutta retained based on the clearer contemporary/official broadcast source; a primary birth record has not been verified.",
