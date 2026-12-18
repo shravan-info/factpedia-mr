@@ -50,10 +50,10 @@ description: दख्खनच्या पठाराची भौगोल�
 
 ## संदर्भ
 
-1. [भारतीय भूवैज्ञानिक सर्वेक्षण](https://gsi.gov.in/RockTextureAtlas/TexturesInPyroclasticRocks/)
-2. [केंद्रीय जल आयोग — भारताची स्थलरचना व दख्खनचे पठार](https://cwc.gov.in/sites/default/files/Salinity_Report_Hydrology_CWC.pdf)
-3. [भारत जलसंपदा माहिती](https://indiawris.gov.in/)
-4. [भारतीय हवामान विभाग](https://mausam.imd.gov.in/)
+1. [महाराष्ट्र शासन — भूजल सर्वेक्षण व विकास यंत्रणा : महाराष्ट्राचे भूजलशास्त्र आणि दख्खन ट्रॅप](https://gsda.maharashtra.gov.in/en-hydrogeology-of-maharashtra/)
+2. [International Union of Geological Sciences — Deccan Traps Geoheritage Site](https://iugs-geoheritage.org/geoheritage_sites/deccan-traps/)
+3. [भारतीय भूवैज्ञानिक सर्वेक्षण — दख्खन ट्रॅपवरील माहितीपट](https://www.youtube.com/watch?v=ksavqqc4mNU)
+4. [भारत जलसंपदा माहिती](https://indiawris.gov.in/)
 5. [भारतीय कृषी संशोधन परिषद](https://icar.org.in/)
 
 *शेवटचे संपादन: १५ नोव्हेंबर २०२६*
