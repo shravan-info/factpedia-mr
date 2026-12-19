@@ -3336,9 +3336,9 @@
     "content/election-commission-india.md: election-commission-india.md ('भारत निवडणूक आयोग') आणि election-commission-of-india.md ('भारतीय निवडणूक आयोग') हे दोन स्वतंत्र लेख एकाच विषयावर आहेत. शीर्षके वेगळी असल्याने पान-संघर्ष होत नाही, मात्र विषयाची पुनरावृत्ती टाळण्यासाठी एकत्रीकरणाचा विचार आवश्यक (१९ डिसेंबर २०२६)."
   ],
   "next_file": "content/jasprit-bumrah.md",
-  "last_verified_main": "64ebeda3b70c3b5393744ceb4f51f638d6256c55",
+  "last_verified_main": "5d3ddeaefa44f1cca0b92f02eb4eac138a415279",
   "index_note": "content/index.md मध्ये १५ निवडक नदी-लेखांच्या स्थिर लिंक आहेत; त्या सर्व वैध व अद्वितीय आहेत. build.js collectArticleTitles() content/ मधील सर्व article Markdown फाइल्स शोधतो आणि appendMissingHomepageArticles() द्वारे सर्व प्रकाशित लेखांची A-Z यादी व एकूण संख्या तयार करतो. त्यामुळे १,२१४ लेखांची यादी homepage build मध्ये गतिशीलपणे समाविष्ट होते; १,१९९ लेख content/index.md च्या निवडक लिंक विभागात स्थिरपणे नाहीत.",
-  "last_checkpoint_commit": "0f2f7393c6249c7f8ae436b921454d80a1317b1f",
+  "last_checkpoint_commit": "5d3ddeaefa44f1cca0b92f02eb4eac138a415279",
   "last_run_date": "2026-12-19",
   "last_updated": "2026-12-19",
   "reviewed_files": [
