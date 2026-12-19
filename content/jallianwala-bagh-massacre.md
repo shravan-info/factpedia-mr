@@ -86,4 +86,4 @@ description: १३ एप्रिल १९१९ रोजी अमृतस
 2. [The Guardian — David Cameron's 2013 visit to Jallianwala Bagh](https://www.theguardian.com/politics/2013/feb/20/david-cameron-amritsar-massacre-india)
 ---
 
-*शेवटचे संपादन: १८ नोव्हेंबर २०२६*
+*शेवटचे संपादन: १९ डिसेंबर २०२६*

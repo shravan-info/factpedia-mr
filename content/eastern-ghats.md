@@ -104,4 +104,4 @@ description: भारताच्या पूर्व किनाऱ्य�
 5. [National Tiger Conservation Authority — Tiger Reserves](https://ntca.gov.in/tiger-reserves/)
 ---
 
-*शेवटचे संपादन: १८ नोव्हेंबर २०२६*
+*शेवटचे संपादन: १९ डिसेंबर २०२६*
