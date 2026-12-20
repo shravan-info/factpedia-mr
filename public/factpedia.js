@@ -37,7 +37,7 @@
     $$("[data-setting-line]").forEach(button =>
       button.setAttribute("aria-pressed", String(button.dataset.settingLine === preferences.line)));
     const motion = $("#fpMotionToggle");
-    if (motion) motion.checked = preferences.motion === "on";
+    if (motion) motion.checked = preferences.motion === "off";
     const themeIcon = $("#fpThemeIcon");
     if (themeIcon) themeIcon.textContent = dark ? "☀" : "☾";
   }
@@ -105,7 +105,7 @@
   }));
   const motionToggle = $("#fpMotionToggle");
   if (motionToggle) motionToggle.addEventListener("change", () => {
-    preferences.motion = motionToggle.checked ? "on" : "off";
+    preferences.motion = motionToggle.checked ? "off" : "on";
     writeStore("fp-motion", preferences.motion); applyPreferences();
   });
   const themeButton = $("#fpThemeButton");
@@ -329,7 +329,16 @@
       if (event.key === "Escape") { input.value = ""; renderResults(input, ""); }
     });
   });
-  $$("[data-fp-query]").forEach(button => button.addEventListener("click", () => {
+  const homeSubmit = $("#fpHomeSearchSubmit");
+  if (homeSubmit) homeSubmit.addEventListener("click", () => {
+    const field = $("#fpHomeSearchInput");
+    if (field) {
+      renderResults(field, field.value);
+      if (field.value.trim()) $("#fpHomeSearchResults")?.scrollIntoView({ behavior: "smooth", block: "start" });
+      else field.focus();
+    }
+  });
+  $("[data-fp-query]").forEach(button => button.addEventListener("click", () => {
     const value = button.dataset.fpQuery || "";
     const field = $("#fpHomeSearchInput") || (searchOverlay && $("[data-fp-search]", searchOverlay));
     if (field) { field.value = value; field.dispatchEvent(new Event("input", { bubbles: true })); field.focus(); }
