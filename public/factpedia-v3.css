@@ -253,3 +253,20 @@ html[data-fp-width="wide"] .fp-article-body{padding:clamp(18px,2.5vw,32px)}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
 html[data-fp-motion="off"] *,html[data-fp-motion="off"] *:before,html[data-fp-motion="off"] *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+
+/* Homepage explanation strip */
+.fp-about-strip{
+  max-width:1050px;margin:30px auto 0;padding:20px 23px;
+  display:flex;align-items:center;justify-content:space-between;gap:18px;
+  border:1px solid var(--fp-line);border-radius:19px;
+  background:linear-gradient(115deg,var(--fp-tint),var(--fp-paper));
+}
+.fp-about-strip strong{display:block;color:var(--fp-ink);font:700 15px/1.5 "Noto Serif Devanagari",serif}
+.fp-about-strip p{margin:4px 0 0;color:var(--fp-muted);font-size:12px;line-height:1.8}
+.fp-about-strip>span{flex:0 0 auto;color:var(--fp-blue);font-size:11px;font-weight:800}
+.fp-footer{font-size:11px}
+.fp-footer-brand span{color:var(--fp-muted);font-size:10px;font-weight:500}
+@media(max-width:700px){
+  .fp-about-strip{align-items:flex-start;flex-direction:column;gap:8px;padding:16px;border-radius:15px}
+  .fp-about-strip p{font-size:11px}
+}
