@@ -336,6 +336,8 @@
       if (event.key === "Escape") { input.value = ""; renderResults(input, ""); }
     });
   });
+  const heroSearchFocus = $("#fpHeroSearchFocus");
+  if (heroSearchFocus) heroSearchFocus.addEventListener("click", () => $("#fpHomeSearchInput")?.focus());
   const homeSubmit = $("#fpHomeSearchSubmit");
   if (homeSubmit) homeSubmit.addEventListener("click", () => {
     const field = $("#fpHomeSearchInput");
