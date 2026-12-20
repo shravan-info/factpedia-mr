@@ -2,15 +2,14 @@
 <html lang="mr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>{{title}}</title>
 <meta name="description" content="{{description}}">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Factpedia">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<meta property="og:type" content="{{og_type}}">
+<meta name="theme-color" content="#f4f6fc">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="Factpedia">
 <meta property="og:locale" content="mr_IN">
 <meta property="og:title" content="{{title}}">
@@ -19,335 +18,104 @@
 <meta property="og:image" content="https://factpedia-mr.pages.dev/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:type" content="image/png">
-<meta name="twitter:card" content="{{twitter_card}}">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://factpedia-mr.pages.dev/og-image.png">
 <meta name="twitter:title" content="{{title}}">
 <meta name="twitter:description" content="{{description}}">
 <link rel="canonical" href="{{canonical}}">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<meta name="theme-color" content="#fbfaf8">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Factpedia">
+<link rel="apple-touch-icon" href="/icon-192.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/factpedia-v3.css">
 <script type="application/ld+json">{{schema}}</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "WebSite",
- "name": "Factpedia",
- "alternateName": ["फॅक्टपीडिया", "factpedia-mr.pages.dev"],
- "url": "https://factpedia-mr.pages.dev/",
- "inLanguage": "mr"
-}
-</script>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@500;600;700&display=swap" rel="stylesheet">
-
-
-
-
-<style>
-:root{color-scheme:light;--bg:#fff;--surface:#fff;--surface-soft:#f8f9fa;--text:#202122;--muted:#54595d;--border:#c8ccd1;--border-soft:#eaecf0;--link:#0645ad;--accent:#3366cc;--shadow:0 1px 3px rgba(0,0,0,.06)}
-html.dark{color-scheme:dark;--bg:#202122;--surface:#202122;--surface-soft:#27292b;--text:#eaecf0;--muted:#a2a9b1;--border:#54595d;--border-soft:#3b3d3f;--link:#8ab4f8;--accent:#8ab4f8;--shadow:none}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:15px/1.75 "Noto Sans Devanagari",Arial,sans-serif}
-a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
-.reading-progress{position:fixed;z-index:80;top:0;left:0;width:100%;height:3px;background:transparent}
-#readingProgressBar{display:block;width:0;height:100%;background:var(--accent)}
-header{position:sticky;top:0;z-index:50;background:var(--surface);border-bottom:1px solid var(--border-soft)}
-.header-inner{width:min(100%,1240px);height:62px;margin:auto;padding:7px 26px;display:flex;align-items:center;gap:18px}
-.brand{display:inline-flex;align-items:center;gap:9px;flex:0 0 auto;color:var(--text);font-size:20px;font-weight:700}
-.brand img{width:34px;height:34px;object-fit:contain}
-.header-actions{display:flex;align-items:center;gap:5px;margin-left:auto}
-.icon-btn,.install-btn{width:37px;height:37px;display:grid;place-items:center;border:1px solid transparent;border-radius:5px;background:transparent;color:var(--text);cursor:pointer}
-.icon-btn:hover,.install-btn:hover{background:var(--surface-soft);border-color:var(--border-soft)}
-.icon-btn svg,.install-btn svg{width:19px;height:19px}
-.search-wrap{display:none;width:min(100%,1240px);margin:0 auto;padding:10px 26px 12px;border-top:1px solid var(--border-soft)}
-.search-wrap.open{display:block}
-.search-box{display:flex;align-items:center;gap:10px;max-width:620px;min-height:42px;padding:5px 10px;border:1px solid var(--border);background:var(--surface)}
-.search-box>svg{width:18px;height:18px;color:var(--muted)}
-.search-box input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--text);font:14px "Noto Sans Devanagari",sans-serif}
-.search-clear{width:28px;height:28px;display:grid;place-items:center;border:0;background:var(--surface-soft);color:var(--muted);cursor:pointer}
-.search-meta{max-width:620px;margin-top:5px;color:var(--muted);font-size:12px}
-.article-search-results{position:relative;z-index:60;max-width:620px;background:var(--surface)}
-.container{width:min(100%,1240px);margin:0 auto;padding:0 28px 48px}
-main{max-width:960px;margin:0 auto;padding-top:24px}
-#mainContent{min-width:0}
-#mainContent>h1{margin:0 0 16px;padding-bottom:9px;border-bottom:1px solid var(--border);font:500 clamp(1.8rem,3vw,2.25rem)/1.35 "Noto Serif Devanagari",serif}
-#mainContent>h2{margin:30px 0 12px;padding-bottom:7px;border-bottom:1px solid var(--border);font:600 1.4rem/1.4 "Noto Serif Devanagari",serif}
-#mainContent>h3{margin:22px 0 8px;font-size:1.1rem;font-weight:700}
-#mainContent p{margin:0 0 15px;font-size:15px;line-height:1.9}
-#mainContent ul,#mainContent ol{padding-left:28px;margin:10px 0 20px}
-#mainContent li{padding:3px 0;line-height:1.8}
-#mainContent a{text-decoration:underline;text-decoration-color:transparent;text-underline-offset:2px}
-#mainContent a:hover{text-decoration-color:currentColor}
-#mainContent img{display:block;max-width:100%;height:auto}
-#mainContent .article-image{width:min(100%,500px);margin:20px auto 24px;padding:8px;border:1px solid var(--border-soft);background:var(--surface);text-align:center}
-#mainContent .article-image img{width:auto;max-width:100%;max-height:420px;margin:0 auto;object-fit:contain}
-#mainContent .article-image figcaption{margin-top:8px;padding:7px 5px 1px;border-top:1px solid var(--border-soft);color:var(--muted);font-size:12px;line-height:1.65;text-align:left;overflow-wrap:anywhere}
-#mainContent .article-image figcaption a{color:var(--link)}
-#mainContent table{width:auto;max-width:100%;border-collapse:collapse;border:1px solid var(--border);font-size:14px}
-#mainContent th{background:var(--surface-soft);font-weight:700}
-#mainContent th,#mainContent td{padding:8px 11px;border:1px solid var(--border)}
-#mainContent blockquote{margin:16px 0;padding:10px 15px;border-left:3px solid var(--accent);background:var(--surface-soft)}
-#mainContent pre{max-width:100%;overflow:auto;padding:12px;background:var(--surface-soft)}
-#mainContent code{font-family:ui-monospace,monospace}
-#mainContent .references,#mainContent .reference-list{color:var(--muted);font-size:13px;line-height:1.75}
-#mainContent .reference-list{padding:12px 16px;border:1px solid var(--border-soft);background:var(--surface-soft)}
-footer{max-width:960px;margin:38px auto 0;padding:14px 0;border-top:1px solid var(--border-soft);color:var(--muted);font-size:12px}
-.no-results{display:none;color:var(--muted);text-align:center;padding:24px}
-.no-results.show{display:block}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-@media(max-width:640px){
- .header-inner{height:56px;padding:6px 13px;gap:8px}.brand{font-size:18px;gap:7px}.brand img{width:30px;height:30px}
- .icon-btn,.install-btn{width:34px;height:34px}
- .search-wrap{padding:8px 13px 10px}
- .container{padding:0 15px 38px}main{padding-top:17px}
- #mainContent>h1{font-size:1.6rem}#mainContent>h2{font-size:1.25rem;margin-top:25px}
- #mainContent p,#mainContent li{font-size:14px;line-height:1.85}
- #mainContent .article-image{width:min(100%,440px);margin:15px auto 20px;padding:6px}
- #mainContent .article-image img{max-height:330px}
- #mainContent .article-image figcaption{font-size:11px}
- #mainContent table{display:block;overflow-x:auto;white-space:nowrap}
- footer{margin-top:28px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-  <link rel="stylesheet" href="/factpedia-v3.css">
+<script defer src="/factpedia.js"></script>
 </head>
-<body>
-<div class="reading-progress" aria-hidden="true"><span id="readingProgressBar"></span></div>
-<header>
-  <div class="header-inner">
-    <a href="/" class="brand"><img src="/favicon.svg" alt="" width="30" height="30">Factpedia</a>
-    <div class="header-actions">
-      <button class="icon-btn" id="searchBtn" aria-label="Search">
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
-          <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
-        </svg>
+<body class="fp-article">
+<div class="fp-reading-progress" aria-hidden="true"><span id="fpReadingProgress"></span></div>
+<header class="fp-topbar">
+  <div class="fp-header-inner">
+    <a href="/" class="fp-brand" aria-label="Factpedia मुख्यपृष्ठ">
+      <img src="/favicon.svg" alt="" width="40" height="40">
+      <span>Factpedia<small>मराठी ज्ञानकोश</small></span>
+    </a>
+    <nav class="fp-nav" aria-label="मुख्य नेव्हिगेशन"><a href="/">मुख्यपृष्ठ</a><a href="/sitemap.xml">सर्व विषय</a></nav>
+    <div class="fp-header-actions">
+      <button class="fp-icon-button" type="button" data-open-search aria-label="शोधा" title="शोधा">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16.2 16.2 4.1 4.1" stroke-linecap="round"/></svg>
       </button>
-      <button class="icon-btn" id="darkToggle" aria-label="Toggle theme">
-        <svg id="icon-moon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
-        </svg>
-        <svg id="icon-sun" style="display:none" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M3 12h2.25m.386-6.364 1.591 1.591M12 12a2.25 2.25 0 0 0-2.25 2.25 2.25 2.25 0 0 0 2.25 2.25 2.25 2.25 0 0 0 2.25-2.25A2.25 2.25 0 0 0 12 12Z" />
-        </svg>
+      <button class="fp-icon-button" id="fpThemeButton" type="button" aria-label="थीम बदला" title="थीम बदला"><span id="fpThemeIcon">☾</span></button>
+      <button class="fp-icon-button" type="button" data-open-settings aria-label="सेटिंग्ज" title="सेटिंग्ज">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 8.3a3.7 3.7 0 1 0 0 7.4 3.7 3.7 0 0 0 0-7.4Z"/><path d="m19.4 13.5 1.1.9-1.5 2.7-1.4-.5a7.8 7.8 0 0 1-1.5.9l-.2 1.5h-3.1l-.3-1.5a7.8 7.8 0 0 1-1.6-.9l-1.4.5L8 14.4l1.1-.9a7.6 7.6 0 0 1 0-1.8L8 10.8l1.5-2.7 1.4.5a7.8 7.8 0 0 1 1.6-.9l.3-1.5h3.1l.2 1.5a7.8 7.8 0 0 1 1.5.9l1.4-.5 1.5 2.7-1.1.9a7.6 7.6 0 0 1 0 1.8Z"/></svg>
       </button>
-      <button class="install-btn" id="installBtn" type="button" aria-label="Install Factpedia" title="Install Factpedia">
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3"/></svg>
-        <span>Install</span>
+      <button class="fp-install-button" id="fpInstall" type="button" hidden aria-label="Factpedia install करा">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Install</span>
       </button>
     </div>
-  </div>
-  <div class="search-wrap" id="searchWrap">
-    <div class="search-box">
-      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
-        <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
-      </svg>
-      <input type="text" id="searchInput" placeholder="शोधा... उदा. राजधानी, भाषा, इतिहास" autocomplete="off">
-      <button class="search-clear" id="searchClear" aria-label="Clear">
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width:14px;height:14px">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-        </svg>
-      </button>
-    </div>
-    <div class="search-meta" id="searchMeta" aria-live="polite"></div>
-    <div class="article-search-results" id="articleSearchResults" role="listbox" aria-label="Search results"></div>
   </div>
 </header>
-
-<div class="container">
-  <main id="mainContent">
-    {{content}}
-  </main>
-  <div class="no-results" id="noResults">कोणतेही परिणाम सापडले नाहीत 😕</div>
-  <footer>© 2026 Factpedia • सर्व ज्ञानाचा एक खुला संग्रह</footer>
+<div class="fp-page-wrap">
+  <div class="fp-article-topline"><div class="fp-breadcrumbs"><a href="/">मुख्यपृष्ठ</a><span>›</span><span>Factpedia लेख</span></div><span>मराठी ज्ञानकोश</span></div>
+  <section class="fp-article-overview" aria-label="लेखाचा झटपट आढावा">
+    <div class="fp-article-overview-head"><span>✦</span><span>झटपट आढावा</span></div>
+    <p>{{description}}</p>
+    <small>या लेखातील मुख्य माहितीचा संक्षिप्त परिचय.</small>
+  </section>
+  <div class="fp-reader-toolbar">
+    <span class="fp-reading-meta" id="fpReadingMeta">लेख वाचनाची माहिती तयार होत आहे…</span>
+    <div class="fp-reader-actions" aria-label="वाचन साधने">
+      <button type="button" id="fpReadAloud">लेख ऐका</button>
+      <button type="button" id="fpCopyLink">लिंक कॉपी</button>
+      <button type="button" id="fpShareArticle">शेअर</button>
+      <button type="button" id="fpFocusMode" aria-pressed="false">Focus</button>
+    </div>
+  </div>
+  <div class="fp-reader-layout">
+    <aside class="fp-toc" aria-label="अनुक्रमणिका">
+      <strong>या लेखात</strong><nav id="fpTocNav"></nav>
+    </aside>
+    <div class="fp-article-body">
+      <main id="mainContent">
+        {{content}}
+      </main>
+    </div>
+  </div>
+  <footer class="fp-footer"><div class="fp-footer-inner">
+    <div class="fp-footer-brand"><img src="/favicon.svg" alt="" width="26" height="26">Factpedia <span>· मराठी ज्ञानकोश</span></div>
+    <div class="fp-footer-links"><a href="/">मुख्यपृष्ठ</a><a href="/sitemap.xml">साइटमॅप</a><a href="#mainContent">वर जा ↑</a></div>
+    <span>© 2026 Factpedia · संदर्भांसह मुक्त ज्ञान</span>
+  </div></footer>
 </div>
-
-<script>
-  (function () {
-    const html = document.documentElement, darkBtn = document.getElementById('darkToggle');
-    const moon = document.getElementById('icon-moon'), sun = document.getElementById('icon-sun');
-    const searchBtn = document.getElementById('searchBtn'), searchWrap = document.getElementById('searchWrap');
-    const searchInput = document.getElementById('searchInput'), searchClear = document.getElementById('searchClear');
-    const searchMeta = document.getElementById('searchMeta'), resultsBox = document.getElementById('articleSearchResults');
-    const saved = localStorage.getItem('factpedia-theme'), prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    function applyTheme(isDark) { html.classList.toggle('dark',isDark); moon.style.display=isDark?'none':'block'; sun.style.display=isDark?'block':'none'; }
-    applyTheme(saved ? saved==='dark' : prefersDark);
-    darkBtn.addEventListener('click',()=>{const isDark=!html.classList.contains('dark');applyTheme(isDark);localStorage.setItem('factpedia-theme',isDark?'dark':'light');});
-    function openSearch(){searchWrap.classList.add('open');searchBtn.classList.add('active');setTimeout(()=>searchInput.focus(),120);}
-    function closeSearch(){searchWrap.classList.remove('open');searchBtn.classList.remove('active');searchInput.value='';resultsBox.replaceChildren();resultsBox.classList.remove('has-results');searchMeta.textContent='';}
-    searchBtn.addEventListener('click',()=>searchWrap.classList.contains('open')?closeSearch():openSearch());
-    const normalize = value => String(value || '').toLocaleLowerCase('en').normalize('NFKC')
-          .replace(/[’']/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-        let documents = [];
-        let indexReady = false;
-        let pendingFrame = 0;
-    
-        function prepareDocuments(data) {
-          documents = (Array.isArray(data) ? data : []).map(doc => {
-            const prepared = {
-              ...doc,
-              _title: normalize(doc.title),
-              _aliases: normalize((doc.aliases || []).join(' ')),
-              _slug: normalize(String(doc.slug || '').replace(/-/g, ' ')),
-              _description: normalize(doc.description),
-              _text: normalize(doc.text)
-            };
-            delete prepared.text;
-            return prepared;
-          });
-          indexReady = true;
-        }
-    
-        function scoreDocument(doc, query, tokens) {
-          const title = doc._title, aliases = doc._aliases, slug = doc._slug;
-          const description = doc._description, body = doc._text;
-          let score = 0;
-          if (title === query) score += 160;
-          if (title.includes(query)) score += 95;
-          if (aliases.includes(query)) score += 78;
-          if (slug.includes(query)) score += 52;
-          if (description.includes(query)) score += 30;
-          if (body.includes(query)) score += 10;
-          let matched = 0;
-          for (const token of tokens) {
-            if (title.includes(token) || aliases.includes(token) || slug.includes(token) ||
-                description.includes(token) || body.includes(token)) matched++;
-          }
-          if (tokens.length && matched === tokens.length) score += 38;
-          else score += matched * 4;
-          return score;
-        }
-    
-        function findSearchResults(query, limit) {
-          const normalizedQuery = normalize(query);
-          if (!normalizedQuery) return [];
-          const tokens = normalizedQuery.split(/\s+/).filter(Boolean);
-          const results = [];
-          for (const doc of documents) {
-            const score = scoreDocument(doc, normalizedQuery, tokens);
-            if (score > 0) results.push({ doc, score });
-          }
-          results.sort((a, b) => b.score - a.score ||
-            String(a.doc.title).localeCompare(String(b.doc.title), 'mr'));
-          return results.slice(0, limit);
-        }
-    
-        function scheduleSearch(query) {
-          if (pendingFrame) cancelAnimationFrame(pendingFrame);
-          pendingFrame = requestAnimationFrame(() => {
-            pendingFrame = 0;
-            renderSearch(query);
-          });
-        }
-    
-        fetch('/search-index.json', { cache: 'force-cache' })
-          .then(response => {
-            if (!response.ok) throw new Error('Search index unavailable');
-            return response.json();
-          })
-          .then(data => {
-            prepareDocuments(data);
-            if (searchInput.value.trim()) renderSearch(searchInput.value);
-          })
-          .catch(() => {
-            searchMeta.textContent = 'शोध निर्देशांक सध्या उपलब्ध नाही. कृपया पृष्ठ पुन्हा उघडा.';
-          });
-
-    function renderSearch(query) {
-      const q = query.trim();
-      resultsBox.replaceChildren();
-      resultsBox.classList.remove('has-results');
-      if (!q) { searchMeta.textContent = ''; return; }
-      if (!indexReady) { searchMeta.textContent = 'लेख शोधले जात आहेत…'; return; }
-      const results = findSearchResults(q, 10);
-      searchMeta.textContent = results.length
-        ? '“' + q + '” साठी ' + results.length + ' लेख'
-        : 'लेख सापडला नाही. दुसरा शब्द वापरून पाहा.';
-      const fragment = document.createDocumentFragment();
-      if (!results.length) {
-        const empty = document.createElement('div');
-        empty.className = 'article-search-empty';
-        empty.textContent = 'मराठी किंवा English मधील दुसरा शब्द वापरून पाहा.';
-        fragment.append(empty);
-      } else {
-        for (const { doc } of results) {
-          const link = document.createElement('a');
-          link.className = 'article-search-result';
-          link.href = doc.url;
-          link.setAttribute('role', 'option');
-          const title = document.createElement('strong');
-          title.textContent = doc.title;
-          const desc = document.createElement('span');
-          desc.textContent = doc.description || 'Factpedia वरील लेख वाचा.';
-          link.append(title, desc);
-          fragment.append(link);
-        }
-      }
-      resultsBox.append(fragment);
-      resultsBox.classList.add('has-results');
-    }
-    searchInput.addEventListener('input', e => scheduleSearch(e.target.value));
-    searchClear.addEventListener('click',()=>{searchInput.value='';renderSearch('');searchInput.focus();});
-    document.addEventListener('keydown',e=>{if(e.key==='/'&&!e.target.matches('input,textarea')&&!searchWrap.classList.contains('open')){e.preventDefault();openSearch();}
-      if(e.key==='Escape'&&searchWrap.classList.contains('open'))closeSearch();});
-  })();
-</script>
-
-
-
-<script>
-  let deferredInstallPrompt = null;
-  const installButton = document.getElementById("installBtn");
-  if (installButton) {
-    installButton.addEventListener("click", async () => {
-      if (deferredInstallPrompt) {
-        deferredInstallPrompt.prompt();
-        await deferredInstallPrompt.userChoice;
-        deferredInstallPrompt = null;
-        installButton.hidden = true;
-      } else {
-        alert("Factpedia install करण्यासाठी Chrome मेनूमधील 'Install app' किंवा 'Add to Home screen' पर्याय वापरा.");
-      }
-    });
-    window.addEventListener("beforeinstallprompt", (event) => {
-      event.preventDefault();
-      deferredInstallPrompt = event;
-    });
-    window.addEventListener("appinstalled", () => {
-      installButton.hidden = true;
-      deferredInstallPrompt = null;
-    });
-  }
-  if ("serviceWorker" in navigator) {
-    window.addEventListener("load", () => {
-      navigator.serviceWorker.register("/service-worker.js").catch((error) => {
-        console.error("Factpedia service worker registration failed:", error);
-      });
-    });
-  }
-</script>
-
-<script>
-(function(){
-  const bar=document.getElementById('readingProgressBar');
-  if(!bar)return;
-  let scheduled=false;
-  function update(){
-    const root=document.documentElement;
-    const max=root.scrollHeight-window.innerHeight;
-    const progress=max>0?Math.min(100,Math.max(0,(window.scrollY/max)*100)):0;
-    bar.style.width=progress+'%';
-    scheduled=false;
-  }
-  function requestUpdate(){if(!scheduled){scheduled=true;requestAnimationFrame(update)}}
-  window.addEventListener('scroll',requestUpdate,{passive:true});
-  window.addEventListener('resize',requestUpdate,{passive:true});
-  update();
-})();
-</script>
+<div class="fp-search-overlay fp-overlay" id="fpSearchOverlay" hidden>
+  <section class="fp-search-dialog" role="dialog" aria-modal="true" aria-label="Factpedia शोध">
+    <div class="fp-dialog-top"><strong>Factpedia मध्ये शोधा</strong><button class="fp-dialog-close" type="button" data-close-panel aria-label="बंद करा">✕</button></div>
+    <div class="fp-search-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16.2 16.2 4.1 4.1" stroke-linecap="round"/></svg>
+      <input type="search" data-fp-search data-fp-results="#fpOverlaySearchResults" placeholder="विषय किंवा प्रश्न टाइप करा..." autocomplete="off" aria-label="शोध शब्द">
+    </div>
+    <div class="fp-search-results" id="fpOverlaySearchResults" data-fp-search-results aria-live="polite"></div>
+  </section>
+</div>
+<div class="fp-settings-overlay fp-overlay" id="fpSettings" hidden>
+  <section class="fp-settings-panel" role="dialog" aria-modal="true" aria-label="Factpedia सेटिंग्ज">
+    <div class="fp-settings-heading"><h2>सेटिंग्ज</h2><button class="fp-dialog-close" type="button" data-close-panel aria-label="बंद करा">✕</button></div>
+    <div class="fp-settings-group"><h3>दिसण्याची पद्धत</h3><div class="fp-setting-options">
+      <button type="button" data-setting-theme="system">System</button><button type="button" data-setting-theme="light">Light</button><button type="button" data-setting-theme="dark">Dark</button>
+    </div></div>
+    <div class="fp-settings-group"><h3>अक्षरांचा आकार</h3><div class="fp-setting-options">
+      <button type="button" data-setting-font="small">लहान</button><button type="button" data-setting-font="normal">मध्यम</button><button type="button" data-setting-font="large">मोठा</button>
+    </div></div>
+    <div class="fp-settings-group"><h3>वाचनाची रुंदी</h3><div class="fp-setting-options">
+      <button type="button" data-setting-width="compact">अरुंद</button><button type="button" data-setting-width="comfortable">सामान्य</button><button type="button" data-setting-width="wide">रुंद</button>
+    </div></div>
+    <div class="fp-settings-group"><h3>ओळींमधील अंतर</h3><div class="fp-setting-options">
+      <button type="button" data-setting-line="compact">कमी</button><button type="button" data-setting-line="relaxed">आरामदायी</button>
+    </div></div>
+    <div class="fp-settings-group"><label class="fp-setting-toggle"><span>Animations कमी करा</span><input id="fpMotionToggle" type="checkbox" checked></label></div>
+    <p class="fp-settings-footnote">तुमच्या वाचनाच्या पसंती या डिव्हाइसवर जतन केल्या जातात.</p>
+  </section>
+</div>
 </body>
 </html>
