@@ -1,6 +1,6 @@
-const CACHE_NAME = "factpedia-pwa-v6";
+const CACHE_NAME = "factpedia-pwa-v7";
 const OFFLINE_URL = "/offline.html";
-const PRECACHE_URLS = ["/", OFFLINE_URL, "/search-index.json", "/favicon.svg", "/manifest.webmanifest"];
+const PRECACHE_URLS = ["/", OFFLINE_URL, "/search-index.json", "/favicon.svg", "/factpedia-v3.css", "/factpedia.js", "/icon-192.svg", "/manifest.webmanifest"];
 
 self.addEventListener("install", event => {
   event.waitUntil(
