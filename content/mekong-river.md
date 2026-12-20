@@ -114,4 +114,4 @@ description: चीन ते व्हिएतनामपर्यंत व�
 4. [Mekong River Commission — Mekong Day 2026](https://www.mrcmekong.org/media-releases/pr-04042026)
 ---
 
-*शेवटचे संपादन: २३ नोव्हेंबर २०२६*
+*शेवटचे संपादन: २० डिसेंबर २०२६*

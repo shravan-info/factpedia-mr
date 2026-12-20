@@ -68,4 +68,4 @@ description: मोहनदास करमचंद गांधी हे भ
 3. [Gandhi Heritage Portal – महात्मा गांधी यांची कालानुक्रमिक माहिती](https://gandhiheritageportal.org/chronology)
 4. [Gandhi Heritage Portal – महात्मा गांधींचे संकलित लेखन](https://dr.gandhiheritageportal.org/the-collected-works-of-mahatma-gandhi)
 
-*शेवटचे संपादन: १८ नोव्हेंबर २०२६*
+*शेवटचे संपादन: २० डिसेंबर २०२६*

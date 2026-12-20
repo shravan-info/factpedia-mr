@@ -83,4 +83,4 @@ description: टायग्रिस व युफ्रेटीस नद्�
 6. [World History Encyclopedia — उर-नम्मूची संहिता](https://www.worldhistory.org/Code_of_Ur-Nammu/)
 ---
 
-*शेवटचे संपादन: २५ नोव्हेंबर २०२६*
+*शेवटचे संपादन: २० डिसेंबर २०२६*

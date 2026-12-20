@@ -88,4 +88,4 @@ description: तीन खंडांमधील स्थान असले�
 4. [Springer Nature — 50th anniversary review of the Mediterranean desiccation hypothesis](https://link.springer.com/article/10.1007/s40766-023-00042-9)
 ---
 
-*शेवटचे संपादन: २३ नोव्हेंबर २०२६*
+*शेवटचे संपादन: २० डिसेंबर २०२६*
