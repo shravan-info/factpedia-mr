@@ -231,8 +231,15 @@
     titleWrap.append(makeElement("span", "", "संदर्भाधारित झटपट आढावा"));
     head.append(mark, titleWrap, makeElement("span", "fp-ai-beta", "BETA"));
     card.append(head);
-    card.append(makeElement("p", "fp-ai-summary",
-      top.doc.description || "या विषयावरील संबंधित लेखांमधील माहिती खाली दिली आहे."));
+    const summaryParts = results.slice(0, 3)
+      .map(result => result.doc.description)
+      .filter(Boolean)
+      .filter((value, index, values) => values.indexOf(value) === index)
+      .slice(0, 2);
+    const overviewSummary = summaryParts.length
+      ? summaryParts.join(" ")
+      : (top.doc.description || "या विषयावरील संबंधित लेखांमधील माहिती खाली दिली आहे.");
+    card.append(makeElement("p", "fp-ai-summary", overviewSummary));
     const factCandidates = [];
     results.slice(0, 5).forEach(result => {
       const sentences = getSentences(result.doc.text || "");
@@ -267,7 +274,7 @@
       card.append(facts);
     }
     const note = makeElement("p", "fp-ai-note",
-      "हा आढावा Factpedia वरील उपलब्ध लेखांवर आधारित आहे. अचूक संदर्भासाठी मूळ लेख उघडा.");
+      "हा आढावा " + Math.min(results.length, 5) + " संबंधित Factpedia लेखांतील परिचय व माहितीवर आधारित आहे. अचूक संदर्भासाठी स्रोत लेख उघडा.");
     card.append(note);
     container.append(card);
   }
