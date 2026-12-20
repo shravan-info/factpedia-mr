@@ -1,5 +1,5 @@
 {
-  "next_index": 667,
+  "next_index": 668,
   "cycle": 3,
   "runs": [
     {
@@ -3488,6 +3488,44 @@
       "footer_date_refreshed": 200,
       "next_index": 667,
       "next_file": "content/milkha-singh.md"
+    },
+    {
+      "date": "2026-12-20",
+      "cycle": 3,
+      "checked": 1,
+      "reviewed_files": [
+        "content/milkha-singh.md"
+      ],
+      "updated_articles": [
+        "content/milkha-singh.md"
+      ],
+      "unchanged_articles": [],
+      "title_frontmatter_checks": 1,
+      "internal_links_checked": 0,
+      "broken_internal_links": 0,
+      "references_sections_checked": 1,
+      "index_checked": true,
+      "index_changed": false,
+      "index_static_links": 15,
+      "index_unique_slugs": 15,
+      "index_broken_links": 0,
+      "new_articles_added": 0,
+      "next_index": 668,
+      "next_file": "content/milky-way.md",
+      "article_commit": "22f4918eb343cb2e3ed04a757bec6471c4f6db2e",
+      "article_blob": "b987d73f2ccc4dce70f314d8b0e2827291b84282",
+      "verification": "Government of India New India Samachar (June 2022); World Athletics athlete profile; Athletics Federation of India obituary (19 June 2021); India Today interview with Milkha Singh (2016 interview, published 19 June 2021).",
+      "corrections": [
+        "milkha-singh.md: जन्मतारखेतील मतभेद स्पष्ट केले. PIB/New India Samachar आणि World Athletics २० नोव्हेंबर १९२९ देतात; Athletics Federation of India १७ ऑक्टोबर १९३५ देते; २०१६ च्या मुलाखतीत सिंग यांनी २० नोव्हेंबर १९३२ ही तारीख मुलांनी ठरवल्याचे व अचूक तारीख माहीत नसल्याचे सांगितले. तक्ता आणि प्रस्तावना दोन्हींत अनिश्चितता दर्शवली.",
+        "संदर्भांमध्ये AFI, World Athletics आणि सिंग यांची मुलाखत जोडली."
+      ],
+      "references": [
+        "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2022/Jun/2nd/English/files/basic-html/page8.html",
+        "https://www.worldathletics.org/en/athletes/milkha-singh-14348698",
+        "https://indianathletics.in/indian-athletics-legend-milkha-singh-passes-away/",
+        "https://www.indiatoday.in/amp/india-today-insight/story/if-i-am-known-as-the-flying-sikh-all-over-the-world-it-is-because-of-pakistan-and-general-ayub-milkha-singh-1817028-2021-06-19"
+      ],
+      "notes": "या रनमध्ये पूर्णपणे वाचून तपासलेला एकमेव लेख milkha-singh.md. दहा लेख fetch झाले होते, परंतु इतर नऊ लेखांचे पूर्ण पुनरावलोकन झालेले नसल्याने ते मोजलेले नाहीत. content/index.md वाचले; त्यात १५ static curated links आहेत. मागील checkpoint मधील १,२१४ लेखांची संख्या यावेळी स्वतंत्र recursive tree मधून पुन्हा पडताळता आली नाही; contents API प्रतिसाद १,००० नोंदींवर मर्यादित राहिला."
     }
   ],
   "total_articles": 1214,
