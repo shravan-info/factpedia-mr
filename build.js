@@ -85,7 +85,7 @@ function ensureSingleH1(html, title) {
     : normalized;
 }
 
-function createStructuredData({ title, description, pageUrl, isHomePage, wordCount = 0 }) {
+function createStructuredData({ title, description, pageUrl, isHomePage, wordCount = 0, dateModified = "" }) {
   const organizationId = siteUrl + "/#organization";
   const websiteId = siteUrl + "/#website";
   const pageId = pageUrl + "#webpage";
@@ -102,10 +102,15 @@ function createStructuredData({ title, description, pageUrl, isHomePage, wordCou
       "@id": websiteId,
       "url": siteUrl + "/",
       "name": "Factpedia",
-      "alternateName": ["Factpedia Marathi", "फॅक्टपीडिया मराठी"],
-      "description": "Factpedia हा मराठी ज्ञानकोश (Marathi Encyclopedia) आहे. इतिहास, भूगोल, विज्ञान आणि इतर विषयांवरील संदर्भयुक्त माहिती.",
+      "alternateName": ["फॅक्टपीडिया", "Factpedia Marathi", "Marathi Encyclopedia"],
+      "description": "Factpedia हा संदर्भांसह माहिती देणारा मराठी ज्ञानकोश आणि Marathi Encyclopedia आहे. इतिहास, भूगोल, विज्ञान, तंत्रज्ञान, भारत व महाराष्ट्र यांवरील लेख येथे वाचा.",
       "inLanguage": "mr",
-      "publisher": { "@id": organizationId }
+      "publisher": { "@id": organizationId },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": siteUrl + "/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
     },
     {
       "@type": "WebPage",
@@ -130,6 +135,7 @@ function createStructuredData({ title, description, pageUrl, isHomePage, wordCou
         "author": { "@id": organizationId },
         "publisher": { "@id": organizationId },
         "wordCount": wordCount,
+        "dateModified": dateModified || undefined,
         "isAccessibleForFree": true,
         "copyrightHolder": { "@id": organizationId }
       },
@@ -204,35 +210,35 @@ const sitemapEntries = [];
 
 const articleTitles = collectArticleTitles(contentDir).sort((a, b) => b.title.length - a.title.length);
 function appendMissingHomepageArticles(markdown) {
-  const intro = markdown.split(/^##\s+सर्व लेख\s*$/m)[0].replace(/\n+$/, "");
-  const marathiCount = new Intl.NumberFormat("en-IN").format(articleTitles.length).replace(/[0-9]/g, digit => "०१२३४५६७८९"[Number(digit)]);
+  const intro = markdown.split(/^##\s+निवडक लेख\s*$/m)[0].replace(/\n+$/, "");
+  const marathiCount = new Intl.NumberFormat("en-IN").format(articleTitles.length)
+    .replace(/[0-9]/g, digit => "०१२३४५६७८९"[Number(digit)]);
   const count = '<div class="article-count" aria-label="Factpedia वरील एकूण प्रकाशित लेख"><span>एकूण प्रकाशित लेख</span><strong>' + marathiCount + '</strong></div>';
-  const featuredSlugs = ["bharat", "artificial-intelligence", "chandrayaan-3", "ajanta-caves", "taj-mahal", "dr-babasaheb-ambedkar", "mahatma-gandhi", "maharashtra", "indian-constitution", "solar-system", "shivaji-maharaj", "sahyadri"];
-  const featured = featuredSlugs.map(slug => articleTitles.find(item => item.slug === slug)).filter(Boolean).slice(0, 8);
-  const cards = featured.map(item => '<a class="fp-home-card" href="/' + item.slug + '/"><span class="fp-home-card-kicker">निवडक लेख</span><strong>' + escapeHtml(item.title) + '</strong><span>लेख वाचा <span aria-hidden="true">→</span></span></a>').join("");
+  const featuredSlugs = [
+    "bharat", "maharashtra", "bharatacha-bhugol", "artificial-intelligence",
+    "chandrayaan-3", "dr-b-r-ambedkar", "chhatrapati-shivaji-maharaj",
+    "constitution-of-india", "isro", "solar-system", "ajanta-caves", "godavari-river"
+  ];
+  const featured = featuredSlugs.map(slug => articleTitles.find(item => item.slug === slug)).filter(Boolean);
+  const cards = featured.map((item, index) =>
+    '<a class="fp-home-card" href="/' + item.slug + '/"><span class="fp-home-card-kicker">निवडक विषय · ' +
+    String(index + 1).padStart(2, "0") + '</span><strong>' + escapeHtml(item.title) +
+    '</strong><span>लेख वाचा <span aria-hidden="true">↗</span></span></a>'
+  ).join("");
   const categories = [
-    ["इतिहास व संस्कृती", ["shivaji-maharaj", "mahatma-gandhi", "ajanta-caves", "taj-mahal"]],
-    ["भारत व महाराष्ट्र", ["bharat", "maharashtra", "indian-constitution"]],
-    ["विज्ञान व तंत्रज्ञान", ["artificial-intelligence", "chandrayaan-3", "solar-system"]]
+    ["भारत व राज्यव्यवस्था", ["bharat", "maharashtra", "constitution-of-india", "indian-parliament"]],
+    ["विज्ञान व तंत्रज्ञान", ["artificial-intelligence", "chandrayaan-3", "isro", "solar-system"]],
+    ["इतिहास व संस्कृती", ["chhatrapati-shivaji-maharaj", "dr-b-r-ambedkar", "ajanta-caves", "taj-mahal"]],
+    ["भूगोल व पर्यावरण", ["bharatacha-bhugol", "godavari-river", "western-ghats", "himalaya"]]
   ].map(([name, slugs]) => {
     const links = slugs.map(slug => articleTitles.find(item => item.slug === slug)).filter(Boolean);
-    return links.length ? '<section class="fp-home-category"><h2>' + name + '</h2><div>' + links.map(item => '<a href="/' + item.slug + '/">' + escapeHtml(item.title) + '</a>').join("") + '</div></section>' : "";
+    return links.length ? '<section class="fp-home-category"><h2>' + name + '</h2><div>' +
+      links.map(item => '<a href="/' + item.slug + '/">' + escapeHtml(item.title) + '</a>').join("") +
+      '</div></section>' : "";
   }).join("");
-  const allArticles = [...articleTitles].sort((a, b) => a.title.localeCompare(b.title, "mr"));
-  const articleGroups = new Map();
-  for (const item of allArticles) {
-    const firstLetter = Array.from(item.title.trim())[0] || "#";
-    if (!articleGroups.has(firstLetter)) articleGroups.set(firstLetter, []);
-    articleGroups.get(firstLetter).push(item);
-  }
-  const allArticleList = [...articleGroups].map(([letter, items]) =>
-    '<section class="fp-all-article-group"><h3>' + escapeHtml(letter) + '</h3><ul>' +
-    items.map(item => '<li><a href="/' + item.slug + '/">' + escapeHtml(item.title) + '</a></li>').join("") +
-    '</ul></section>'
-  ).join("");
-  return intro + "\n" + count + "\n" +
-    '<section class="fp-home-explore"><div class="fp-home-section-head"><div><span>FACTPEDIA • मराठी ज्ञानकोश</span><h2>निवडक ज्ञानविश्व</h2></div><a href="/sitemap.xml">सर्व विषय शोधा ↗</a></div><div class="fp-home-grid">' + cards + "</div>" + categories +
-    '</section><section class="fp-all-articles" aria-labelledby="all-articles-title"><h2 id="all-articles-title">Factpedia वरील सर्व लेख</h2><p>एकूण प्रकाशित लेख: <strong>' + marathiCount + '</strong></p><details><summary>सर्व ' + marathiCount + ' लेखांची यादी पाहा</summary>' + allArticleList + '</details></section>\n';
+  return intro + "\n" + count +
+    '<section class="fp-home-explore" id="fpExplore"><div class="fp-home-section-head"><div><span>DISCOVER FACTPEDIA</span><h2>ज्ञानविश्व एक्सप्लोर करा</h2></div><a href="/sitemap.xml">सर्व विषय ↗</a></div>' +
+    '<div class="fp-home-grid">' + cards + '</div>' + categories + '</section>';
 }
 
 const searchDocuments = [];
@@ -426,7 +432,7 @@ function processDir(dir, currentSlug = "") {
           url: "/" + pagePath + "/",
           description: cleanMetaDescription(description),
           aliases: [...new Set([...(englishAliases[pagePath] || []), pagePath.replace(/[\/-]+/g, " ")])],
-          text: searchText.slice(0, 12000)
+          text: searchText.slice(0, 3600)
         });
       }
       const homepageMarkdown = isHomePage ? appendMissingHomepageArticles(markdownBody) : markdownBody;
@@ -437,7 +443,8 @@ function processDir(dir, currentSlug = "") {
         description: cleanMetaDescription(description),
         pageUrl,
         isHomePage,
-        wordCount: isHomePage ? 0 : plainSearchText(markdownBody).split(/\s+/).filter(Boolean).length
+        wordCount: isHomePage ? 0 : plainSearchText(markdownBody).split(/\s+/).filter(Boolean).length,
+        dateModified: sitemapEntries[sitemapEntries.length - 1]?.lastmod || ""
       });
 
       const selectedTemplate = isHomePage ? homepageTemplate : template;
@@ -447,6 +454,7 @@ function processDir(dir, currentSlug = "") {
         .replaceAll("{{canonical}}", pageUrl)
         .replaceAll("{{og_type}}", isHomePage ? "website" : "article")
         .replaceAll("{{twitter_card}}", "summary_large_image")
+        .replaceAll("{{article_count}}", new Intl.NumberFormat("en-IN").format(articleTitles.length).replace(/[0-9]/g, digit => "०१२३४५६७८९"[Number(digit)]))
         .replaceAll("{{schema}}", structuredData)
         .replaceAll("{{content}}", htmlContent);
 
