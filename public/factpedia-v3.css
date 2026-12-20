@@ -270,3 +270,20 @@ html[data-fp-motion="off"] *,html[data-fp-motion="off"] *:before,html[data-fp-mo
   .fp-about-strip{align-items:flex-start;flex-direction:column;gap:8px;padding:16px;border-radius:15px}
   .fp-about-strip p{font-size:11px}
 }
+
+/* Factpedia editorial refinement */
+.fp-reader-layout{width:min(100%,960px);margin:26px auto 0;display:block}
+.fp-article-body{width:100%;min-width:0;padding:clamp(21px,4vw,48px);border:1px solid var(--fp-line);border-radius:22px;background:var(--fp-paper);box-shadow:var(--fp-shadow)}
+.fp-home-hero{max-width:900px;margin:clamp(28px,5vw,58px) auto 35px;padding:clamp(25px,5vw,58px);border-radius:28px}
+.fp-brand-hero{display:flex;align-items:center;justify-content:center;gap:14px;font-family:Inter,Arial,sans-serif;font-size:clamp(3rem,8vw,6rem);font-weight:850;letter-spacing:-.075em;line-height:1.1;color:var(--fp-ink)}
+.fp-brand-hero button{width:clamp(42px,6vw,66px);height:clamp(42px,6vw,66px);display:grid;place-items:center;border:1px solid var(--fp-line);border-radius:19px;background:var(--fp-paper-2);color:var(--fp-blue);cursor:pointer;box-shadow:0 7px 20px rgba(43,67,135,.08);transition:transform .18s ease,background .18s ease}
+.fp-brand-hero button:hover{transform:translateY(-2px);background:var(--fp-tint)}
+.fp-brand-hero button svg{width:56%;height:56%}
+.fp-brand-hero+.fp-hero-subtitle{margin:12px auto 26px;font-size:clamp(15px,2vw,19px);font-weight:700;letter-spacing:.02em;color:var(--fp-muted)}
+@media(max-width:700px){
+ .fp-reader-layout{margin-top:18px}
+ .fp-article-body{padding:22px 18px;border-radius:19px}
+ .fp-home-hero{margin:22px auto 28px;padding:28px 16px;border-radius:22px}
+ .fp-brand-hero{gap:10px;font-size:clamp(2.8rem,14vw,4.1rem)}
+ .fp-brand-hero button{width:44px;height:44px;border-radius:14px}
+}
