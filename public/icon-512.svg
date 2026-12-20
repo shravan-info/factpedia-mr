@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" role="img" aria-label="Factpedia"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#244f9d"/><stop offset="1" stop-color="#3977d5"/></linearGradient></defs><rect x="4" y="4" width="120" height="120" rx="26" fill="url(#g)"/><path d="M27 35c14-5 26-3 37 5v55c-11-8-23-10-37-5z" fill="#fff"/><path d="M101 35c-14-5-26-3-37 5v55c11-8 23-10 37-5z" fill="#dce9ff"/><path d="M64 40v55" stroke="#f3b43f" stroke-width="5" stroke-linecap="round"/><path d="M36 48c8-2 15-1 21 3M36 60c8-2 15-1 21 3M92 48c-8-2-15-1-21 3M92 60c-8-2-15-1-21 3" fill="none" stroke="#315fbd" stroke-width="3" stroke-linecap="round"/><path d="m64 17 3.5 7.5 8.2 1-6 5.5 1.6 8-7.3-4.1-7.3 4.1 1.6-8-6-5.5 8.2-1z" fill="#f3b43f"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" role="img" aria-label="Factpedia">
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#315ee8"/><stop offset=".55" stop-color="#5b4de5"/><stop offset="1" stop-color="#16a6a0"/></linearGradient><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dfe8ff"/></linearGradient><filter id="s" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#0c1a49" flood-opacity=".25"/></filter></defs>
+<rect x="4" y="4" width="120" height="120" rx="31" fill="url(#a)"/>
+<circle cx="98" cy="30" r="15" fill="#fff" opacity=".13"/>
+<g filter="url(#s)"><path d="M23 42c15-8 28-7 41 2v48c-13-9-26-10-41-2z" fill="url(#b)"/><path d="M105 42c-15-8-28-7-41 2v48c13-9 26-10 41-2z" fill="#d6e2ff"/><path d="M64 43v49" fill="none" stroke="#16a6a0" stroke-width="4" stroke-linecap="round"/></g>
+<path d="M32 53c9-3 17-2 24 2M32 65c9-3 17-2 24 2M96 53c-9-3-17-2-24 2M96 65c-9-3-17-2-24 2" fill="none" stroke="#315ee8" stroke-width="3" stroke-linecap="round"/>
+<path d="m64 15 4.2 9.1 10 .9-7.4 6.9 2 9.8-8.8-5.1-8.8 5.1 2-9.8-7.4-6.9 10-.9z" fill="#f5c75e"/>
+<circle cx="101" cy="91" r="5" fill="#f5c75e"/><circle cx="26" cy="29" r="3" fill="#fff" opacity=".75"/>
+</svg>
