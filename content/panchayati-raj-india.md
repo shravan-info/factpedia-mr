@@ -62,4 +62,4 @@ description: पंचायतराज व्यवस्थेचा इत�
 4. [भारतीय संविधान — अकरावी अनुसूची](https://panchayat.gov.in/en/document/eleventh-schedule-of-the-constitution-of-india/)
 5. [भारताचे संविधान — विधायी विभाग](https://legislative.gov.in/constitution-of-india/)
 
-*शेवटचे संपादन: १६ डिसेंबर २०२६*
+*शेवटचे संपादन: २१ डिसेंबर २०२६*

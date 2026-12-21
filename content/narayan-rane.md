@@ -68,4 +68,4 @@ description: महाराष्ट्राचे माजी मुख्�
 6. [भारत निवडणूक आयोग — २०२४ लोकसभा निवडणुकीतील यशस्वी उमेदवारांची अधिकृत यादी](https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/4-List-Of-Successful-Candidate.pdf#page=14)
 ---
 
-*शेवटचे संपादन: २ डिसेंबर २०२६*
+*शेवटचे संपादन: २१ डिसेंबर २०२६*

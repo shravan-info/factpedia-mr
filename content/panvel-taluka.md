@@ -66,4 +66,4 @@ description: पनवेल तालुका हा रायगड जिल
 4. [Adani Airports — आंतरराष्ट्रीय सेवा सुरू झाल्याची माहिती](https://www.adani.com/newsroom/media-releases/adani-airport-launches-swirl-transit-hotel-at-navi-mumbai-international-airport)
 5. [पनवेल महानगरपालिका — पर्यावरण स्थिती अहवाल २०२४–२५](https://www.panvelcorporation.maharashtra.gov.in/myfinalimg/1753942164.pdf)
 
-*शेवटचे संपादन: १६ डिसेंबर २०२६*
+*शेवटचे संपादन: २१ डिसेंबर २०२६*

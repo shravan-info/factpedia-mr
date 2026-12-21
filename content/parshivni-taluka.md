@@ -44,4 +44,4 @@ description: पारशिवनी तालुक्याचे स्थ�
 3. [पेंच व्याघ्र प्रकल्प — पारशिवनीसह क्षेत्राची माहिती](https://penchtigerreserve.maharashtra.gov.in/about/)
 4. [महाराष्ट्र शासन — महाभूमी तालुका व गाव निर्देशिका](https://mahavillages.mahabhumi.gov.in/all_list.php)
 
-*शेवटचे संपादन: १६ डिसेंबर २०२६*
+*शेवटचे संपादन: २१ डिसेंबर २०२६*

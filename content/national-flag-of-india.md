@@ -97,4 +97,4 @@ description: तिरंग्याची रचना, उत्क्रा�
 5. [Ministry of Home Affairs — The Prevention of Insults to National Honour (Amendment) Act, 2026, Gazette of India, 6 August 2026](https://mha.gov.in/files/national_flag_emblem_anthem_documents/2PreventionIsultsNationalHonour_16092026.pdf)
 ---
 
-*शेवटचे संपादन: ९ डिसेंबर २०२६*
+*शेवटचे संपादन: २१ डिसेंबर २०२६*

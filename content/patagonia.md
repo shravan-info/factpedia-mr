@@ -51,4 +51,4 @@ description: पॅटागोनिया हा अर्जेंटिन�
 ४. [Argentina National Parks — Los Glaciares](https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares)
 ५. [Chile National Forest Corporation (CONAF)](https://www.conaf.cl/)
 
-*शेवटचे संपादन: १६ डिसेंबर २०२६*
+*शेवटचे संपादन: २१ डिसेंबर २०२६*

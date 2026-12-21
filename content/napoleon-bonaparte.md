@@ -72,4 +72,4 @@ description: फ्रेंच राज्यक्रांतीच्या
 7. [सेंट हेलेना येथील लाँगवुड हाउस — फोंडेशन नेपोलियन](https://www.napoleon.org/en/magazine/places/longwood-house-saint-helena/)
 ---
 
-*शेवटचे संपादन: २ डिसेंबर २०२६*
+*शेवटचे संपादन: २१ डिसेंबर २०२६*
