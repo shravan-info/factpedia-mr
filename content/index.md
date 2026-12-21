@@ -8,3 +8,21 @@ description: Factpedia हा मराठी ज्ञानकोश (Marathi 
 Factpedia हा मराठी भाषेतील मुक्त ज्ञानकोश आहे. इतिहास, भूगोल, विज्ञान, तंत्रज्ञान, भारत, महाराष्ट्र आणि जगातील विविध विषयांवर स्पष्ट, संदर्भयुक्त आणि समजण्यास सोपी माहिती येथे उपलब्ध आहे. विषय समजून घेण्यासाठी झटपट आढावा वाचा, संबंधित लेख शोधा आणि मूळ संदर्भ तपासा.
 
 Factpedia चे उद्दिष्ट मराठी भाषेत दर्जेदार ज्ञान अधिक सहज उपलब्ध करून देणे आणि वाचकांना विश्वासार्ह माहितीपर्यंत पोहोचण्यास मदत करणे आहे.
+
+## नवीन लेख
+
+- [केंद्रीय लोकसेवा आयोग](./union-public-service-commission)
+- [भारताचा वित्त आयोग](./finance-commission-india)
+- [राष्ट्रीय मानवाधिकार आयोग](./national-human-rights-commission)
+- [राष्ट्रीय हरित न्यायाधिकरण](./national-green-tribunal)
+- [केंद्रीय माहिती आयोग](./central-information-commission)
+- [भारतीय कृषी संशोधन परिषद](./indian-council-agricultural-research)
+- [भाभा अणुसंशोधन केंद्र](./bhabha-atomic-research-centre)
+- [साहित्य अकादमी](./sahitya-akademi)
+- [राष्ट्रीय अभिलेखागार](./national-archives-india)
+- [लोकसभा](./lok-sabha)
+- [राज्यसभा](./rajya-sabha)
+- [राष्ट्रीय समुद्रविज्ञान संस्था](./national-institute-of-oceanography)
+- [भारतीय सुदूर संवेदन संस्था](./indian-institute-of-remote-sensing)
+- [राष्ट्रीय जैवविविधता प्राधिकरण](./national-biodiversity-authority)
+- [राष्ट्रीय आपत्ती व्यवस्थापन प्राधिकरण](./national-disaster-management-authority)
