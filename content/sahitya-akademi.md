@@ -45,7 +45,7 @@ description: साहित्य अकादमीची स्थापन�
 ## संदर्भ
 
 1. [साहित्य अकादमी — अधिकृत संकेतस्थळ](https://www.sahitya-akademi.gov.in/)
-2. [साहित्य अकादमी — पुरस्कार](https://www.sahitya-akademi.gov.in/awards/akademi sammaan_samman.jsp)
+2. [साहित्य अकादमी — पुरस्कार](https://sahitya-akademi.gov.in/awards/akademi_awards.jsp)
 3. [संस्कृती मंत्रालय — भारत सरकार](https://indiaculture.gov.in/)
 4. [भारताचे संविधान — आठवी अनुसूची](https://legislative.gov.in/constitution-of-india/)
 5. [राष्ट्रीय पुस्तक न्यास](https://www.nbtindia.gov.in/)
