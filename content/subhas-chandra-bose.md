@@ -52,4 +52,4 @@ description: नेताजी सुभाषचंद्र बोस या�
 4. [राष्ट्रीय अभिलेखागार](https://nationalarchives.nic.in/)
 5. [भारत सरकार](https://static.pib.gov.in/WriteReadData/userfiles/Unsung%20Heroes%20of%20Freedom%20Movement_p1.pdf)
 
-*शेवटचे संपादन: १७ डिसेंबर २०२६*
+*शेवटचे संपादन: २२ डिसेंबर २०२६*

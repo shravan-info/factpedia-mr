@@ -69,4 +69,4 @@ description: भारतीय रिझर्व्ह बँकेची स�
 4. [RBI – Monetary Policy Statement, October 2026](https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742)
 5. [RBI – Monetary Policy Statement, ४ डिसेंबर २०२६](https://www.rbi.org.in/SCRIPTs/BS_PressReleaseDisplay.aspx?prid=64116)
 
-*शेवटचे संपादन: १७ डिसेंबर २०२६*
+*शेवटचे संपादन: २२ डिसेंबर २०२६*

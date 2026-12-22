@@ -78,4 +78,4 @@ description: दिल्लीतील लाल किल्ल्याच�
 2. [Archaeological Survey of India](https://asi.nic.in/)
 3. [Delhi Tourism](https://delhitourism.gov.in/)
 
-*शेवटचे संपादन: १७ डिसेंबर २०२६*
+*शेवटचे संपादन: २२ डिसेंबर २०२६*
