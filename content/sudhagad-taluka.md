@@ -40,11 +40,12 @@ description: सुधागड तालुक्याचे स्थान, 
 
 ## संदर्भ
 
-1. [रायगड जिल्हा प्रशासन — अधिकृत संकेतस्थळ](https://raigad.gov.in/)
-2. [महाराष्ट्र शासन — महाभूमी तालुका व गाव निर्देशिका](https://mahavillages.mahabhumi.gov.in/all_list.php)
-3. [महाराष्ट्र शासन — जिल्हा सामाजिक व आर्थिक समालोचन](https://mahades.maharashtra.gov.in/)
-4. [भारताची जनगणना — २०११](https://censusindia.gov.in/)
+1. [महाराष्ट्र शासन — Population Census Abstract 2011 (रायगड जिल्ह्यातील सुधागड उपजिल्ह्याची नोंद)](https://mahaces.maharashtra.gov.in/files/report/pca_2011.pdf#page=10)
+2. [रायगड जिल्हा प्रशासन — लोकसंख्याशास्त्र](https://raigad.gov.in/en/demography/)
+3. [रायगड जिल्हा प्रशासन — रायगड जिल्ह्यातील किल्ले (सुधागड किल्ला)](https://raigad.gov.in/en/tourist-place/forts-in-raigad/)
+4. [रायगड जिल्हा प्रशासन — धार्मिक स्थळे (पाली येथील बल्लाळेश्वर मंदिर)](https://raigad.gov.in/en/tourist-place/religious-places-in-raigad/)
+5. [महाराष्ट्र शासन — महाभूमी तालुका व गाव निर्देशिका](https://mahavillages.mahabhumi.gov.in/all_list.php)
 
 ---
 
-*शेवटचे संपादन: १७ डिसेंबर २०२६*
+*शेवटचे संपादन: २२ डिसेंबर २०२६*
