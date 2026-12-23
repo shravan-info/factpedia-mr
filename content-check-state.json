@@ -1,5 +1,5 @@
 {
-  "next_index": 0,
+  "next_index": 1,
   "cycle": 4,
   "runs": [
     {
@@ -4623,6 +4623,34 @@
       "next_cycle": 4,
       "build_run": false,
       "content_commit": "bfd5eff2fbde1bb5f2c630d78f1a1b36f627ea17"
+    },
+    {
+      "date": "2026-12-23",
+      "checked": 1,
+      "reviewed_files": [
+        "content/aadhaar.md"
+      ],
+      "updated_articles": [
+        "aadhaar.md"
+      ],
+      "key_corrections": [
+        "आधार नागरिकांना नव्हे तर पात्र रहिवाशांना दिला जातो; नागरिकत्व किंवा अधिवासाचा पुरावा नाही.",
+        "UIDAI ने ऑगस्ट 2009 मध्ये कामकाज सुरू केले; पहिला संच 29 सप्टेंबर 2010 रोजी टेंभली येथे जारी झाला; UIDAI ला 12 जुलै 2016 रोजी वैधानिक दर्जा मिळाला.",
+        "नोंदणीतील लोकसंख्याशास्त्रीय व जैवमितीय माहिती आणि मंत्रालयाचे प्रशासकीय स्वरूप स्पष्ट केले.",
+        "आधार सेवांशी जोडण्याबाबतचे व्यापक/सर्वसमावेशक दावे कायदेशीर अटींनुसार मर्यादित केले."
+      ],
+      "source_urls": [
+        "https://uidai.gov.in/en/aadhaar-act",
+        "https://uidai.gov.in/en/about-uidai",
+        "https://mndc.uidai.gov.in/images/LR_Aadhaar_Handbook_2026.pdf",
+        "https://uidai.gov.in/images/loksabha/qstn_260.pdf",
+        "https://uidai.gov.in/en/aadhaar-enrolment"
+      ],
+      "index_inspected": true,
+      "index_link_validation": "pending: 30 static curated links were enumerated, but individual frontmatter checks were not completed in this run",
+      "next_index": 1,
+      "next_file": "content/aamir-khan.md",
+      "cycle": 4
     }
   ],
   "total_articles": 1269,
@@ -4737,8 +4765,8 @@
     "lonar-crater.md / lonar-lake.md: दोन्ही स्वतंत्र पूर्ण लेखांचे शीर्षक व H1 'लोणार सरोवर' एकच असून build.js च्या articleRedirects यादीत कोणताही slug नोंदलेला नाही; एकाच शीर्षकाची दोन पाने तयार होतात. कोणती आवृत्ती ठेवायची हे मानवी निर्णयावर ठेवले आहे.",
     "content/parliament-of-india.md / content/indian-parliament.md: दोन्ही स्वतंत्र लेखांचे शीर्षक व H1 'भारतीय संसद' एकच असून विषयही एकच आहे; build.js च्या articleRedirects यादीत यापैकी कोणताही slug नाही, त्यामुळे साइटवर एकाच शीर्षकाची दोन पाने तयार होतात. कोणती आवृत्ती ठेवायची हे ठरवणे आवश्यक."
   ],
-  "next_file": "content/aadhaar.md",
-  "last_verified_main": "3502f8274bccd3464c3ef7420927c3133f781f17",
+  "next_file": "content/aamir-khan.md",
+  "last_verified_main": "60936ff306ff64f7b94ec7698ea7adaab9a429ec",
   "index_note": "content/index.md मध्ये १५ निवडक नदी-लेखांच्या स्थिर लिंक आहेत; त्या सर्व वैध व अद्वितीय आहेत. build.js collectArticleTitles() content/ मधील सर्व article Markdown फाइल्स शोधतो आणि appendMissingHomepageArticles() द्वारे सर्व प्रकाशित लेखांची A-Z यादी व एकूण संख्या तयार करतो. त्यामुळे १,२१४ लेखांची यादी homepage build मध्ये गतिशीलपणे समाविष्ट होते; १,१९९ लेख content/index.md च्या निवडक लिंक विभागात स्थिरपणे नाहीत.",
   "last_checkpoint_commit": "bfd5eff2fbde1bb5f2c630d78f1a1b36f627ea17",
   "last_run_date": "2026-12-23",
@@ -4912,7 +4940,8 @@
     "content/zaheer-khan.md",
     "content/zakir-hussain.md",
     "content/zambia.md",
-    "content/zimbabwe.md"
+    "content/zimbabwe.md",
+    "content/aadhaar.md"
   ],
   "updated_files": [
     "content/virat-kohli.md",
@@ -4921,7 +4950,8 @@
     "content/tamasha.md",
     "content/thanjavur.md",
     "content/tipu-sultan.md",
-    "content/tuberculosis.md"
+    "content/tuberculosis.md",
+    "content/aadhaar.md"
   ],
   "verified_no_change": [
     "content/sudhakarrao-naik.md",
@@ -5146,7 +5176,7 @@
     }
   ],
   "coverage_reconciliation_required": true,
-  "explicitly_tracked_unique_files": 201,
+  "explicitly_tracked_unique_files": 170,
   "top_level_status_tracked_files": 66,
   "coverage_reconciliation_runs": [
     {
