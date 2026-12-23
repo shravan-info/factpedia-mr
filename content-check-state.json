@@ -4621,7 +4621,8 @@
       "new_articles_added": 0,
       "next_index": 0,
       "next_cycle": 4,
-      "build_run": false
+      "build_run": false,
+      "content_commit": "bfd5eff2fbde1bb5f2c630d78f1a1b36f627ea17"
     }
   ],
   "total_articles": 1269,
@@ -4739,7 +4740,7 @@
   "next_file": "content/aadhaar.md",
   "last_verified_main": "3502f8274bccd3464c3ef7420927c3133f781f17",
   "index_note": "content/index.md मध्ये १५ निवडक नदी-लेखांच्या स्थिर लिंक आहेत; त्या सर्व वैध व अद्वितीय आहेत. build.js collectArticleTitles() content/ मधील सर्व article Markdown फाइल्स शोधतो आणि appendMissingHomepageArticles() द्वारे सर्व प्रकाशित लेखांची A-Z यादी व एकूण संख्या तयार करतो. त्यामुळे १,२१४ लेखांची यादी homepage build मध्ये गतिशीलपणे समाविष्ट होते; १,१९९ लेख content/index.md च्या निवडक लिंक विभागात स्थिरपणे नाहीत.",
-  "last_checkpoint_commit": "6dd09153f98bb20c37ded5dd319c547aba566514",
+  "last_checkpoint_commit": "bfd5eff2fbde1bb5f2c630d78f1a1b36f627ea17",
   "last_run_date": "2026-12-23",
   "last_updated": "2026-12-23",
   "reviewed_files": [
