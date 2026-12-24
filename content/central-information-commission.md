@@ -43,4 +43,4 @@ description: माहितीचा अधिकार अधिनियम�
 5. [भारताचे संविधान](https://legislative.gov.in/constitution-of-india/)
 6. [माहितीचा अधिकार पोर्टल](https://rtionline.gov.in/)
 
-*शेवटचे संपादन: २१ डिसेंबर २०२६*
+*शेवटचे संपादन: २४ डिसेंबर २०२६*
