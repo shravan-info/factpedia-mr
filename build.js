@@ -20,7 +20,24 @@ const homepageTemplate = fs.existsSync(homepageTemplatePath)
 const urls = [];
 const siteUrl = "https://factpedia-mr.pages.dev";
 // Keep legacy country-name URLs available through permanent redirects, not duplicate article pages.
-const articleRedirects = new Map([["turkey", "turkiye"], ["uae", "united-arab-emirates"], ["hatkanangale-taluka", "hatkanangle-taluka"], ["khed-taluka", "khed-pune-taluka"], ["malkapur-taluka", "malkapur-buldhana-taluka"]]);
+// Duplicate-topic articles (two slugs, one title) also 301 to the fuller article so they stop competing.
+const articleRedirects = new Map([
+  ["turkey", "turkiye"],
+  ["uae", "united-arab-emirates"],
+  ["hatkanangale-taluka", "hatkanangle-taluka"],
+  ["khed-taluka", "khed-pune-taluka"],
+  ["malkapur-taluka", "malkapur-buldhana-taluka"],
+  ["aryabhata-astronomer", "aryabhata"],
+  ["bhabha-atomic-research-centre", "barc"],
+  ["gudhi-padwa", "gudi-padwa"],
+  ["indian-institute-of-science", "iisc-bengaluru"],
+  ["parliament-of-india", "indian-parliament"],
+  ["lonar-lake", "lonar-crater"],
+  ["melghat-tiger-reserve", "melghat"],
+  ["shahu-maharaj", "rajarshi-shahu-maharaj"],
+  ["tadoba", "tadoba-tiger-reserve"],
+  ["tadoba-andhari-tiger-reserve", "tadoba-tiger-reserve"]
+]);
 
 function cleanMetaDescription(value) {
   return String(value || "")
@@ -30,6 +47,15 @@ function cleanMetaDescription(value) {
     .replace(/[*_~>#|]/g, " ")
     .replace(/\s+/g, " ")
     .trim();
+}
+// Meta descriptions are capped at ~160 characters; cut at a word boundary instead of mid-word.
+function truncateMetaDescription(value, limit = 160) {
+  const chars = Array.from(String(value || ""));
+  if (chars.length <= limit) return chars.join("");
+  const head = chars.slice(0, limit - 1).join("");
+  const lastSpace = head.lastIndexOf(" ");
+  const base = lastSpace > limit * 0.6 ? head.slice(0, lastSpace) : head;
+  return base.replace(/[\s,;:।\-–—]+$/u, "") + "…";
 }
 function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, (char) => ({
@@ -85,7 +111,7 @@ function ensureSingleH1(html, title) {
     : normalized;
 }
 
-function createStructuredData({ title, description, pageUrl, isHomePage, wordCount = 0, dateModified = "" }) {
+function createStructuredData({ title, description, pageUrl, isHomePage, wordCount = 0, dateModified = "", datePublished = "" }) {
   const organizationId = siteUrl + "/#organization";
   const websiteId = siteUrl + "/#website";
   const pageId = pageUrl + "#webpage";
@@ -95,7 +121,11 @@ function createStructuredData({ title, description, pageUrl, isHomePage, wordCou
       "@type": "Organization",
       "@id": organizationId,
       "name": "Factpedia",
-      "url": siteUrl + "/"
+      "url": siteUrl + "/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": siteUrl + "/icon-512.svg"
+      }
     },
     {
       "@type": "WebSite",
@@ -135,7 +165,9 @@ function createStructuredData({ title, description, pageUrl, isHomePage, wordCou
         "author": { "@id": organizationId },
         "publisher": { "@id": organizationId },
         "wordCount": wordCount,
+        "datePublished": datePublished || undefined,
         "dateModified": dateModified || undefined,
+        "image": siteUrl + "/og-image.png",
         "isAccessibleForFree": true,
         "copyrightHolder": { "@id": organizationId }
       },
@@ -206,6 +238,26 @@ function collectContentLastmodDates() {
   return dates;
 }
 const contentLastmodDates = collectContentLastmodDates();
+// First Git commit date per content file, used as Article datePublished.
+function collectContentFirstDates() {
+  const dates = new Map();
+  try {
+    const log = execFileSync("git", ["log", "--format=--DATE--%cs", "--name-only", "--", contentDir], { encoding: "utf8" });
+    let currentDate = "";
+    for (const line of log.split(/\r?\n/)) {
+      if (line.startsWith("--DATE--")) {
+        currentDate = line.slice("--DATE--".length).trim();
+      } else if (currentDate && line.trim()) {
+        // git log is newest first, so the last write for a file is its first commit.
+        dates.set(line.trim().replace(/\\/g, "/"), currentDate);
+      }
+    }
+  } catch (error) {
+    console.warn("Could not read Git history for Article datePublished values:", error.message);
+  }
+  return dates;
+}
+const contentFirstDates = collectContentFirstDates();
 const sitemapEntries = [];
 
 const articleTitles = collectArticleTitles(contentDir).sort((a, b) => b.title.length - a.title.length);
@@ -409,7 +461,7 @@ function processDir(dir, currentSlug = "") {
         const firstSentences = descriptionSource.match(/^.{1,320}?(?:[।.!?](?:\s|$)|$)/u)?.[0] || descriptionSource;
         description = firstSentences || "Factpedia वर " + title + " या विषयाची मराठीत माहिती वाचा.";
       }
-      description = Array.from(cleanMetaDescription(description)).slice(0, 160).join("");
+      description = truncateMetaDescription(cleanMetaDescription(description));
 
       const isHomePage = slugName === "index" && !currentSlug;
       const pagePath = isHomePage
@@ -444,7 +496,8 @@ function processDir(dir, currentSlug = "") {
         pageUrl,
         isHomePage,
         wordCount: isHomePage ? 0 : plainSearchText(markdownBody).split(/\s+/).filter(Boolean).length,
-        dateModified: sitemapEntries[sitemapEntries.length - 1]?.lastmod || ""
+        dateModified: sitemapEntries[sitemapEntries.length - 1]?.lastmod || "",
+        datePublished: contentFirstDates.get(path.relative(".", fullPath).split(path.sep).join("/")) || ""
       });
 
       const selectedTemplate = isHomePage ? homepageTemplate : template;
@@ -544,6 +597,31 @@ if (fs.existsSync("./public/og-image.svg")) {
   await sharp("./public/og-image.svg").resize(1200, 630, { fit: "cover" }).png({ compressionLevel: 9 }).toFile(path.join(distDir, "og-image.png"));
   console.log("1200x630 social sharing image generated: og-image.png");
 }
+
+// Plain-text guide for AI crawlers and answer engines (llms.txt).
+const llmsTxt = [
+  "# Factpedia – मराठी ज्ञानकोश",
+  "",
+  "> Factpedia is a free Marathi-language encyclopedia (Marathi Encyclopedia) with reference-based articles on history, geography, science, technology, India, Maharashtra and the world.",
+  "",
+  "Language: Marathi (mr-IN)",
+  "Site: " + siteUrl + "/",
+  "Sitemap: " + siteUrl + "/sitemap.xml",
+  "Articles: " + articleTitles.length,
+  "",
+  "## Key pages",
+  "- [मुख्यपृष्ठ](" + siteUrl + "/)",
+  ...["bharat", "maharashtra", "bharatacha-bhugol", "indian-parliament", "constitution-of-india", "chhatrapati-shivaji-maharaj", "isro", "chandrayaan-3", "artificial-intelligence", "solar-system", "ajanta-caves", "godavari-river"]
+    .map(slug => articleTitles.find(item => item.slug === slug))
+    .filter(Boolean)
+    .map(item => "- [" + item.title + "](" + siteUrl + "/" + item.slug + "/)"),
+  "",
+  "## All articles",
+  ...[...articleTitles].sort((a, b) => a.title.localeCompare(b.title, "mr")).map(item => "- [" + item.title + "](" + siteUrl + "/" + item.slug + "/)"),
+  ""
+].join("\n");
+fs.writeFileSync(path.join(distDir, "llms.txt"), llmsTxt);
+console.log("llms.txt generated with " + articleTitles.length + " articles.");
 
 const redirectRules = [...articleRedirects].flatMap(([from, to]) => [
   `/${from} /${to}/ 301`,
