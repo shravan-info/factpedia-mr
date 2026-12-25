@@ -88,3 +88,14 @@ body.fp-home,body.fp-article{background:var(--fp-paper);color:var(--fp-ink)}
 .fp-home .fp-brand-hero{margin:0 0 24px;line-height:1.2}
 .fp-home .fp-home-hero::before,.fp-home .fp-home-hero::after{display:none!important}
 @media(max-width:700px){.fp-home .fp-brand-hero{margin-bottom:22px}}
+
+/* Fixed-screen homepage; article pages remain readable */
+.fp-home .fp-home-hero .fp-brand-hero{margin:0!important;padding:0!important;line-height:1.2!important}
+.fp-home .fp-home-hero .fp-search-box{margin-top:28px!important}
+.fp-home{height:100vh;height:100dvh;min-height:0;overflow:hidden;display:flex;flex-direction:column}
+.fp-home .fp-topbar{flex:0 0 auto}
+.fp-home .fp-page-wrap{flex:1;min-height:0;display:flex;flex-direction:column;overflow:hidden;padding-bottom:0}
+.fp-home .fp-home-hero{flex:0 0 auto}
+.fp-home #fpHomeSearchResults{min-height:0;overflow-y:auto;overscroll-behavior:contain;flex:0 1 auto}
+.fp-home .fp-footer{display:none}
+@media(max-width:700px){.fp-home .fp-home-hero .fp-search-box{margin-top:24px!important}}
