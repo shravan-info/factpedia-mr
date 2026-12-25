@@ -83,3 +83,8 @@ body.fp-home,body.fp-article{background:var(--fp-paper);color:var(--fp-ink)}
  .fp-article .fp-page-wrap{padding:0 16px 24px}
  #mainContent>h1{font-size:32px;line-height:1.3}
 }
+
+/* Homepage title and search spacing */
+.fp-home .fp-brand-hero{margin:0 0 24px;line-height:1.2}
+.fp-home .fp-home-hero::before,.fp-home .fp-home-hero::after{display:none!important}
+@media(max-width:700px){.fp-home .fp-brand-hero{margin-bottom:22px}}
