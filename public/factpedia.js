@@ -207,7 +207,7 @@
     });
     results.sort((a, b) => b.score - a.score ||
       String(a.doc.title).localeCompare(String(b.doc.title), "mr"));
-    return results.slice(0, 8);
+    return results;
   }
 
   function makeElement(tag, className, text) {
@@ -279,7 +279,7 @@
     container.append(card);
   }
 
-  function renderResults(input, query) {
+  function renderResults(input, query, page = 1) {
     const selector = input.dataset.fpResults;
     const container = selector ? $(selector) : null;
     if (!container) return;
@@ -299,15 +299,19 @@
       container.append(makeElement("p", "fp-search-empty", "या शब्दासाठी लेख सापडला नाही. दुसरा शब्द वापरून पाहा."));
       return;
     }
+    const pageSize = 10;
+    const pages = Math.ceil(results.length / pageSize);
+    page = Math.max(1, Math.min(page, pages));
+    const visible = results.slice((page - 1) * pageSize, page * pageSize);
     const meta = makeElement("div", "fp-search-meta",
       "“" + cleanQuery + "” साठी " + results.length + " संबंधित लेख");
     container.append(meta);
-    renderOverview(container, results, cleanQuery);
+
     const list = makeElement("div", "fp-search-list");
-    results.forEach((result, index) => {
+    visible.forEach((result, index) => {
       const link = makeElement("a", "fp-search-result");
       link.href = result.doc.url;
-      const number = makeElement("span", "fp-result-number", String(index + 1).padStart(2, "0"));
+      const number = makeElement("span", "fp-result-number", String((page - 1) * pageSize + index + 1).padStart(2, "0"));
       const copy = makeElement("span", "fp-result-copy");
       copy.append(makeElement("strong", "", result.doc.title));
       copy.append(makeElement("span", "", result.doc.description || "Factpedia वरील माहितीपूर्ण लेख वाचा."));
@@ -316,6 +320,23 @@
       list.append(link);
     });
     container.append(list);
+    if (pages > 1) {
+      const pager = makeElement("nav", "fp-pagination");
+      pager.setAttribute("aria-label", "शोध परिणामांची पाने");
+      const add = (label, target, disabled) => {
+        const button = makeElement("button", "", label);
+        button.type = "button"; button.disabled = disabled;
+        button.addEventListener("click", () => {
+          renderResults(input, input.value, target);
+          container.scrollIntoView({block: "start", behavior: "auto"});
+        });
+        pager.append(button);
+      };
+      add("← मागील", page - 1, page === 1);
+      pager.append(makeElement("span", "", page + " / " + pages));
+      add("पुढील →", page + 1, page === pages);
+      container.append(pager);
+    }
   }
 
   const searchInputs = $$("[data-fp-search]");
