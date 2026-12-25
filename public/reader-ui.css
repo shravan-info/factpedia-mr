@@ -1,0 +1,53 @@
+/* Factpedia mobile encyclopedia reader */
+:root{--fp-blue:#3366cc;--fp-paper:#fff;--fp-paper-2:#f5f6f7;--fp-ink:#202122;--fp-muted:#54595d;--fp-line:#d8dce1;--fp-tint:#eaf2ff;--fp-shadow:none}
+html.dark{--fp-blue:#8ab4ff;--fp-paper:#101112;--fp-paper-2:#202122;--fp-ink:#f1f2f3;--fp-muted:#b6bbc3;--fp-line:#34373b;--fp-tint:#19263a;--fp-shadow:none}
+body.fp-home,body.fp-article{background:var(--fp-paper);color:var(--fp-ink)}
+.fp-topbar{background:var(--fp-paper);border-bottom:1px solid var(--fp-line);box-shadow:none;backdrop-filter:none}
+.fp-header-inner{max-width:960px;height:60px}
+.fp-brand{color:var(--fp-ink);font-weight:700;letter-spacing:-.035em}
+.fp-brand small{display:none}
+.fp-icon-button,.fp-install-button{background:transparent;border:0;box-shadow:none;color:var(--fp-ink)}
+.fp-page-wrap{max-width:960px;margin:0 auto}
+.fp-home-hero{background:var(--fp-paper);border:0;box-shadow:none;padding:0;max-width:720px;margin:clamp(48px,12vh,130px) auto 20px}
+.fp-brand-hero{font-family:Georgia,'Noto Serif Devanagari',serif;font-size:clamp(44px,10vw,76px);font-weight:500;letter-spacing:-.045em;gap:0}
+.fp-brand-hero button{display:none}
+.fp-search-box{background:var(--fp-paper-2);border:1px solid var(--fp-line);border-radius:28px;box-shadow:none;min-height:50px;padding:5px 12px;gap:10px}
+.fp-search-box input{background:transparent;color:var(--fp-ink);font-size:16px}
+.fp-search-submit{background:transparent;color:var(--fp-blue);box-shadow:none;width:36px;height:36px;flex-basis:36px}
+.fp-home-stat{color:var(--fp-muted);font-size:13px;margin-top:14px}
+.fp-home-stat strong{color:var(--fp-muted);font-size:13px}
+.fp-home .fp-footer{display:none}
+.fp-home #mainContent[hidden]{display:none!important}
+.fp-search-results{scroll-margin-top:70px}
+.fp-search-result{background:var(--fp-paper);border:0;border-bottom:1px solid var(--fp-line);border-radius:0;box-shadow:none;padding:14px 4px;gap:10px}
+.fp-result-copy strong{font-size:17px;color:var(--fp-blue);font-weight:600}
+.fp-result-copy>span{font-size:14px;color:var(--fp-muted);line-height:1.55}
+.fp-result-number{color:var(--fp-muted);background:transparent}
+.fp-pagination{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:20px 0;color:var(--fp-muted);font-size:14px}
+.fp-pagination button{border:1px solid var(--fp-line);background:var(--fp-paper-2);color:var(--fp-blue);border-radius:22px;padding:10px 16px;font:inherit;cursor:pointer}
+.fp-pagination button:disabled{opacity:.4;cursor:default}
+.fp-reader-layout{display:block;width:min(100%,800px);margin:0 auto}
+.fp-article-body{padding:24px 0;border:0;border-radius:0;box-shadow:none;background:var(--fp-paper)}
+#mainContent>h1{font-family:Georgia,'Noto Serif Devanagari',serif;font-weight:600;font-size:clamp(32px,6vw,48px);line-height:1.3;border-bottom:1px solid var(--fp-line);padding-bottom:10px;margin:0 0 10px;color:var(--fp-ink)}
+#mainContent h2,#mainContent h3{font-family:Georgia,'Noto Serif Devanagari',serif;color:var(--fp-ink);font-weight:600}
+#mainContent h2{border-bottom:1px solid var(--fp-line);padding-bottom:6px}
+#mainContent p,#mainContent li{font-size:calc(17px * var(--fp-font-scale,1));line-height:1.75;color:var(--fp-ink)}
+#mainContent a{color:var(--fp-blue)}
+#mainContent .article-image{border:0;border-radius:0;background:transparent;padding:0;margin:12px 0}
+#mainContent .article-image img{border-radius:0;max-height:420px;width:100%;object-fit:cover}
+.fp-article .fp-footer{border-top:1px solid var(--fp-line)}
+@media(max-width:700px){
+ .fp-header-inner{height:54px;padding:0 12px}
+ .fp-page-wrap{padding:0 16px 24px}
+ .fp-home-hero{margin:clamp(36px,9vh,90px) auto 16px;padding:0;border-radius:0}
+ .fp-brand-hero{font-size:48px}
+ .fp-search-box{min-height:48px}
+ .fp-article-body{padding:16px 0}
+ .fp-article .fp-reader-layout{margin-top:0}
+ .fp-search-dialog{border-radius:0;max-height:100dvh;height:100%;width:100%;border:0}
+ .fp-search-overlay{padding:0;align-items:stretch}
+ .fp-search-result{padding:13px 2px}
+ .fp-result-copy strong{font-size:16px}
+ .fp-result-copy>span{font-size:13px}
+ #mainContent p,#mainContent li{font-size:calc(16px * var(--fp-font-scale,1));line-height:1.75}
+}
