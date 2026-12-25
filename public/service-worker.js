@@ -1,6 +1,6 @@
-const CACHE_NAME = "factpedia-pwa-v8";
+const CACHE_NAME = "factpedia-pwa-v10";
 const OFFLINE_URL = "/offline.html";
-const PRECACHE_URLS = ["/", OFFLINE_URL, "/search-index.json", "/favicon.svg", "/factpedia-v3.css", "/reader-ui.css", "/factpedia.js", "/icon-192.svg", "/manifest.webmanifest"];
+const PRECACHE_URLS = ["/", OFFLINE_URL, "/search-index.json", "/favicon.svg", "/factpedia-v3.css?v=10", "/reader-ui.css?v=10", "/factpedia.js?v=10", "/icon-192.svg", "/manifest.webmanifest"];
 
 self.addEventListener("install", event => {
   event.waitUntil(
@@ -49,6 +49,10 @@ self.addEventListener("fetch", event => {
       .then(response => updateCache(request, response))
       .catch(() => null);
 
+    if (isNavigation) {
+      const fresh = await refresh;
+      return fresh || cached || (await caches.match(OFFLINE_URL)) || Response.error();
+    }
     if (cached) {
       event.waitUntil(refresh);
       return cached;
