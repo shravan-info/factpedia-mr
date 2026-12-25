@@ -66,4 +66,4 @@ description: ख्रिस्तोफर कोलंबस याचा १�
 4. [ब्रिटानिका — कोलंबसचे प्रवास](https://www.britannica.com/biography/Christopher-Columbus/Voyages-and-discoveries)
 ---
 
-*शेवटचे संपादन: १८ डिसेंबर २०२६*
+*शेवटचे संपादन: २५ डिसेंबर २०२६*

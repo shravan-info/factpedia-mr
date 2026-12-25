@@ -76,4 +76,4 @@ description: वेरूळ येथील बौद्ध, हिंदू �
 2. [Archaeological Survey of India](https://asi.nic.in/)
 3. [Maharashtra Tourism](https://maharashtratourism.gov.in/)
 
-*शेवटचे संपादन: १९ डिसेंबर २०२६*
+*शेवटचे संपादन: २५ डिसेंबर २०२६*

@@ -44,4 +44,4 @@ description: भारतीय वित्त आयोगाची घटन�
 5. [India Code](https://www.indiacode.nic.in/)
 6. [पंचायती राज मंत्रालय](https://panchayat.gov.in/)
 
-*शेवटचे संपादन: २१ डिसेंबर २०२६*
+*शेवटचे संपादन: २५ डिसेंबर २०२६*
