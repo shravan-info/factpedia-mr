@@ -51,3 +51,35 @@ body.fp-home,body.fp-article{background:var(--fp-paper);color:var(--fp-ink)}
  .fp-result-copy>span{font-size:13px}
  #mainContent p,#mainContent li{font-size:calc(16px * var(--fp-font-scale,1));line-height:1.75}
 }
+
+/* Flat encyclopedia layout: no decorative hero or floating cards */
+.fp-home-hero:before,.fp-home-hero:after{content:none!important}
+.fp-topbar{position:sticky;top:0}
+.fp-header-inner{justify-content:space-between}
+.fp-search-submit svg{color:var(--fp-blue);width:22px;height:22px}
+.fp-search-submit:hover{transform:none}
+.fp-search-box:focus-within{box-shadow:none;transform:none}
+.fp-home-hero{overflow:visible}
+.fp-home .fp-brand-hero{display:block}
+.fp-home .fp-search-results:not(.is-active){display:none}
+.fp-home .fp-search-results{max-width:720px}
+.fp-home .fp-home-stat{gap:5px}
+.fp-header-actions{gap:4px}
+.fp-icon-button,.fp-install-button{border-radius:50%;width:42px;height:42px;padding:0}
+.fp-icon-button:hover{transform:none;background:var(--fp-paper-2)}
+.fp-search-result:hover{background:var(--fp-paper-2);text-decoration:none}
+.fp-search-result .fp-result-arrow{display:none}
+.fp-search-result .fp-result-number{font-size:13px}
+.fp-article-body{box-shadow:none}
+@media(max-width:700px){
+ .fp-header-inner{padding:0 14px;height:56px}
+ .fp-brand img{width:32px;height:32px}
+ .fp-brand{font-size:20px}
+ .fp-home-hero{margin:clamp(48px,14vh,130px) auto 18px}
+ .fp-search-box{width:100%;min-height:48px}
+ .fp-home .fp-search-results{margin:18px auto 0}
+ .fp-home .fp-search-result{padding:14px 2px}
+ .fp-home .fp-brand-hero{font-size:46px}
+ .fp-article .fp-page-wrap{padding:0 16px 24px}
+ #mainContent>h1{font-size:32px;line-height:1.3}
+}
