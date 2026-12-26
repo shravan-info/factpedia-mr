@@ -39,11 +39,11 @@ description: लांजा तालुक्याचे स्थान, भ
 
 ## संदर्भ
 
-1. [रत्नागिरी जिल्हा प्रशासन — अधिकृत संकेतस्थळ](https://ratnagiri.gov.in/)
-2. [रत्नागिरी जिल्हा प्रशासन — तालुक्यांची यादी](https://ratnagiri.gov.in/%E0%A4%A4%E0%A4%BE%E0%A4%B2%E0%A5%81%E0%A4%95%E0%A5%87/)
-3. [महाराष्ट्र शासन — महाभूमी तालुका व गाव निर्देशिका](https://mahavillages.mahabhumi.gov.in/all_list.php)
-4. [भारताची जनगणना — २०११](https://censusindia.gov.in/)
+1. [रत्नागिरी जिल्हा प्रशासन — तालुक्यांची अधिकृत यादी](https://ratnagiri.gov.in/%E0%A4%A4%E0%A4%BE%E0%A4%B2%E0%A5%81%E0%A4%95%E0%A5%87/)
+2. [रत्नागिरी जिल्हा प्रशासन — प्रशासकीय रचना व महसूल तालुके](https://ratnagiri.gov.in/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%95%E0%A5%80%E0%A4%AF-%E0%A4%B8%E0%A5%87%E0%A4%9F%E0%A4%85%E0%A4%AA/)
+3. [भारताची जनगणना २०११ — रत्नागिरी जिल्हा जनगणना हस्तपुस्तिका, भाग ब](https://censusindia.gov.in/nada/index.php/catalog/825)
+4. [महाराष्ट्र शासन — जिल्हा सामाजिक व आर्थिक समालोचन २०१८, रत्नागिरी](https://des2.mahaonline.gov.in/files/publication/dsa_Ratnagiri_2018.pdf)
 
 ---
 
-*शेवटचे संपादन: २० डिसेंबर २०२६*
+*शेवटचे संपादन: २६ डिसेंबर २०२६*
