@@ -263,8 +263,7 @@ const sitemapEntries = [];
 const articleTitles = collectArticleTitles(contentDir).sort((a, b) => b.title.length - a.title.length);
 function appendMissingHomepageArticles(markdown) {
   const intro = markdown.split(/^##\s+निवडक लेख\s*$/m)[0].replace(/\n+$/, "");
-  const marathiCount = new Intl.NumberFormat("en-IN").format(articleTitles.length)
-    .replace(/[0-9]/g, digit => "०१२३४५६७८९"[Number(digit)]);
+  const marathiCount = "__FACTPEDIA_PUBLISHED_COUNT__";
   const count = '<div class="article-count" aria-label="Factpedia वरील एकूण प्रकाशित लेख"><span>एकूण प्रकाशित लेख</span><strong>' + marathiCount + '</strong></div>';
   const featuredSlugs = [
     "bharat", "maharashtra", "bharatacha-bhugol", "artificial-intelligence",
@@ -428,9 +427,7 @@ function processDir(dir, currentSlug = "") {
     } else if (entry.name.endsWith(".md")) {
       let rawText = fs.readFileSync(fullPath, "utf-8");
       const slugName = entry.name.replace(".md", "");
-      if (slugName.endsWith("-taluka")) {
-        rawText = rawText.replace(/(?<!डॉ)([\u0900-\u097F])\.(?=\s|$)/g, "$1।");
-      }
+
 
       let title = "";
       let description = "";
@@ -450,6 +447,9 @@ function processDir(dir, currentSlug = "") {
         }
       }
 
+      // Use the requested full stop in all published article text.
+      if (slugName !== "index") markdownBody = markdownBody.replace(/।/g, ".");
+
       const sourceHeading = markdownBody.match(/^#\s+(.+)$/m)?.[1]?.trim();
       const fallbackSlugTitle = slugName.replace(/[-_]+/g, " ").replace(/\b\w/g, letter => letter.toUpperCase());
       title = title || sourceHeading || (slugName === "index" ? "Factpedia - मुक्त ज्ञानकोश" : fallbackSlugTitle);
@@ -461,7 +461,7 @@ function processDir(dir, currentSlug = "") {
         const firstSentences = descriptionSource.match(/^.{1,320}?(?:[।.!?](?:\s|$)|$)/u)?.[0] || descriptionSource;
         description = firstSentences || "Factpedia वर " + title + " या विषयाची मराठीत माहिती वाचा.";
       }
-      description = truncateMetaDescription(cleanMetaDescription(description));
+      description = truncateMetaDescription(cleanMetaDescription(description)).replace(/।/g, ".");
 
       const isHomePage = slugName === "index" && !currentSlug;
       const pagePath = isHomePage
@@ -507,7 +507,7 @@ function processDir(dir, currentSlug = "") {
         .replaceAll("{{canonical}}", pageUrl)
         .replaceAll("{{og_type}}", isHomePage ? "website" : "article")
         .replaceAll("{{twitter_card}}", "summary_large_image")
-        .replaceAll("{{article_count}}", new Intl.NumberFormat("en-IN").format(articleTitles.length).replace(/[0-9]/g, digit => "०१२३४५६७८९"[Number(digit)]))
+        .replaceAll("{{article_count}}", "__FACTPEDIA_PUBLISHED_COUNT__")
         .replaceAll("{{schema}}", structuredData)
         .replaceAll("{{content}}", htmlContent);
 
@@ -535,6 +535,14 @@ fs.writeFileSync(
   path.join(distDir, "search-index.json"),
   JSON.stringify(searchDocuments)
 );
+// Count only articles actually generated, excluding homepage and redirects.
+const publishedCount = new Intl.NumberFormat("en-IN").format(searchDocuments.length)
+  .replace(/[0-9]/g, digit => "०१२३४५६७८९"[Number(digit)]);
+const homeOutput = path.join(distDir, "index.html");
+if (fs.existsSync(homeOutput)) {
+  const homeHtml = fs.readFileSync(homeOutput, "utf-8");
+  fs.writeFileSync(homeOutput, homeHtml.replaceAll("__FACTPEDIA_PUBLISHED_COUNT__", publishedCount));
+}
 console.log(`Search index generated with ${searchDocuments.length} articles.`);
 
 
