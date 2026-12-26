@@ -57,4 +57,4 @@ description: एच. डी. देवेगौडा हे कर्नाट�
 4. [Government of Karnataka](https://www.karnataka.gov.in/)
 
 ---
-*शेवटचे संपादन: १९ डिसेंबर २०२६*
+*शेवटचे संपादन: २६ डिसेंबर २०२६*

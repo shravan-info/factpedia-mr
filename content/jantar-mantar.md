@@ -91,4 +91,4 @@ description: सवाई जयसिंग यांनी उभारले�
 3. [Cambridge — Astronomical efforts of Sawai Jai Singh: A review](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0D9209AE33E92F00255FE4A34A9C19E6/S0252921100106104a.pdf/div-class-title-astronomical-efforts-of-sawai-jai-singh-a-review-div.pdf)
 ---
 
-*शेवटचे संपादन: १९ डिसेंबर २०२६*
+*शेवटचे संपादन: २६ डिसेंबर २०२६*
