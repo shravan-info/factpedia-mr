@@ -1,5 +1,5 @@
 {
-  "next_index": 603,
+  "next_index": 604,
   "cycle": 4,
   "runs": [
     {
@@ -5355,6 +5355,43 @@
       "next_index": 603,
       "next_file": "content/lanja-taluka.md",
       "notes": "चक्र ४ मधील harbhajan-singh.md → lalita-pawar.md हा २०० लेखांचा तुकडा. index.md हे मुख्यपृष्ठ-लेख असल्याने (तळटीप नाही) तुकड्यात मोजलेले नाही आणि तुकडा lalita-pawar.md पर्यंत नेण्यात आला. संरचना, दुवे, तक्ते व तळटीप पातळीवर सर्व २०० तपासले; isro.md व iran.md यांतील तथ्ये २३–२८ डिसेंबर २०२६ च्या स्रोतांनुसार अद्ययावत; सर्व २०० लेखांतील तळटीप तारीख २६ डिसेंबर २०२६ केली. पुढील तुकडा lanja-taluka.md पासून. संपूर्ण build (node build.js) या वातावरणात चालवले नाही."
+    },
+    {
+      "date": "2026-12-26",
+      "cycle": 4,
+      "checked": 2,
+      "reviewed_files": [
+        "content/hardik-pandya.md",
+        "content/lanja-taluka.md"
+      ],
+      "updated_articles": [
+        "content/hardik-pandya.md",
+        "content/lanja-taluka.md"
+      ],
+      "unchanged_articles": [],
+      "title_frontmatter_checks": 2,
+      "internal_links_checked": 1,
+      "broken_internal_links": 0,
+      "references_sections_checked": 2,
+      "index_checked": true,
+      "index_changed": false,
+      "index_static_links": 50,
+      "index_unique_slugs": 50,
+      "index_broken_links": 0,
+      "index_title_frontmatter_checks": 0,
+      "total_articles": 1294,
+      "new_articles_added": 0,
+      "content_commits": [
+        "ba01d4a0f762d1f03a1d6e7b16a3b3f87588b6c8",
+        "377ae6a88d350e204392c0821be0118e49d52793"
+      ],
+      "next_index": 604,
+      "next_file": "content/laos.md",
+      "corrections": [
+        "hardik-pandya.md: corrected the false claim that Hardik Pandya was Player of the Match in the 2024 T20 World Cup final; BCCI records three wickets for Pandya and ICC identifies Virat Kohli as Player of the Match. Replaced generic/Wikipedia references with specific BCCI, IPLT20 and ICC records.",
+        "lanja-taluka.md: replaced generic district/Census landing pages with the Ratnagiri district taluka list, administrative setup, Census 2011 Ratnagiri District Census Handbook catalogue, and Maharashtra Government's Ratnagiri District Social and Economic Review 2018."
+      ],
+      "notes": "Hardik Pandya was listed in the previous 200-file batch, but a fresh primary-source contradiction justified a targeted correction. Lanja Taluka was then reviewed at the saved alphabetical cursor. The complete recursive tree is not truncated and contains 1,294 article Markdown files. content/index.md has 50 unique static links; all 50 target Markdown paths exist. Frontmatter-title reconciliation for those 50 links remains pending. Next alphabetical file: laos.md. No new articles added."
     }
   ],
   "total_articles": 1289,
@@ -5469,10 +5506,10 @@
     "lonar-crater.md / lonar-lake.md: दोन्ही स्वतंत्र पूर्ण लेखांचे शीर्षक व H1 'लोणार सरोवर' एकच असून build.js च्या articleRedirects यादीत कोणताही slug नोंदलेला नाही; एकाच शीर्षकाची दोन पाने तयार होतात. कोणती आवृत्ती ठेवायची हे मानवी निर्णयावर ठेवले आहे.",
     "content/parliament-of-india.md / content/indian-parliament.md: दोन्ही स्वतंत्र लेखांचे शीर्षक व H1 'भारतीय संसद' एकच असून विषयही एकच आहे; build.js च्या articleRedirects यादीत यापैकी कोणताही slug नाही, त्यामुळे साइटवर एकाच शीर्षकाची दोन पाने तयार होतात. कोणती आवृत्ती ठेवायची हे ठरवणे आवश्यक."
   ],
-  "next_file": "content/lanja-taluka.md",
-  "last_verified_main": "ba01d4a0f762d1f03a1d6e7b16a3b3f87588b6c8",
+  "next_file": "content/laos.md",
+  "last_verified_main": "377ae6a88d350e204392c0821be0118e49d52793",
   "index_note": "content/index.md मध्ये १५ निवडक नदी-लेखांच्या स्थिर लिंक आहेत; त्या सर्व वैध व अद्वितीय आहेत. build.js collectArticleTitles() content/ मधील सर्व article Markdown फाइल्स शोधतो आणि appendMissingHomepageArticles() द्वारे सर्व प्रकाशित लेखांची A-Z यादी व एकूण संख्या तयार करतो. त्यामुळे १,२१४ लेखांची यादी homepage build मध्ये गतिशीलपणे समाविष्ट होते; १,१९९ लेख content/index.md च्या निवडक लिंक विभागात स्थिरपणे नाहीत.",
-  "last_checkpoint_commit": "ba01d4a0f762d1f03a1d6e7b16a3b3f87588b6c8",
+  "last_checkpoint_commit": "377ae6a88d350e204392c0821be0118e49d52793",
   "last_run_date": "2026-12-26",
   "last_updated": "2026-12-26",
   "reviewed_files": [
@@ -5645,7 +5682,9 @@
     "content/zakir-hussain.md",
     "content/zambia.md",
     "content/zimbabwe.md",
-    "content/aadhaar.md"
+    "content/aadhaar.md",
+    "content/hardik-pandya.md",
+    "content/lanja-taluka.md"
   ],
   "updated_files": [
     "content/virat-kohli.md",
@@ -5655,7 +5694,9 @@
     "content/thanjavur.md",
     "content/tipu-sultan.md",
     "content/tuberculosis.md",
-    "content/aadhaar.md"
+    "content/aadhaar.md",
+    "content/hardik-pandya.md",
+    "content/lanja-taluka.md"
   ],
   "verified_no_change": [
     "content/sudhakarrao-naik.md",
@@ -5885,7 +5926,7 @@
     }
   ],
   "coverage_reconciliation_required": true,
-  "explicitly_tracked_unique_files": 996,
+  "explicitly_tracked_unique_files": 997,
   "top_level_status_tracked_files": 66,
   "coverage_reconciliation_runs": [
     {
@@ -6021,7 +6062,7 @@
       "explicit": 0
     }
   ],
-  "coverage_note": "महत्त्वाची मर्यादा: जुन्या १३ bulk-run नोंदींमध्ये checked संख्या व सुरुवातीचा/शेवटचा slug आहे, परंतु प्रत्येक तपासलेल्या फाइलचे नाव नाही. काही नोंदींतील range मध्ये असलेल्या लेखांची संख्या checked संख्येशी जुळत नाही. त्यामुळे त्या runs मधील नेमक्या फाइल्स व संपूर्ण repository मधील उर्वरित लेखांची अचूक संख्या सुरक्षितपणे मोजता येत नाही. ३६ run नोंदींमध्ये २११ अद्वितीय फाइलनावे स्पष्टपणे नोंदली आहेत; पुढील audit मध्ये जुने bulk ranges reconcile करणे आवश्यक आहे. next_file हा पुढील alphabetical cursor आहे, त्याआधीचे सर्व लेख तपासले गेले याचा पुरावा नाही. १८ डिसेंबर २०२६: सध्याच्या main tree मध्ये content/index.md वगळता १,२१४ Markdown लेख आहेत. या run मध्ये daund-taluka.md ते deola-taluka.md या सलग १० alphabetical files पूर्ण तपासल्या; सहा अद्ययावत, चार बदलांशिवाय ठेवले. पुढील cursor deulgaon-raja-taluka.md (index 265). जुन्या bulk runs ची फाइलनिहाय reconciliation अद्याप अपूर्ण. १९ डिसेंबर २०२६: content/jasprit-bumrah.md पूर्ण तपासला व अद्ययावत केला. BCCI नुसार वेलिंग्टन पहिली कसोटी १९–२३ नोव्हेंबर २०२६ अनिर्णित; बुमराह यांनी १ बळी घेतला. पुढील cursor content/jawaharlal-nehru.md. या run मध्ये इतर नऊ files चे पूर्ण पुनरावलोकन झालेले नाही. २१ डिसेंबर २०२६: content/puducherry.md पूर्ण वाचून अद्ययावत केला. १९५४ प्रत्यक्ष व १६ ऑगस्ट १९६२ कायदेशीर हस्तांतरण वेगळे केले; १९६३ चा UT Act प्रशासन/विधानमंडळाशी संबंधित असल्याचे स्पष्ट केले; दोन जिल्हे विरुद्ध चार भौगोलिक प्रदेश स्पष्ट केले. content/index.md मधील १५ static links पैकी सर्व १५ संबंधित फाइल्स अस्तित्वात असून frontmatter title उपलब्ध आहे; duplicate/broken static slug नाही. पुढील अचूक alphabetical file slug Git tree listing नसल्याने अद्याप resolve नाही. २३ डिसेंबर २०२६: recursive Git tree मध्ये content/index.md वगळता १,२७४ Markdown लेख आढळले. सर्व run नोंदींतील reviewed_files, updated_articles, unchanged_articles आणि top-level lists मधील अद्वितीय स्पष्ट फाइलनावे ९९६ आहेत. उर्वरित २७८ फाइलनावे audit history मध्ये स्वतंत्रपणे नमूद नाहीत; काही जुन्या bulk ranges मध्ये असू शकतात, म्हणून त्यांना आपोआप unreviewed समजू नये. cycle 4 मध्ये content/aadhaar.md पूर्ण तपासून अद्ययावत केला; पुढील cursor content/aamir-khan.md. content/index.md मधील ३० curated static links ची यादी काढली, पण सर्व ३० target frontmatter ची पडताळणी या run मध्ये पूर्ण झाली नाही. build.js मधील collectArticleTitles() सर्व content Markdown files (index.md वगळून) dynamic homepage listing साठी गोळा करते. २६ डिसेंबर २०२६: GitHub च्या २६ डिसेंबरच्या cycle-4 batch मध्ये hardik-pandya.md reviewed_files मध्ये नोंदलेला असला तरी पुन्हा तपासलेल्या लेखात २०२४ T20 World Cup final चा Player of the Match चुकीने Hardik Pandya दिला होता. BCCI scorecard आणि ICC नोंदींनुसार Hardik ने ३ बळी घेतले; Player of the Match विराट कोहली होते. लेख दुरुस्त करून commit ba01d4a0f762d1f03a1d6e7b16a3b3f87588b6c8 केला. पुढील alphabetical cursor lanja-taluka.md कायम.",
+  "coverage_note": "महत्त्वाची मर्यादा: जुन्या १३ bulk-run नोंदींमध्ये checked संख्या व सुरुवातीचा/शेवटचा slug आहे, परंतु प्रत्येक तपासलेल्या फाइलचे नाव नाही. काही नोंदींतील range मध्ये असलेल्या लेखांची संख्या checked संख्येशी जुळत नाही. त्यामुळे त्या runs मधील नेमक्या फाइल्स व संपूर्ण repository मधील उर्वरित लेखांची अचूक संख्या सुरक्षितपणे मोजता येत नाही. ३६ run नोंदींमध्ये २११ अद्वितीय फाइलनावे स्पष्टपणे नोंदली आहेत; पुढील audit मध्ये जुने bulk ranges reconcile करणे आवश्यक आहे. next_file हा पुढील alphabetical cursor आहे, त्याआधीचे सर्व लेख तपासले गेले याचा पुरावा नाही. १८ डिसेंबर २०२६: सध्याच्या main tree मध्ये content/index.md वगळता १,२१४ Markdown लेख आहेत. या run मध्ये daund-taluka.md ते deola-taluka.md या सलग १० alphabetical files पूर्ण तपासल्या; सहा अद्ययावत, चार बदलांशिवाय ठेवले. पुढील cursor deulgaon-raja-taluka.md (index 265). जुन्या bulk runs ची फाइलनिहाय reconciliation अद्याप अपूर्ण. १९ डिसेंबर २०२६: content/jasprit-bumrah.md पूर्ण तपासला व अद्ययावत केला. BCCI नुसार वेलिंग्टन पहिली कसोटी १९–२३ नोव्हेंबर २०२६ अनिर्णित; बुमराह यांनी १ बळी घेतला. पुढील cursor content/jawaharlal-nehru.md. या run मध्ये इतर नऊ files चे पूर्ण पुनरावलोकन झालेले नाही. २१ डिसेंबर २०२६: content/puducherry.md पूर्ण वाचून अद्ययावत केला. १९५४ प्रत्यक्ष व १६ ऑगस्ट १९६२ कायदेशीर हस्तांतरण वेगळे केले; १९६३ चा UT Act प्रशासन/विधानमंडळाशी संबंधित असल्याचे स्पष्ट केले; दोन जिल्हे विरुद्ध चार भौगोलिक प्रदेश स्पष्ट केले. content/index.md मधील १५ static links पैकी सर्व १५ संबंधित फाइल्स अस्तित्वात असून frontmatter title उपलब्ध आहे; duplicate/broken static slug नाही. पुढील अचूक alphabetical file slug Git tree listing नसल्याने अद्याप resolve नाही. २३ डिसेंबर २०२६: recursive Git tree मध्ये content/index.md वगळता १,२७४ Markdown लेख आढळले. सर्व run नोंदींतील reviewed_files, updated_articles, unchanged_articles आणि top-level lists मधील अद्वितीय स्पष्ट फाइलनावे ९९६ आहेत. उर्वरित २७८ फाइलनावे audit history मध्ये स्वतंत्रपणे नमूद नाहीत; काही जुन्या bulk ranges मध्ये असू शकतात, म्हणून त्यांना आपोआप unreviewed समजू नये. cycle 4 मध्ये content/aadhaar.md पूर्ण तपासून अद्ययावत केला; पुढील cursor content/aamir-khan.md. content/index.md मधील ३० curated static links ची यादी काढली, पण सर्व ३० target frontmatter ची पडताळणी या run मध्ये पूर्ण झाली नाही. build.js मधील collectArticleTitles() सर्व content Markdown files (index.md वगळून) dynamic homepage listing साठी गोळा करते. २६ डिसेंबर २०२६: GitHub च्या २६ डिसेंबरच्या cycle-4 batch मध्ये hardik-pandya.md reviewed_files मध्ये नोंदलेला असला तरी पुन्हा तपासलेल्या लेखात २०२४ T20 World Cup final चा Player of the Match चुकीने Hardik Pandya दिला होता. BCCI scorecard आणि ICC नोंदींनुसार Hardik ने ३ बळी घेतले; Player of the Match विराट कोहली होते. लेख दुरुस्त करून commit ba01d4a0f762d1f03a1d6e7b16a3b3f87588b6c8 केला. पुढील alphabetical cursor lanja-taluka.md कायम. २६ डिसेंबर २०२६: hardik-pandya.md मधील २०२४ T20 World Cup final सामनावीराविषयीचा चुकीचा दावा अधिकृत BCCI scorecard आणि ICC नोंदींवरून दुरुस्त केला; Hardik ने ३ बळी घेतले, विराट कोहली सामनावीर होते. lanja-taluka.md मधील generic संदर्भ बदलून रत्नागिरी जिल्हा प्रशासन, Census 2011 District Census Handbook आणि महाराष्ट्र शासनाच्या District Social and Economic Review 2018 चे विशिष्ट संदर्भ जोडले. Recursive Git tree पूर्ण व non-truncated; content/index.md मधील ५० unique static slugs पैकी सर्व ५० target files अस्तित्वात. या ५० दुव्यांचे frontmatter title matching अद्याप बाकी. पुढील अचूक alphabetical cursor content/laos.md.",
   "human_review_flags": [
     "content/nargis.md: Rajya Sabha biographical book lists Nargis's Padma Shri year as 1959, while the contemporaneous 26 January 1958 Gazette lists her under Padma Shri. The article follows the Gazette; retain the discrepancy as a source-record conflict.",
     "content/nargis.md: birthplace is reported as Calcutta by Akashvani and several biographies, while the National Film Archive catalogue's OCR/text has an ambiguous Allahabad reference. Calcutta retained based on the clearer contemporary/official broadcast source; a primary birth record has not been verified.",
