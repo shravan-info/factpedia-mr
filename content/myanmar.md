@@ -82,4 +82,4 @@ description: म्यानमार हा आग्नेय आशिया�
 7. [UNESCO World Heritage Centre — Bagan](https://whc.unesco.org/en/list/1588/)
 ---
 
-*शेवटचे संपादन: २१ डिसेंबर २०२६*
+*शेवटचे संपादन: २७ डिसेंबर २०२६*

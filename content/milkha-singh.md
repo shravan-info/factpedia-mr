@@ -81,4 +81,4 @@ description: उडता शीख म्हणून प्रसिद्ध 
 8. [India Today — मिल्खा सिंग यांची २०१६ मधील मुलाखत (प्रकाशित १९ जून २०२१)](https://www.indiatoday.in/amp/india-today-insight/story/if-i-am-known-as-the-flying-sikh-all-over-the-world-it-is-because-of-pakistan-and-general-ayub-milkha-singh-1817028-2021-06-19)
 ---
 
-*शेवटचे संपादन: २५ नोव्हेंबर २०२६*
+*शेवटचे संपादन: २७ डिसेंबर २०२६*
