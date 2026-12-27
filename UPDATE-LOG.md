@@ -1,6 +1,6 @@
 # Factpedia (मराठी) — दैनंदिन लेख तपासणी नोंद
 
-एकूण लेख: **१,२८९**. दररोज २०० लेख तपासले जातात; प्रत्येक लेखाच्या तळाशी शेवटच्या तपासणीची तारीख अद्ययावत केली जाते.
+एकूण लेख: **१,०५७**. दररोज २०० लेख तपासले जातात; प्रत्येक लेखाच्या तळाशी शेवटच्या तपासणीची तारीख अद्ययावत केली जाते.
 
 | तारीख | तपासलेले लेख | लेखांची श्रेणी | पुढील क्रमांक |
 |---|---|---|---|
@@ -664,3 +664,17 @@ content/ मध्ये सध्या १,२९५ Markdown फाइल्�
 ### एकूण लेखसंख्या
 
 content/ मध्ये सध्या १,२९५ Markdown फाइल्स आहेत; त्यांतील index.md व ५ redirect slugs (turkey, uae, hatkanangale-taluka, khed-taluka, malkapur-taluka) वगळून प्रकाशित लेख **१,२८९**. या रनमध्ये नवीन लेख जोडलेले नाहीत; नोंद-शीर्षकातील संख्या १,२८९ कायम.
+
+## २७ डिसेंबर २०२६ — कमी दर्जाचे, डुप्लिकेट व तालुका लेख हटवले
+
+Factpedia-mr मधील कमी दर्जाच्या व नको असलेल्या विषयांच्या यादीनुसार एकूण **२३६ लेख** content/ मधून हटवले:
+
+- २०७ तालुका लेख (साचेबद्ध, बहुतेक ३०० शब्दांखाली).
+- १८ डुप्लिकेट लेख — एकच विषय, दोन फाइल्स (उदा. aryabhata-astronomer → aryabhata, gudhi-padwa → gudi-padwa, tadoba → tadoba-tiger-reserve, uae → united-arab-emirates). हटवलेल्या slug साठी build.js मधील articleRedirects मध्ये 301 redirect ठेवले आहे.
+- ११ स्टब लेख (३०० शब्दांखाली) — chalukya-dynasty, rashtrakuta-dynasty, satavahana-dynasty, paithan-city, indian-monsoon, maharashtra-legislature, university-of-mumbai, indian-standard-time, maharashtra-day, deccan-trap, black-soil.
+
+इतर बदल: index.md मधील हटवलेल्या लेखांचे १२ दुवे काढले; constitution-of-india.md व mumbai.md मधील २ तुटलेले दुवे नव्या slug कडे वळवले; build.js मधील englishAliases हटवलेल्या डुप्लिकेट slug कडून राहिलेल्या लेखाकडे हलवले.
+
+### एकूण लेखसंख्या
+
+content/ मध्ये सध्या **१,०५९** Markdown फाइल्स आहेत; त्यांतील index.md व turkey (redirect) वगळून प्रकाशित लेख **१,०५७**. (पूर्वी १,२८९.) होमपेजवरील 'एकूण प्रकाशित लेख' संख्या build मध्ये स्वयंचलितपणे १,०५७ येते.

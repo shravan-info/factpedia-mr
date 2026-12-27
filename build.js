@@ -24,9 +24,6 @@ const siteUrl = "https://factpedia-mr.pages.dev";
 const articleRedirects = new Map([
   ["turkey", "turkiye"],
   ["uae", "united-arab-emirates"],
-  ["hatkanangale-taluka", "hatkanangle-taluka"],
-  ["khed-taluka", "khed-pune-taluka"],
-  ["malkapur-taluka", "malkapur-buldhana-taluka"],
   ["aryabhata-astronomer", "aryabhata"],
   ["bhabha-atomic-research-centre", "barc"],
   ["gudhi-padwa", "gudi-padwa"],
@@ -36,7 +33,14 @@ const articleRedirects = new Map([
   ["melghat-tiger-reserve", "melghat"],
   ["shahu-maharaj", "rajarshi-shahu-maharaj"],
   ["tadoba", "tadoba-tiger-reserve"],
-  ["tadoba-andhari-tiger-reserve", "tadoba-tiger-reserve"]
+  ["tadoba-andhari-tiger-reserve", "tadoba-tiger-reserve"],
+  ["supreme-court-india", "supreme-court-of-india"],
+  ["election-commission-india", "election-commission-of-india"],
+  ["jyotirao-phule", "jyotiba-phule"],
+  ["dhyan-chand", "major-dhyan-chand"],
+  ["chola-empire", "chola-dynasty"],
+  ["indian-space-research-organisation", "isro"],
+  ["reserve-bank-india", "rbi"]
 ]);
 
 function cleanMetaDescription(value) {
@@ -294,6 +298,10 @@ function appendMissingHomepageArticles(markdown) {
 
 const searchDocuments = [];
 const englishAliases = {
+  "jyotiba-phule": ["jotiba phule", "social reformer"],
+  "supreme-court-of-india": ["supreme court", "indian judiciary", "highest court india"],
+  "election-commission-of-india": ["eci", "indian elections", "election commission"],
+  "rbi": ["rbi", "central bank india", "reserve bank of india"],
   "bharat": ["india", "republic of india", "indian country", "south asia"],
   "bharatacha-bhugol": ["india geography", "geography of india", "indian geography", "physical geography of india", "bharat geography"],
   "maharashtra": ["maharashtra state", "western india", "marathi state"],
@@ -315,11 +323,8 @@ const englishAliases = {
   "indian-parliament": ["parliament of india", "lok sabha", "rajya sabha"],
   "indian-railways": ["railways india", "train", "indian railway"],
   "indian-rupee": ["rupee", "inr", "indian currency"],
-  "reserve-bank-india": ["rbi", "central bank india", "reserve bank of india"],
   "indian-independence-movement": ["indian freedom struggle", "freedom movement", "independence"],
   "indian-national-congress": ["congress party history", "inc", "indian congress"],
-  "election-commission-india": ["eci", "indian elections", "election commission"],
-  "supreme-court-india": ["supreme court", "indian judiciary", "highest court india"],
   "panchayati-raj-india": ["village government", "local self government", "panchayat"],
   "indian-postal-system": ["india post", "postal service", "post office"],
   "diwali": ["deepavali", "festival of lights", "indian festival"],
@@ -372,7 +377,6 @@ const englishAliases = {
   "cv-raman": ["c v raman", "raman effect", "physicist"],
   "homi-bhabha": ["homi j bhabha", "nuclear science india"],
   "savitribai-phule": ["savitribai", "women education india"],
-  "jyotirao-phule": ["jotiba phule", "social reformer"],
   "sardar-vallabhbhai-patel": ["sardar patel", "iron man of india"],
   "subhas-chandra-bose": ["netaji", "indian freedom fighter"],
   "rabindranath-tagore": ["tagore", "poet", "nobel prize india"],
