@@ -5651,11 +5651,12 @@
         "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160306&lang=1&reg=3"
       ],
       "content_commit_shas": [
-        "7922ab5a56b7cc97f12ae167287b8b41069dc3a8"
+        "7922ab5a56b7cc97f12ae167287b8b41069dc3a8",
+        "e743c2f9dd79a185536357a8e2f4692322812f4d"
       ],
       "next_index": 805,
       "next_file": "content/nato.md",
-      "notes": "राष्ट्रीय महासंगणक मोहीम लेख पूर्ण वाचून तपासला. २३ डिसेंबर २०२६ च्या MeitY/PIB लोकसभा उत्तरानुसार ४३ प्रणाली, सुमारे १०० PF, आणखी ७ प्रणालींचे काम, १९,०००+ संशोधक व १२०+ उद्योग/स्टार्टअप वापरकर्ते यांची अद्ययावत माहिती जोडली. DST Annual Report 2025-26 ने संस्थात्मक भूमिका व तंत्रज्ञानाची पुष्टी केली. ३ सर्वसाधारण संदर्भांऐवजी विशिष्ट सरकारी संदर्भ दिले. पुढील लेख NATO."
+      "notes": "राष्ट्रीय महासंगणक मोहीम लेख पूर्ण वाचून तपासला. २३ डिसेंबर २०२६ च्या MeitY/PIB लोकसभा उत्तरानुसार ४३ प्रणाली, सुमारे १०० PF, आणखी ७ प्रणालींचे काम, १९,०००+ संशोधक व १२०+ उद्योग/स्टार्टअप वापरकर्ते यांची अद्ययावत माहिती जोडली. DST Annual Report 2025-26 ने संस्थात्मक भूमिका व तंत्रज्ञानाची पुष्टी केली. ३ सर्वसाधारण संदर्भांऐवजी विशिष्ट सरकारी संदर्भ दिले. पुढील लेख NATO. पुढील तपासणीत १ पेटाफ्लॉपची संख्यात्मक व्याख्या १०^१५ गणना प्रति सेकंद अशी अचूक केली."
     }
   ],
   "total_articles": 1294,
@@ -5771,11 +5772,11 @@
     "content/parliament-of-india.md / content/indian-parliament.md: दोन्ही स्वतंत्र लेखांचे शीर्षक व H1 'भारतीय संसद' एकच असून विषयही एकच आहे; build.js च्या articleRedirects यादीत यापैकी कोणताही slug नाही, त्यामुळे साइटवर एकाच शीर्षकाची दोन पाने तयार होतात. कोणती आवृत्ती ठेवायची हे ठरवणे आवश्यक."
   ],
   "next_file": "content/nato.md",
-  "last_verified_main": "7922ab5a56b7cc97f12ae167287b8b41069dc3a8",
+  "last_verified_main": "e743c2f9dd79a185536357a8e2f4692322812f4d",
   "index_note": "content/index.md मध्ये १५ निवडक नदी-लेखांच्या स्थिर लिंक आहेत; त्या सर्व वैध व अद्वितीय आहेत. build.js collectArticleTitles() content/ मधील सर्व article Markdown फाइल्स शोधतो आणि appendMissingHomepageArticles() द्वारे सर्व प्रकाशित लेखांची A-Z यादी व एकूण संख्या तयार करतो. त्यामुळे १,२१४ लेखांची यादी homepage build मध्ये गतिशीलपणे समाविष्ट होते; १,१९९ लेख content/index.md च्या निवडक लिंक विभागात स्थिरपणे नाहीत.",
-  "last_checkpoint_commit": "7922ab5a56b7cc97f12ae167287b8b41069dc3a8",
+  "last_checkpoint_commit": "e743c2f9dd79a185536357a8e2f4692322812f4d",
   "last_run_date": "2026-12-27",
-  "last_updated": "2026-12-27T19:48:58+05:30",
+  "last_updated": "2026-12-27T19:55:00+05:30",
   "reviewed_files": [
     "content/sudhakarrao-naik.md",
     "content/suez-canal.md",
@@ -6194,6 +6195,11 @@
       "path": "content/national-supercomputing-mission.md",
       "commit": "7922ab5a56b7cc97f12ae167287b8b41069dc3a8",
       "reason": "Updated National Supercomputing Mission status from the Ministry of Electronics and IT Lok Sabha reply dated 23 December 2026; corrected implementing institutions, mission outlay, compute-node description and replaced generic references."
+    },
+    {
+      "path": "content/national-supercomputing-mission.md",
+      "commit": "e743c2f9dd79a185536357a8e2f4692322812f4d",
+      "reason": "Corrected the numerical definition of one petaflop to 10^15 floating-point operations per second."
     }
   ],
   "coverage_reconciliation_required": true,
