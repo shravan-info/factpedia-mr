@@ -1,5 +1,5 @@
 {
-  "next_index": 1005,
+  "next_index": 1006,
   "cycle": 4,
   "runs": [
     {
@@ -5894,6 +5894,48 @@
       "next_index": 1005,
       "next_file": "content/vasantdada-patil.md",
       "notes": "चक्र ४ मधील ratan-tata.md → vasant-gowariker.md हा २०० लेखांचा तुकडा. २७ डिसेंबरच्या हटवणीमुळे व २८ डिसेंबरला जोडलेल्या १० नवीन लेखांमुळे क्रमांक हलले होते; state मधील next_index ८०५ नुसार तुकडा घेतला. ३ लेख (supreme-court-of-india, shubman-gill, rbi) तथ्यदृष्ट्या अद्ययावत; १९७ लेखांची तळटीप तारीख बदलली, ३ नवीन लेखांची आधीच २८ डिसेंबर होती. संरचना, तक्ते व तळटीप तपासणी विनादोष. संपूर्ण build (node build.js) चालवले नाही. पुढील तुकडा vasantdada-patil.md पासून."
+    },
+    {
+      "date": "2026-12-28",
+      "cycle": 4,
+      "checked": 1,
+      "reviewed_files": [
+        "content/vasantdada-patil.md"
+      ],
+      "updated_articles": [
+        "content/vasantdada-patil.md"
+      ],
+      "targeted_followup_files": [
+        "content/nato.md"
+      ],
+      "targeted_followup_updates": [
+        "content/nato.md"
+      ],
+      "index_checked": true,
+      "index_static_links": 38,
+      "index_unique_slugs": 38,
+      "index_broken_links": 0,
+      "index_title_frontmatter_checks": "pending",
+      "total_articles": 1068,
+      "next_index": 1006,
+      "next_file": "content/vasco-da-gama.md",
+      "sources": [
+        "https://dgipr.maharashtra.gov.in/sites/default/files/2024-06/%E0%A4%B2%E0%A5%8B%E0%A4%95%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A5%8D%E0%A4%AF%20%E0%A4%AE%E0%A5%87%20%E0%A5%A8%E0%A5%A6%E0%A5%A8%E0%A4%AA.pdf#page=21",
+        "https://ybchavan.in/index.php/marathi-books/our-chief-minister/our-chief-minister-42",
+        "https://vishwakosh.marathi.gov.in/19182/",
+        "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration",
+        "https://www.nato.int/en/what-we-do/introduction-to-nato/nato-summits"
+      ],
+      "corrections": [
+        "vasantdada-patil.md: महाराष्ट्र शासनाच्या मे २०२४ च्या DGIPR प्रकाशनातील नोंदीनुसार मुख्यमंत्रीपदाचे चार स्वतंत्र कार्यकाळ अचूक तारखांसह दुरुस्त केले; 'दुसऱ्यांदा मुख्यमंत्री' हा उल्लेख सर्वसाधारण केला; पूर्ण नाव वसंतराव बंडूजी पाटील केले.",
+        "nato.md: ७–८ जुलै २०२६ च्या अंकारा शिखर परिषदेतील सामूहिक संरक्षणाची पुनर्पुष्टी, २०२५ मधील युरोपीय सदस्य व कॅनडाची संरक्षण गुंतवणूक वाढ आणि नव्या खरेदींच्या घोषणा जोडल्या."
+      ],
+      "human_review_flags": [
+        "vasantdada-patil.md: जन्मस्थानाबाबत स्रोतभेद कायम — राजस्थान राजभवन व मराठी विश्वकोश कोल्हापूर नोंदवतात; यशवंतराव चव्हाण प्रतिष्ठानचे चरित्र पद्माळे नोंदवते. लेखातील अनकलखोप नोंद स्वतंत्र प्राथमिक पुराव्याशिवाय बदललेली नाही.",
+        "vasantdada-patil.md: राजस्थानचे राज्यपाल म्हणून कार्यकाळाबाबत राजस्थान राजभवनाच्या अधिकृत पृष्ठात परस्परविरोधी कालमर्यादा दिसते; स्वतंत्र पुष्टी आवश्यक.",
+        "index.md: ३८ स्थिर curated links चे लक्ष्य अस्तित्वात आणि slugs अद्वितीय आहेत; सर्व ३८ frontmatter शीर्षकांची तुलना या रनमध्ये पूर्ण झाली नाही."
+      ],
+      "notes": "पूर्ण recursive Git tree truncated नव्हता; सध्याच्या main tree मध्ये content/index.md वगळून 1,068 article Markdown files आहेत. आधीच्या progress file मधील 1,294 आकड्याशी 226 फाइलांचा फरक आहे; म्हणून जुना count overwrite न करता या रनमध्ये वर्तमान tree count नोंदवला. content/index.md ही curated homepage list आहे; build.js collectArticleTitles() सर्व content/*.md लेख dynamic पद्धतीने गोळा करतो. संपूर्ण 1,068 लेख या रनमध्ये पुन्हा वाचलेले नाहीत. पुढील alphabetical cursor vasco-da-gama.md."
     }
   ],
   "total_articles": 1068,
@@ -6006,12 +6048,15 @@
     "content/hatkanangale-taluka.md: hatkanangale-taluka.md व hatkanangle-taluka.md यांचे शीर्षक 'हातकणंगले तालुका' एकच असल्याची नोंद नोव्हेंबर २०२६ मध्येच झाली होती; १९ डिसेंबर २०२६ च्या तपासणीतही दोन्ही फाइलींचे शीर्षक बदललेले नाही. मानवी निर्णय आवश्यक.",
     "content/election-commission-india.md: election-commission-india.md ('भारत निवडणूक आयोग') आणि election-commission-of-india.md ('भारतीय निवडणूक आयोग') हे दोन स्वतंत्र लेख एकाच विषयावर आहेत. शीर्षके वेगळी असल्याने पान-संघर्ष होत नाही, मात्र विषयाची पुनरावृत्ती टाळण्यासाठी एकत्रीकरणाचा विचार आवश्यक (१९ डिसेंबर २०२६).",
     "lonar-crater.md / lonar-lake.md: दोन्ही स्वतंत्र पूर्ण लेखांचे शीर्षक व H1 'लोणार सरोवर' एकच असून build.js च्या articleRedirects यादीत कोणताही slug नोंदलेला नाही; एकाच शीर्षकाची दोन पाने तयार होतात. कोणती आवृत्ती ठेवायची हे मानवी निर्णयावर ठेवले आहे.",
-    "content/parliament-of-india.md / content/indian-parliament.md: दोन्ही स्वतंत्र लेखांचे शीर्षक व H1 'भारतीय संसद' एकच असून विषयही एकच आहे; build.js च्या articleRedirects यादीत यापैकी कोणताही slug नाही, त्यामुळे साइटवर एकाच शीर्षकाची दोन पाने तयार होतात. कोणती आवृत्ती ठेवायची हे ठरवणे आवश्यक."
+    "content/parliament-of-india.md / content/indian-parliament.md: दोन्ही स्वतंत्र लेखांचे शीर्षक व H1 'भारतीय संसद' एकच असून विषयही एकच आहे; build.js च्या articleRedirects यादीत यापैकी कोणताही slug नाही, त्यामुळे साइटवर एकाच शीर्षकाची दोन पाने तयार होतात. कोणती आवृत्ती ठेवायची हे ठरवणे आवश्यक.",
+    "vasantdada-patil.md: जन्मस्थानाबाबत स्रोतभेद कायम — राजस्थान राजभवन व मराठी विश्वकोश कोल्हापूर नोंदवतात; यशवंतराव चव्हाण प्रतिष्ठानचे चरित्र पद्माळे नोंदवते. लेखातील अनकलखोप नोंद स्वतंत्र प्राथमिक पुराव्याशिवाय बदललेली नाही.",
+    "vasantdada-patil.md: राजस्थानचे राज्यपाल म्हणून कार्यकाळाबाबत राजस्थान राजभवनाच्या अधिकृत पृष्ठात परस्परविरोधी कालमर्यादा दिसते; स्वतंत्र पुष्टी आवश्यक.",
+    "index.md: ३८ स्थिर curated links चे लक्ष्य अस्तित्वात आणि slugs अद्वितीय आहेत; सर्व ३८ frontmatter शीर्षकांची तुलना या रनमध्ये पूर्ण झाली नाही."
   ],
-  "next_file": "content/vasantdada-patil.md",
-  "last_verified_main": "c722f4f1cb6a5c0e2d6d4c781bfaef3e153a69a2",
-  "index_note": "content/index.md मध्ये १५ निवडक नदी-लेखांच्या स्थिर लिंक आहेत; त्या सर्व वैध व अद्वितीय आहेत. build.js collectArticleTitles() content/ मधील सर्व article Markdown फाइल्स शोधतो आणि appendMissingHomepageArticles() द्वारे सर्व प्रकाशित लेखांची A-Z यादी व एकूण संख्या तयार करतो. त्यामुळे १,२१४ लेखांची यादी homepage build मध्ये गतिशीलपणे समाविष्ट होते; १,१९९ लेख content/index.md च्या निवडक लिंक विभागात स्थिरपणे नाहीत.",
-  "last_checkpoint_commit": "c722f4f1cb6a5c0e2d6d4c781bfaef3e153a69a2",
+  "next_file": "content/vasco-da-gama.md",
+  "last_verified_main": "34b64c73377180eac0c09dc751d1b56c09465c76",
+  "index_note": "content/index.md contains 38 curated links; all targets exist and slugs are unique. build.js dynamically collects all article markdown files.",
+  "last_checkpoint_commit": "34b64c73377180eac0c09dc751d1b56c09465c76",
   "last_run_date": "2026-12-28",
   "last_updated": "2026-12-28",
   "reviewed_files": [
