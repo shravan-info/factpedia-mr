@@ -6009,9 +6009,9 @@
     "content/parliament-of-india.md / content/indian-parliament.md: दोन्ही स्वतंत्र लेखांचे शीर्षक व H1 'भारतीय संसद' एकच असून विषयही एकच आहे; build.js च्या articleRedirects यादीत यापैकी कोणताही slug नाही, त्यामुळे साइटवर एकाच शीर्षकाची दोन पाने तयार होतात. कोणती आवृत्ती ठेवायची हे ठरवणे आवश्यक."
   ],
   "next_file": "content/vasantdada-patil.md",
-  "last_verified_main": "e743c2f9dd79a185536357a8e2f4692322812f4d",
+  "last_verified_main": "c722f4f1cb6a5c0e2d6d4c781bfaef3e153a69a2",
   "index_note": "content/index.md मध्ये १५ निवडक नदी-लेखांच्या स्थिर लिंक आहेत; त्या सर्व वैध व अद्वितीय आहेत. build.js collectArticleTitles() content/ मधील सर्व article Markdown फाइल्स शोधतो आणि appendMissingHomepageArticles() द्वारे सर्व प्रकाशित लेखांची A-Z यादी व एकूण संख्या तयार करतो. त्यामुळे १,२१४ लेखांची यादी homepage build मध्ये गतिशीलपणे समाविष्ट होते; १,१९९ लेख content/index.md च्या निवडक लिंक विभागात स्थिरपणे नाहीत.",
-  "last_checkpoint_commit": "e743c2f9dd79a185536357a8e2f4692322812f4d",
+  "last_checkpoint_commit": "c722f4f1cb6a5c0e2d6d4c781bfaef3e153a69a2",
   "last_run_date": "2026-12-28",
   "last_updated": "2026-12-28",
   "reviewed_files": [
