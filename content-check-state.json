@@ -1,5 +1,5 @@
 {
-  "next_index": 127,
+  "next_index": 128,
   "cycle": 4,
   "runs": [
     {
@@ -6174,9 +6174,50 @@
       "next_index": 127,
       "next_file": "content/bhimsen-joshi.md",
       "notes": "तुकडा 1006 वरून 200 लेख: uttarakhand.md → zimbabwe.md (73) व aadhaar.md → bhimashankar.md (127). तळटीप २९ डिसेंबर २०२६ करण्यात आली (197 बदल, 3 आधीच बरोबर). दोन तथ्य दुरुस्ती: bharatiya-arthavyavastha.md (IMF ऑक्टोबर २०२६ नुसार भारत २०२६ मध्ये नाममात्र जीडीपीने सहावा, २०२७ मध्ये चौथा अंदाज; पीपीपीने तिसरा) व bharat-ratna.md (२०२५-२६ मध्ये नवा सन्मान नाही; एकूण ५३). २९ डिसेंबरला जोडलेल्या १० नवीन लेखांपैकी ३ या तुकड्यात (ahom-dynasty, azad-hind-fauj, vindhya-range). content/ मध्ये १,०७९ md फाइल्स; index.md व turkey वगळून प्रकाशित १,०७७. संपूर्ण build चालवलेला नाही."
+    },
+    {
+      "date": "2026-12-29",
+      "cycle": 4,
+      "checked": 1,
+      "reviewed_files": [
+        "content/bhimsen-joshi.md"
+      ],
+      "updated_articles": [
+        "content/bhimsen-joshi.md"
+      ],
+      "unchanged_articles": [],
+      "references_sections_checked": 1,
+      "references_entries": 7,
+      "internal_links_checked": 0,
+      "broken_internal_links": 0,
+      "table_defects": 0,
+      "footer_refreshed": 1,
+      "footer_already_current": 0,
+      "build_full_run": false,
+      "sources": [
+        "https://www.sangeetnatak.gov.in/public/uploads/awardees/docs/1750056338_1741256853_Bhimsen%20Joshi.pdf",
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1695836&lang=2&reg=48",
+        "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=3&relid=44639",
+        "https://presidentofindia.nic.in/smt-pratibha-devisingh-patil/press_releases/pandit-bhimsen-joshi-gets-bharat-ratna",
+        "https://cms.rajyasabha.nic.in/UploadedFiles/Synopsis/SynopsisUpload/222/21022011.pdf#page=6",
+        "https://vishwakosh.marathi.gov.in/17269/",
+        "https://books.ebalbharati.in/pdfs/990903000006.pdf#page=57"
+      ],
+      "corrections": [
+        "bhimsen-joshi.md: Sangeet Natak Akademi च्या अधिकृत चरित्रानुसार Akademi Award चे वर्ष १९७५ केले (राज्यसभा शोकसंदर्भात १९७६ असा विरोधी उल्लेख असल्याने मानवी पडताळणी flag ठेवला).",
+        "bhimsen-joshi.md: १९४१–२००० हा अप्रमाणित कारकीर्द कालखंड काढून पहिली सार्वजनिक मैफल १९४६, पुणे अशी PIB/राज्यसभा-संदर्भाशी जुळणारी नोंद केली.",
+        "bhimsen-joshi.md: भारतरत्न २००८ मध्ये जाहीर व २००९ मध्ये प्रदान झाल्याचा फरक तक्त्यात स्पष्ट केला.",
+        "bhimsen-joshi.md: जन्मस्थानाच्या नोंदीत रोण/गदग व तत्कालीन धारवाड जिल्हा यांचा स्रोतभेद स्पष्ट केला; मृत्यूनंतरच्या अंत्यसंस्कारासाठी 'राजकीय' ऐवजी 'शासकीय इतमामात' केले.",
+        "bhimsen-joshi.md: सर्वसाधारण व Wikipedia संदर्भ काढून Sangeet Natak Akademi, PIB, राष्ट्रपती भवन, राज्यसभा, मराठी विश्वकोश व Balbharati चे विशिष्ट संदर्भ जोडले."
+      ],
+      "human_review_flags": [
+        "bhimsen-joshi.md: Sangeet Natak Akademi च्या अधिकृत चरित्रात Akademi Award १९७५; राज्यसभेच्या २१ फेब्रुवारी २०११ च्या शोकसंदर्भात १९७६. अकादमीचा स्वतःचा awardee record प्राधान्याने वापरला, परंतु अधिकृत स्रोतांतील विसंगती नोंदवली.",
+        "bhimsen-joshi.md: जन्मस्थानासाठी PIB व Sangeet Natak Akademi गदग म्हणतात; मराठी विश्वकोश रोण म्हणतो. लेखात रोण (गदग परिसरात) ठेवून ऐतिहासिक धारवाड जिल्हा स्पष्ट केला; प्राथमिक जन्मनोंद उपलब्ध नाही."
+      ],
+      "notes": "२९ डिसेंबर २०२६ च्या आधीच्या २००-लेख तुकड्यानंतर पुढील alphabetical लेख bhimsen-joshi.md पूर्ण वाचून तपासला व अद्ययावत केला. पुढील cursor bhitarkanika.md. १,०७९ Markdown फाइल्समध्ये index.md व turkey redirect वगळून प्रकाशित लेख १,०७७."
     }
   ],
-  "total_articles": 1078,
+  "total_articles": 1077,
   "human_review": [
     "dadabhai-naoroji.md: जन्मस्थळाबाबत Azim Premji University मुंबई सांगते, तर गुजरात शासनाचे Navsari पृष्ठ नवसारी सांगते; अतिरिक्त प्राथमिक पुरावा मिळेपर्यंत मजकूर बदललेला नाही.",
     "dadasaheb-phalke-award.md: अधिकृत DFF/PIB पानांवर ₹10 लाख, तर 18 सप्टेंबर 2026 च्या Gazette मजकूराच्या उपलब्ध प्रतिलिपीत ₹15 लाख दिसते; मूळ eGazette PDF पडताळता न आल्याने रक्कम बदललेली नाही.",
@@ -6291,10 +6332,10 @@
     "vasantdada-patil.md: राजस्थानचे राज्यपाल म्हणून कार्यकाळाबाबत राजस्थान राजभवनाच्या अधिकृत पृष्ठात परस्परविरोधी कालमर्यादा दिसते; स्वतंत्र पुष्टी आवश्यक.",
     "index.md: ३८ स्थिर curated links चे लक्ष्य अस्तित्वात आणि slugs अद्वितीय आहेत; सर्व ३८ frontmatter शीर्षकांची तुलना या रनमध्ये पूर्ण झाली नाही."
   ],
-  "next_file": "content/bhimsen-joshi.md",
-  "last_verified_main": "5dcf470e5bbdcc336432495f9ec67720dbe83d56",
+  "next_file": "content/bhitarkanika.md",
+  "last_verified_main": "27fc0c34d37d3bee02ba0ac4b5546cd592d30012",
   "index_note": "content/index.md contains 38 curated links; all targets exist and slugs are unique. build.js dynamically collects all article markdown files.",
-  "last_checkpoint_commit": "5dcf470e5bbdcc336432495f9ec67720dbe83d56",
+  "last_checkpoint_commit": "27fc0c34d37d3bee02ba0ac4b5546cd592d30012",
   "last_run_date": "2026-12-29",
   "last_updated": "2026-12-29",
   "reviewed_files": [
@@ -6497,11 +6538,13 @@
     "content/bhaurao-patil.md",
     "content/bhil-community.md",
     "content/bhima-river.md",
-    "content/bhimashankar.md"
+    "content/bhimashankar.md",
+    "content/bhimsen-joshi.md"
   ],
   "updated_files": [
     "content/bharatiya-arthavyavastha.md",
-    "content/bharat-ratna.md"
+    "content/bharat-ratna.md",
+    "content/bhimsen-joshi.md"
   ],
   "verified_no_change": [
     "content/uttarakhand.md",
@@ -6777,8 +6820,8 @@
     }
   ],
   "coverage_reconciliation_required": true,
-  "explicitly_tracked_unique_files": 997,
-  "top_level_status_tracked_files": 66,
+  "explicitly_tracked_unique_files": 998,
+  "top_level_status_tracked_files": 67,
   "coverage_reconciliation_runs": [
     {
       "i": 0,
@@ -6913,7 +6956,7 @@
       "explicit": 0
     }
   ],
-  "coverage_note": "महत्त्वाची मर्यादा: जुन्या १३ bulk-run नोंदींमध्ये checked संख्या व सुरुवातीचा/शेवटचा slug आहे, परंतु प्रत्येक तपासलेल्या फाइलचे नाव नाही. काही नोंदींतील range मध्ये असलेल्या लेखांची संख्या checked संख्येशी जुळत नाही. त्यामुळे त्या runs मधील नेमक्या फाइल्स व संपूर्ण repository मधील उर्वरित लेखांची अचूक संख्या सुरक्षितपणे मोजता येत नाही. ३६ run नोंदींमध्ये २११ अद्वितीय फाइलनावे स्पष्टपणे नोंदली आहेत; पुढील audit मध्ये जुने bulk ranges reconcile करणे आवश्यक आहे. next_file हा पुढील alphabetical cursor आहे, त्याआधीचे सर्व लेख तपासले गेले याचा पुरावा नाही. १८ डिसेंबर २०२६: सध्याच्या main tree मध्ये content/index.md वगळता १,२१४ Markdown लेख आहेत. या run मध्ये daund-taluka.md ते deola-taluka.md या सलग १० alphabetical files पूर्ण तपासल्या; सहा अद्ययावत, चार बदलांशिवाय ठेवले. पुढील cursor deulgaon-raja-taluka.md (index 265). जुन्या bulk runs ची फाइलनिहाय reconciliation अद्याप अपूर्ण. १९ डिसेंबर २०२६: content/jasprit-bumrah.md पूर्ण तपासला व अद्ययावत केला. BCCI नुसार वेलिंग्टन पहिली कसोटी १९–२३ नोव्हेंबर २०२६ अनिर्णित; बुमराह यांनी १ बळी घेतला. पुढील cursor content/jawaharlal-nehru.md. या run मध्ये इतर नऊ files चे पूर्ण पुनरावलोकन झालेले नाही. २१ डिसेंबर २०२६: content/puducherry.md पूर्ण वाचून अद्ययावत केला. १९५४ प्रत्यक्ष व १६ ऑगस्ट १९६२ कायदेशीर हस्तांतरण वेगळे केले; १९६३ चा UT Act प्रशासन/विधानमंडळाशी संबंधित असल्याचे स्पष्ट केले; दोन जिल्हे विरुद्ध चार भौगोलिक प्रदेश स्पष्ट केले. content/index.md मधील १५ static links पैकी सर्व १५ संबंधित फाइल्स अस्तित्वात असून frontmatter title उपलब्ध आहे; duplicate/broken static slug नाही. पुढील अचूक alphabetical file slug Git tree listing नसल्याने अद्याप resolve नाही. २३ डिसेंबर २०२६: recursive Git tree मध्ये content/index.md वगळता १,२७४ Markdown लेख आढळले. सर्व run नोंदींतील reviewed_files, updated_articles, unchanged_articles आणि top-level lists मधील अद्वितीय स्पष्ट फाइलनावे ९९६ आहेत. उर्वरित २७८ फाइलनावे audit history मध्ये स्वतंत्रपणे नमूद नाहीत; काही जुन्या bulk ranges मध्ये असू शकतात, म्हणून त्यांना आपोआप unreviewed समजू नये. cycle 4 मध्ये content/aadhaar.md पूर्ण तपासून अद्ययावत केला; पुढील cursor content/aamir-khan.md. content/index.md मधील ३० curated static links ची यादी काढली, पण सर्व ३० target frontmatter ची पडताळणी या run मध्ये पूर्ण झाली नाही. build.js मधील collectArticleTitles() सर्व content Markdown files (index.md वगळून) dynamic homepage listing साठी गोळा करते. २६ डिसेंबर २०२६: GitHub च्या २६ डिसेंबरच्या cycle-4 batch मध्ये hardik-pandya.md reviewed_files मध्ये नोंदलेला असला तरी पुन्हा तपासलेल्या लेखात २०२४ T20 World Cup final चा Player of the Match चुकीने Hardik Pandya दिला होता. BCCI scorecard आणि ICC नोंदींनुसार Hardik ने ३ बळी घेतले; Player of the Match विराट कोहली होते. लेख दुरुस्त करून commit ba01d4a0f762d1f03a1d6e7b16a3b3f87588b6c8 केला. पुढील alphabetical cursor lanja-taluka.md कायम. २६ डिसेंबर २०२६: hardik-pandya.md मधील २०२४ T20 World Cup final सामनावीराविषयीचा चुकीचा दावा अधिकृत BCCI scorecard आणि ICC नोंदींवरून दुरुस्त केला; Hardik ने ३ बळी घेतले, विराट कोहली सामनावीर होते. lanja-taluka.md मधील generic संदर्भ बदलून रत्नागिरी जिल्हा प्रशासन, Census 2011 District Census Handbook आणि महाराष्ट्र शासनाच्या District Social and Economic Review 2018 चे विशिष्ट संदर्भ जोडले. Recursive Git tree पूर्ण व non-truncated; content/index.md मधील ५० unique static slugs पैकी सर्व ५० target files अस्तित्वात. या ५० दुव्यांचे frontmatter title matching अद्याप बाकी. पुढील अचूक alphabetical cursor content/laos.md.",
+  "coverage_note": "महत्त्वाची मर्यादा: जुन्या १३ bulk-run नोंदींमध्ये checked संख्या व सुरुवातीचा/शेवटचा slug आहे, परंतु प्रत्येक तपासलेल्या फाइलचे नाव नाही. काही नोंदींतील range मध्ये असलेल्या लेखांची संख्या checked संख्येशी जुळत नाही. त्यामुळे त्या runs मधील नेमक्या फाइल्स व संपूर्ण repository मधील उर्वरित लेखांची अचूक संख्या सुरक्षितपणे मोजता येत नाही. ३६ run नोंदींमध्ये २११ अद्वितीय फाइलनावे स्पष्टपणे नोंदली आहेत; पुढील audit मध्ये जुने bulk ranges reconcile करणे आवश्यक आहे. next_file हा पुढील alphabetical cursor आहे, त्याआधीचे सर्व लेख तपासले गेले याचा पुरावा नाही. १८ डिसेंबर २०२६: सध्याच्या main tree मध्ये content/index.md वगळता १,२१४ Markdown लेख आहेत. या run मध्ये daund-taluka.md ते deola-taluka.md या सलग १० alphabetical files पूर्ण तपासल्या; सहा अद्ययावत, चार बदलांशिवाय ठेवले. पुढील cursor deulgaon-raja-taluka.md (index 265). जुन्या bulk runs ची फाइलनिहाय reconciliation अद्याप अपूर्ण. १९ डिसेंबर २०२६: content/jasprit-bumrah.md पूर्ण तपासला व अद्ययावत केला. BCCI नुसार वेलिंग्टन पहिली कसोटी १९–२३ नोव्हेंबर २०२६ अनिर्णित; बुमराह यांनी १ बळी घेतला. पुढील cursor content/jawaharlal-nehru.md. या run मध्ये इतर नऊ files चे पूर्ण पुनरावलोकन झालेले नाही. २१ डिसेंबर २०२६: content/puducherry.md पूर्ण वाचून अद्ययावत केला. १९५४ प्रत्यक्ष व १६ ऑगस्ट १९६२ कायदेशीर हस्तांतरण वेगळे केले; १९६३ चा UT Act प्रशासन/विधानमंडळाशी संबंधित असल्याचे स्पष्ट केले; दोन जिल्हे विरुद्ध चार भौगोलिक प्रदेश स्पष्ट केले. content/index.md मधील १५ static links पैकी सर्व १५ संबंधित फाइल्स अस्तित्वात असून frontmatter title उपलब्ध आहे; duplicate/broken static slug नाही. पुढील अचूक alphabetical file slug Git tree listing नसल्याने अद्याप resolve नाही. २३ डिसेंबर २०२६: recursive Git tree मध्ये content/index.md वगळता १,२७४ Markdown लेख आढळले. सर्व run नोंदींतील reviewed_files, updated_articles, unchanged_articles आणि top-level lists मधील अद्वितीय स्पष्ट फाइलनावे ९९६ आहेत. उर्वरित २७८ फाइलनावे audit history मध्ये स्वतंत्रपणे नमूद नाहीत; काही जुन्या bulk ranges मध्ये असू शकतात, म्हणून त्यांना आपोआप unreviewed समजू नये. cycle 4 मध्ये content/aadhaar.md पूर्ण तपासून अद्ययावत केला; पुढील cursor content/aamir-khan.md. content/index.md मधील ३० curated static links ची यादी काढली, पण सर्व ३० target frontmatter ची पडताळणी या run मध्ये पूर्ण झाली नाही. build.js मधील collectArticleTitles() सर्व content Markdown files (index.md वगळून) dynamic homepage listing साठी गोळा करते. २६ डिसेंबर २०२६: GitHub च्या २६ डिसेंबरच्या cycle-4 batch मध्ये hardik-pandya.md reviewed_files मध्ये नोंदलेला असला तरी पुन्हा तपासलेल्या लेखात २०२४ T20 World Cup final चा Player of the Match चुकीने Hardik Pandya दिला होता. BCCI scorecard आणि ICC नोंदींनुसार Hardik ने ३ बळी घेतले; Player of the Match विराट कोहली होते. लेख दुरुस्त करून commit ba01d4a0f762d1f03a1d6e7b16a3b3f87588b6c8 केला. पुढील alphabetical cursor lanja-taluka.md कायम. २६ डिसेंबर २०२६: hardik-pandya.md मधील २०२४ T20 World Cup final सामनावीराविषयीचा चुकीचा दावा अधिकृत BCCI scorecard आणि ICC नोंदींवरून दुरुस्त केला; Hardik ने ३ बळी घेतले, विराट कोहली सामनावीर होते. lanja-taluka.md मधील generic संदर्भ बदलून रत्नागिरी जिल्हा प्रशासन, Census 2011 District Census Handbook आणि महाराष्ट्र शासनाच्या District Social and Economic Review 2018 चे विशिष्ट संदर्भ जोडले. Recursive Git tree पूर्ण व non-truncated; content/index.md मधील ५० unique static slugs पैकी सर्व ५० target files अस्तित्वात. या ५० दुव्यांचे frontmatter title matching अद्याप बाकी. पुढील अचूक alphabetical cursor content/laos.md. २९ डिसेंबर २०२६: content/bhimsen-joshi.md पूर्ण तपासून अद्ययावत केला; पुढील cursor content/bhitarkanika.md. Sangeet Natak Akademi (१९७५) व राज्यसभा (१९७६) पुरस्कार-वर्ष विसंगती, तसेच जन्मस्थान रोण/गदग स्रोतभेद मानवी पुनरावलोकनासाठी नोंदवले.",
   "human_review_flags": [
     "content/nargis.md: Rajya Sabha biographical book lists Nargis's Padma Shri year as 1959, while the contemporaneous 26 January 1958 Gazette lists her under Padma Shri. The article follows the Gazette; retain the discrepancy as a source-record conflict.",
     "content/nargis.md: birthplace is reported as Calcutta by Akashvani and several biographies, while the National Film Archive catalogue's OCR/text has an ambiguous Allahabad reference. Calcutta retained based on the clearer contemporary/official broadcast source; a primary birth record has not been verified.",
