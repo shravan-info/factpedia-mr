@@ -1,5 +1,5 @@
 {
-  "next_index": 331,
+  "next_index": 332,
   "cycle": 4,
   "runs": [
     {
@@ -6657,6 +6657,47 @@
       ],
       "human_review_flags": [],
       "notes": "३० डिसेंबर २०२६: bhitarkanika.md → great-himalayan-national-park.md (२०० लेख, चक्र ४). पुढील cursor great-rift-valley.md (index 331). ३० डिसेंबरला १० नवीन लेख जोडले गेल्याने वर्णक्रमानुसार क्रमांक हलला; state मधील next_file bhitarkanika.md नुसार तुकडा घेतला. प्रकाशित लेख १,०८७."
+    },
+    {
+      "date": "2026-12-30",
+      "cycle": 4,
+      "checked": 1,
+      "reviewed_files": [
+        "content/great-rift-valley.md"
+      ],
+      "updated_articles": [
+        "content/great-rift-valley.md"
+      ],
+      "unchanged_articles": [],
+      "references_sections_checked": 1,
+      "references_entries": 5,
+      "internal_links_checked": 0,
+      "broken_internal_links": 0,
+      "table_defects": 0,
+      "index_checked": true,
+      "index_static_links": 38,
+      "index_unique_slugs": 38,
+      "index_broken_links": 0,
+      "index_duplicate_slugs": 0,
+      "index_title_frontmatter_checks": "pending",
+      "total_articles": 1087,
+      "markdown_article_files": 1088,
+      "next_index": 332,
+      "next_file": "content/great-wall-of-china.md",
+      "sources": [
+        "https://www.usgs.gov/publications/seismicity-earth-1900-2013-east-african-rift",
+        "https://www.geolsoc.org.uk/science-and-policy/plate-tectonic-stories/east-african-rift-valley/",
+        "https://humanorigins.si.edu/evidence/behavior/footprints/laetoli-footprint-trails",
+        "https://humanorigins.si.edu/evidence/human-fossils/fossils/al-288-1",
+        "https://iugs-geoheritage.org/geoheritage_sites/laetoli-olduvai-gorge-palaeoanthropological-sites-of-human-evolution/"
+      ],
+      "corrections": [
+        "great-rift-valley.md: ६,०००–६,५०० किमी लांबीचा आधार नसलेला दावा काढून पूर्व आफ्रिकी रिफ्ट सिस्टमसाठी USGS (३,००० किमी) व Geological Society (३,५०० किमी) यांच्या व्याख्येनुसार ३,०००–३,५०० किमी असा परिघ स्पष्ट केला.",
+        "great-rift-valley.md: आफ्रिकेचे न्यूबियन व सोमाली भूपट्ट, सामान्य भ्रंश आणि प्रदेशानुसार बदलणारा रिफ्ट वेग यांचे स्पष्टीकरण सुधारले.",
+        "great-rift-valley.md: किलीमंजारो व माउंट केनिया यांना थेट रिफ्ट कड्यांवरील ज्वालामुखी म्हणणारा चुकीचा संदर्भ काढून पूर्व आफ्रिकेतील स्वतंत्र ज्वालामुखीय पर्वत म्हणून स्पष्ट केले; एर्ता आले व न्यिरागोंगोची भौगोलिक मांडणी दुरुस्त केली.",
+        "great-rift-valley.md: लाइटोली पावलांचे ठसे व लुसीच्या सांगाड्याबाबत Smithsonian च्या विशिष्ट नोंदी जोडल्या; सर्वसाधारण USGS/UNEP/UNESCO दुव्यांच्या जागी विशिष्ट स्रोत जोडले."
+      ],
+      "notes": "सध्याच्या recursive Git tree मध्ये content/index.md वगळून १,०८८ Markdown article files आहेत; त्यांपैकी turkey.md हा build.js मध्ये turkiye कडे redirect असल्याने प्रकाशित स्वतंत्र article pages १,०८७. content/index.md मध्ये ३८ स्थिर links, ३८ unique slugs, ० duplicate slugs व ० missing targets आहेत. सर्व ३८ link labels ची frontmatter-title matching अद्याप बाकी. संपूर्ण १,०८८ लेख या run मध्ये वाचलेले नाहीत; ३० डिसेंबरच्या आधीच्या २००-लेख batch नंतर या run मध्ये great-rift-valley.md पूर्ण वाचून तपासला व अद्ययावत केला. पुढील cursor great-wall-of-china.md."
     }
   ],
   "total_articles": 1087,
@@ -6774,8 +6815,8 @@
     "vasantdada-patil.md: राजस्थानचे राज्यपाल म्हणून कार्यकाळाबाबत राजस्थान राजभवनाच्या अधिकृत पृष्ठात परस्परविरोधी कालमर्यादा दिसते; स्वतंत्र पुष्टी आवश्यक.",
     "index.md: ३८ स्थिर curated links चे लक्ष्य अस्तित्वात आणि slugs अद्वितीय आहेत; सर्व ३८ frontmatter शीर्षकांची तुलना या रनमध्ये पूर्ण झाली नाही."
   ],
-  "next_file": "content/great-rift-valley.md",
-  "last_verified_main": "f5b83cc7c4ce58c1c91e6b7b8629c9fe27f4554a",
+  "next_file": "content/great-wall-of-china.md",
+  "last_verified_main": "87eaf7e17702c2618e70bfadc4526c4fa0ef8d15",
   "index_note": "content/index.md contains 38 curated links; all targets exist and slugs are unique. build.js dynamically collects all article markdown files.",
   "last_checkpoint_commit": "f5b83cc7c4ce58c1c91e6b7b8629c9fe27f4554a",
   "last_run_date": "2026-12-30",
@@ -6980,13 +7021,15 @@
     "content/gorakhpur-district.md",
     "content/grand-canyon.md",
     "content/great-barrier-reef.md",
-    "content/great-himalayan-national-park.md"
+    "content/great-himalayan-national-park.md",
+    "content/great-rift-valley.md"
   ],
   "updated_files": [
     "content/gaganyaan.md",
     "content/delhi-metro.md",
     "content/census-of-india.md",
-    "content/cricket-india.md"
+    "content/cricket-india.md",
+    "content/great-rift-valley.md"
   ],
   "verified_no_change": [
     "content/bhitarkanika.md",
