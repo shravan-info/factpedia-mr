@@ -1,5 +1,5 @@
 {
-  "next_index": 539,
+  "next_index": 540,
   "cycle": 4,
   "runs": [
     {
@@ -7130,6 +7130,53 @@
         "isro.md: ३० डिसेंबर २०२६ च्या लोकसभा उत्तरानुसार २०२७ चे प्रक्षेपण-नियोजन (इस्रो १४, NSIL २, खाजगी ५) जोडले."
       ],
       "notes": "एकूण १९२ लेखांत तळटीप तारीख बदलली; ७ लेख आधीच ३१ डिसेंबर २०२६; index.md मुख्यपृष्ठ फाइलला तळटीप नाही. ३१ डिसेंबर २०२६ रोजी २५ नवीन लेख जोडले गेले (content फाइल्स १,०८९ → १,११४)."
+    },
+    {
+      "date": "2026-12-31",
+      "cycle": 4,
+      "checked": 1,
+      "reviewed_files": [
+        "content/lonar-crater.md"
+      ],
+      "updated_articles": [
+        "content/lonar-crater.md"
+      ],
+      "unchanged_articles": [],
+      "references_sections_checked": 1,
+      "references_entries": 6,
+      "internal_links_checked": 0,
+      "broken_internal_links": 0,
+      "table_defects": 0,
+      "index_checked": true,
+      "index_static_links": 38,
+      "index_unique_slugs": 38,
+      "index_broken_links": 0,
+      "index_title_frontmatter_checks": "pending",
+      "total_markdown_files_in_content": 1114,
+      "total_article_markdown_files": 1113,
+      "next_index": 540,
+      "next_file": "content/lonavala.md",
+      "content_commit_shas": [
+        "dba3c12e81b9f0ac355b242cd9255fc91cf1249f"
+      ],
+      "sources": [
+        "https://iugs-geoheritage.org/geoheritage_sites/lonar-lake-impact-crater/",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335748&lang=2&reg=48",
+        "https://rsis.ramsar.org/ris/2441",
+        "https://www.moef.gov.in/uploads/2021/01/Ramsaar-Factsheets_2020_Low-3_compressed-2.pdf",
+        "https://zpbuldhana.maharashtra.gov.in/en/places-centres/lonar-lake/"
+      ],
+      "corrections": [
+        "lonar-crater.md: विवराचा व्यास सुमारे १.८८ किमी, सरोवराचा व्यास सुमारे १.२२ किमी आणि कड्यापासून तळापर्यंतची खोली सुमारे १३७ मीटर अशी IUGS/GSI नोंदींशी जुळणारी माहिती केली.",
+        "lonar-crater.md: वयाविषयीचा विरोधाभास स्पष्ट केला; १३ नोव्हेंबर २०२६ च्या PIB/IUGS नोंदीनुसार सुमारे १२,००० वर्षे, तसेच पूर्वीच्या संशोधनातील भिन्न अंदाज नमूद केले.",
+        "lonar-crater.md: २२ जुलै २०२० रामसर दर्जा, स्थळ क्रमांक २४४१ आणि ४२७ हेक्टर क्षेत्रफळ जोडले; नोव्हेंबर २०२६ मधील IUGS Third 100 मान्यता समाविष्ट केली.",
+        "lonar-crater.md: सर्वसाधारण homepage संदर्भांच्या जागी IUGS, PIB, Ramsar RSIS, MoEFCC आणि बुलढाणा जिल्हा परिषद यांचे विशिष्ट संदर्भ जोडले."
+      ],
+      "human_review_flags": [
+        "lonar-crater.md: लोणार सरोवरातील अलीकडील जलपातळी वाढ आणि टिलापिया मासे आढळल्याच्या डिसेंबर २०२६ च्या वृत्तांतील दावे अधिकृत GSDA/वन विभागाच्या मूळ अहवालातून पुष्टी होईपर्यंत लेखात समाविष्ट केलेले नाहीत.",
+        "content/index.md: static curated links ची target अस्तित्व पडताळली; सर्व labels ची frontmatter-title matching अद्याप बाकी."
+      ],
+      "notes": "३१ डिसेंबर २०२६ च्या सकाळच्या batch मध्ये great-wall-of-china.md ते loktak-lake.md पर्यंत २०० लेखांची तपासणी आधीच नोंदलेली होती. या evening continuation मध्ये पुढील alphabetical file lonar-crater.md पूर्ण वाचून अद्ययावत केली. संपूर्ण recursive tree truncated नव्हता. content/index.md curated list आहे; build.js मधील collectArticleTitles() content मधील सर्व article markdown files गतिशीलपणे गोळा करते. या run मध्ये संपूर्ण repository पुन्हा वाचलेली नाही."
     }
   ],
   "total_articles": 1112,
