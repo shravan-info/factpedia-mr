@@ -29,6 +29,7 @@
 | 2026-12-28 | २०० | ratan-tata.md → vasant-gowariker.md | १००५ |
 | 2026-12-29 | २०० | uttarakhand.md → zimbabwe.md; नंतर aadhaar.md → bhimashankar.md | १२७ |
 | 2026-12-30 | २०० | bhitarkanika.md → great-himalayan-national-park.md | ३३१ |
+| 2026-12-31 | २०० | great-wall-of-china.md → loktak-lake.md | ५३९ |
 
 ## नवीन लेख जोडणी — ८ नोव्हेंबर २०२६
 
@@ -797,3 +798,40 @@ content/ मध्ये सध्या १,०७९ Markdown फाइल्�
 ### एकूण लेखसंख्या
 
 content/ मध्ये सध्या १,०८९ Markdown फाइल्स आहेत; त्यांतील index.md व turkey (redirect) वगळून प्रकाशित लेख **१,०८७**. ३० डिसेंबर २०२६ रोजी १० नवीन लेख जोडले गेले (asha-bhosle, ashtavinayak, bahinabai-chaudhari, chipko-movement, maharashtra-vidhan-sabha, msrtc, panini, sudhir-phadke, swachh-bharat-abhiyan, vidarbha) — त्यांपैकी chipko-movement.md या तुकड्यात आला.
+
+## ३१ डिसेंबर २०२६ — तपासणी तुकडी (२०० लेख)
+
+या दिवशी **२०० लेख** तपासले (great-wall-of-china.md → loktak-lake.md; चक्र ४). तपासलेल्या १९९ लेखांच्या तळाशी शेवटच्या संपादनाची तारीख **३१ डिसेंबर २०२६** अद्ययावत केली (७ लेखांत ती आधीच ३१ डिसेंबर २०२६ होती; index.md या मुख्यपृष्ठ फाइलला तळटीप नसते). पुढील तुकडा lonar-crater.md पासून सुरू होईल. या दिवशी २५ नवीन लेख जोडले गेले.
+
+### तथ्य अद्ययावत केलेले लेख
+
+| लेख | काय बदलले |
+|---|---|
+| gst-india.md | २४ डिसेंबर २०२६ रोजी लोकसभेत व २८ डिसेंबर २०२६ रोजी राज्यसभेत चर्चेनंतर तीनही जीएसटी सुधारणा विधेयकांना संसदेची मंजुरी (राष्ट्रपतींच्या संमतीनंतर कायदा); एकत्रित जीएसटी कायद्यातील बदल १ जानेवारी २०२७ व केंद्रीय/केंद्रशासित प्रदेश कायद्यांतील बदल १ एप्रिल २०२७ पासून लागू होणार. The Hindu व Business Standard संदर्भ जोडले. |
+| isro.md | ३० डिसेंबर २०२६ च्या लोकसभा उत्तरानुसार २०२७ मध्ये इस्रोची १४ प्रक्षेपणे नियोजित; त्याशिवाय न्यू स्पेस इंडिया लिमिटेडची २ व खाजगी संस्थांची ५ प्रक्षेपणे. PIB व The Hindu संदर्भ जोडले. |
+
+### पडताळणी केली, बदल आवश्यक नाहीत
+
+- **khel-ratna-award.md** — २०२५ साठी खेलरत्न कोणालाही नाही (२०१४ नंतर प्रथमच); १३ नोव्हेंबर २०२६ रोजी १७ अर्जुन पुरस्कार — नोंदी योग्य.
+- **isro.md** — २०२६ मधील दोन यशस्वी प्रक्षेपणे (GSLV-F17/EOS-05, GSLV-F18/NVS-03), PSLV-C62 अपयश, G1 चे लक्ष्य २०२७ च्या पहिल्या तिमाहीत — योग्य.
+- **jnanpith-award.md** — ६० वा ज्ञानपीठ पुरस्कार (२०२५) आर. वैरमुथु यांना — योग्य.
+- **indian-premier-league.md** — ३१ मे २०२६ रोजी अहमदाबाद येथे RCB विजेता — योग्य.
+- **ladakh.md** — २७ एप्रिल २०२६ पासून ७ जिल्हे — योग्य.
+- **indus-river.md** — ३१ ऑगस्ट २०२६ चा Permanent Court of Arbitration निर्णय — योग्य.
+- **iran.md, indonesia.md, lk-advani.md, hardik-pandya.md, jasprit-bumrah.md, kl-rahul.md, harmanpreet-kaur.md** — २०२६ च्या नोंदी योग्य.
+- उर्वरित लेख (किल्ले, नद्या-पर्वत, देश-शहरे, ऐतिहासिक व्यक्ती व संकल्पना) स्थिर संदर्भ लेख असून कालबाह्य तथ्ये आढळली नाहीत.
+
+### रचना व दुवे तपासणी
+
+- सर्व २०० लेखांना frontmatter (title, description), अचूक एक H1 आणि '## संदर्भ' विभाग आहे; **तुटलेले अंतर्गत दुवे ०** (३८ अंतर्गत दुवे तपासले), तक्ता दोष ० (१९७ लेखांत तक्ते), हरवलेली तळटीप ० (index.md मुख्यपृष्ठ फाइल अपवाद).
+- एकूण १,०३९ संदर्भ-नोंदी आहेत.
+- तळटीप तारीख १९२ लेखांत बदलली; ७ लेख आधीच ३१ डिसेंबर २०२६ होते.
+- संपूर्ण साइट बिल्ड (node build.js) या तपासणी-वातावरणात चालवले नाही; त्याऐवजी २०० लेखांची frontmatter, H1, तक्ता, दुवा व तळटीप पातळीवर स्वतंत्र तपासणी केली.
+
+### मानवी पुनरावलोकनासाठी
+
+- पूर्वी नोंदवलेले मुद्दे कायम: gudhi-padwa/gudi-padwa, hatkanangale/hatkanangle, election-commission-india/election-commission-of-india, lonar-crater/lonar-lake, parliament-of-india/indian-parliament, supreme-court-india/supreme-court-of-india, tadoba/tadoba-tiger-reserve/tadoba-andhari-tiger-reserve.
+
+### एकूण लेखसंख्या
+
+content/ मध्ये सध्या १,११४ Markdown फाइल्स आहेत; त्यांतील index.md व turkey (redirect) वगळून प्रकाशित लेख **१,११२**. ३१ डिसेंबर २०२६ रोजी २५ नवीन लेख जोडले गेले.

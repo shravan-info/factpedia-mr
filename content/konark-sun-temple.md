@@ -54,4 +54,4 @@ description: ओडिशातील कोणार्क सूर्य म�
 4. [ओडिशा पर्यटन](https://odishatourism.gov.in/)
 5. [भारताचा जागतिक वारसा](https://whc.unesco.org/en/statesparties/IN)
 
-*शेवटचे संपादन: २६ डिसेंबर २०२६*
+*शेवटचे संपादन: ३१ डिसेंबर २०२६*
