@@ -85,4 +85,4 @@ description: सूर्याच्या सर्वांत जवळच�
 7. [युरोपियन अवकाश संस्था — बेपिकोलंबोच्या बुध-आगमनातील ताजी अद्ययावत माहिती (२३ डिसेंबर २०२६)](https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury)
 ---
 
-*शेवटचे संपादन: २७ डिसेंबर २०२६*
+*शेवटचे संपादन: १ जानेवारी २०२७*

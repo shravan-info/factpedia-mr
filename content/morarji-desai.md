@@ -57,4 +57,4 @@ description: मोरारजी देसाई हे भारताचे 
 2. [भारताचे राजपत्र — मोरारजी रणछोडजी देसाई यांना भारतरत्न, १९९१](https://www.padmaawards.gov.in/Document/pdf/Notifications/BharatRatna/1991BR.pdf)
 
 ---
-*शेवटचे संपादन: २७ डिसेंबर २०२६*
+*शेवटचे संपादन: १ जानेवारी २०२७*
