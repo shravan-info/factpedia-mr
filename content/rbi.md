@@ -104,4 +104,4 @@ description: रिझर्व्ह बँक ऑफ इंडियाची 
 4. [चलनविषयक धोरण विधान, ४ डिसेंबर २०२६ — RBI](https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117)
 5. [RBI Governor calls for firm and forceful response to inflation — The Hindu](https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece)
 
-*शेवटचे संपादन: २८ डिसेंबर २०२६*
+*शेवटचे संपादन: २ जानेवारी २०२७*
