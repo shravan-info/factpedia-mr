@@ -7982,9 +7982,9 @@
     "index.md: ३८ स्थिर curated links चे लक्ष्य अस्तित्वात आणि slugs अद्वितीय आहेत; सर्व ३८ frontmatter शीर्षकांची तुलना या रनमध्ये पूर्ण झाली नाही."
   ],
   "next_file": "content/smriti-mandhana.md",
-  "last_verified_main": "c5c95c3f3937671dd10b342b1cc57f631bc2a0f2",
+  "last_verified_main": "ac8e25400d486ac0d0cd534f39a8f08b06401509",
   "index_note": "content/index.md contains 38 curated links; all targets exist and slugs are unique. build.js dynamically collects all article markdown files.",
-  "last_checkpoint_commit": "708987e6cea2e46e469cbe20e983b1b3c1ba03b8",
+  "last_checkpoint_commit": "ac8e25400d486ac0d0cd534f39a8f08b06401509",
   "last_run_date": "2027-01-02",
   "last_updated": "2027-01-02",
   "reviewed_files": [
